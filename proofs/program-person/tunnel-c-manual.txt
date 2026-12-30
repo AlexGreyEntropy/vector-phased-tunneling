@@ -1,0 +1,11 @@
+== vt tunnel manual 1500000 --people 2 2026-12-25T20:30:16Z
++0.597 | sent 535c830c8136a17699107189b41b609135794d31cae2d5fe66a38bbfc3f87d4c (319 bytes)
++0.615 | sent c0f4a7c010bae3ecff28701791e29de24c6d948a69b8c53d8ef33fc4f63f8a56 (1620 bytes)
++0.617 | sent c16e9d3b8848b7088a88ae0c9f22bac4160be297274edaeaada8a6c6448c9557 (319 bytes)
++1.232 | finalized in slot 998866 fee 5000 compute 1126372
++1.244 | finalized in slot 998866 fee 5000 compute 2158
++1.259 | finalized in slot 998866 fee 5000 compute 9484
++1.259 | the signers are shown after 0.9 seconds
++1.627 | sent 7c4f6b5dadef1e0e114deab428c60936c80f628b1f22689241424f8fd0445f98 (3322 bytes)
++2.268 | finalized in slot 998871 fee 5000 compute 281316
+exit 0

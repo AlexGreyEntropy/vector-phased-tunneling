@@ -1,0 +1,23 @@
+{
+  "name": "vector-workspace",
+  "private": true,
+  "type": "module",
+  "workspaces": ["sdk/ts"],
+  "scripts": {
+    "build": "bun run --cwd sdk/ts build",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "format": "prettier --write \"**/*.ts\"",
+    "format:check": "prettier --check \"**/*.ts\"",
+    "validator": "solana-test-validator --clone-feature-set --url mainnet-beta --bpf-program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi ./target/deploy/vector_program.so --bpf-program FjwfaLt43u8WDGppUmsLuvc9GJc5D6J9MUdhnnSpVjFp ./tests/verifiers/ed25519.so --bpf-program 2BEWmav38mpWhuP3sHR2ADsv1FXL34vs7iqbn34Caky4 ./tests/verifiers/mldsa44.so --bpf-program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg ./tests/verifiers/falcon512.so --bpf-program HtkyeHb94mDqzQqNBaVwfVm5f8eGmfFqg6tpVyy6Vwv1 ./tests/verifiers/secp256k1.so --bpf-program Cu6cqvst95jiop85QVLzvjRVog6mWCjP9XNFsQkNAUjL ./tests/verifiers/eip191.so --bpf-program CpCwrDnyi2kuLa1vdcPboiLUTbFEgb5hVci3WgbDYBau ./tests/verifiers/xmss.so --account SysvarRent111111111111111111111111111111111 ./fixtures/rent.json --mint EvFUfisEScFuZSqDXagC17m3bpP32B74dseMHtzQ5TNb --reset",
+    "test": "vitest run --project offline",
+    "test:e2e": "vitest run --project e2e"
+  },
+  "devDependencies": {
+    "@solana/spl-token": "^0.4.0",
+    "@solana/web3.js": "^3.2.1",
+    "@types/node": "^22.0.0",
+    "prettier": "^3.10.3",
+    "typescript": "^5.4.0",
+    "vitest": "^4.1.11"
+  }
+}

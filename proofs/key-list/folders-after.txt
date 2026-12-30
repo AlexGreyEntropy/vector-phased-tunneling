@@ -1,0 +1,5 @@
+state of the four key folders of the stepped tunnel, counts only, 2026-12-28T06:17:01Z
+person1: entries 43, key-named plain 24, key-named sealed 9, folder.salt VTF2, folder.keys yes (starts with VTK1, mode 600), .next files 0
+person2: entries 47, key-named plain 25, key-named sealed 8, folder.salt VTF2, folder.keys yes (starts with VTK1, mode 600), .next files 0
+key4: entries 13, key-named plain 5, key-named sealed 4, folder.salt VTF2, folder.keys yes (starts with VTK1, mode 600), .next files 0
+recovery: entries 7, key-named plain 3, key-named sealed 2, folder.salt VTF2, folder.keys yes (starts with VTK1, mode 600), .next files 0

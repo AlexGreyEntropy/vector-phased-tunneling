@@ -1,0 +1,227 @@
+== cargo test --release --locked -p vector-tunneling-client --test live_tunnel -- --ignored --test-threads 1 --nocapture live_the_moment_path_refuses_the_other_order_a_signer_that_stays_and_a_closed_window 2026-12-25T16:51:01Z
+   Compiling generic-array v0.14.7
+   Compiling const-oid v0.9.6
+   Compiling bytemuck v1.25.0
+   Compiling bv v0.11.1
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling digest v0.10.7
+   Compiling borsh v1.6.1
+   Compiling wincode v0.6.2
+   Compiling sha2 v0.10.9
+   Compiling signature v2.2.0
+   Compiling solana-program-error v3.0.1
+   Compiling ed25519 v2.2.3
+   Compiling solana-hash v4.7.0
+   Compiling solana-nullable v1.4.0
+   Compiling solana-sha256-hasher v3.1.0
+   Compiling solana-ed25519 v0.3.0
+   Compiling num-traits v0.2.19
+   Compiling solana-instruction-error v2.5.0
+   Compiling solana-address v2.9.1
+   Compiling solana-pubkey v4.4.0
+   Compiling solana-sdk-ids v3.1.0
+   Compiling rand v0.8.8
+   Compiling solana-instruction v4.0.0
+   Compiling solana-sysvar-id v3.1.0
+   Compiling solana-instruction v3.5.1
+   Compiling solana-get-sysvar v1.0.0
+   Compiling solana-account-info v3.1.1
+   Compiling log v0.4.34
+   Compiling solana-clock v4.0.0
+   Compiling bitflags v2.11.0
+   Compiling solana-clock v3.2.1
+   Compiling solana-transaction-error v3.4.0
+   Compiling solana-ed25519 v0.2.4
+   Compiling solana-serialize-utils v3.1.2
+   Compiling solana-account v4.7.0
+   Compiling solana-short-vec v3.3.0
+   Compiling solana-rent v4.5.0
+   Compiling curve25519-dalek v4.1.3
+   Compiling solana-signature v3.6.0
+   Compiling solana-signer v3.0.1
+   Compiling hmac v0.12.1
+   Compiling solana-system-interface v3.3.0
+   Compiling solana-message v4.6.0
+   Compiling group v0.13.0
+   Compiling solana-epoch-schedule v3.4.0
+   Compiling solana-fee-calculator v3.4.0
+   Compiling solana-transaction v4.3.0
+   Compiling solana-sbpf v0.23.0
+   Compiling solana-instructions-sysvar v4.0.0
+   Compiling num-integer v0.1.46
+   Compiling num-bigint v0.4.6
+   Compiling solana-transaction-context v4.3.0
+   Compiling solana-svm-transaction v5.0.0
+   Compiling solana-stake-history v1.1.0
+   Compiling solana-slot-hashes v3.2.0
+   Compiling solana-program-entrypoint v3.1.1
+   Compiling pairing v0.23.0
+   Compiling solana-slot-history v3.2.0
+   Compiling solana-epoch-rewards v3.2.0
+   Compiling solana-last-restart-slot v3.2.0
+   Compiling solana-address v1.1.0
+   Compiling blstrs v0.7.1
+   Compiling solana-pubkey v3.0.0
+   Compiling solana-sysvar v4.3.0
+   Compiling solana-loader-v3-interface v7.0.0
+   Compiling solana-curve25519 v4.0.1
+   Compiling solana-packet v4.4.0
+   Compiling solana-bincode v3.1.0
+   Compiling pbkdf2 v0.11.0
+   Compiling solana-seed-phrase v3.0.1
+   Compiling ed25519-dalek v2.1.1
+   Compiling solana-cpi v3.1.0
+   Compiling solana-wincode-varint v1.1.0
+   Compiling solana-program-pack v3.1.0
+   Compiling solana-keypair v3.1.2
+   Compiling solana-nonce v3.4.0
+   Compiling solana-instructions-sysvar v3.0.1
+   Compiling sha3 v0.10.8
+   Compiling spl-discriminator v0.5.2
+   Compiling spl-generic-token v2.0.1
+   Compiling ark-std v0.5.0
+   Compiling solana-zero-copy v1.3.0
+   Compiling solana-account-decoder-client-types v4.3.0
+   Compiling ark-serialize v0.5.0
+   Compiling solana-vote-interface v6.1.0
+   Compiling agave-feature-set v4.3.0
+   Compiling solana-zk-sdk-pod v0.1.2
+   Compiling itertools v0.13.0
+   Compiling ark-std v0.4.0
+   Compiling der v0.7.10
+   Compiling ark-ff v0.5.0
+   Compiling ark-serialize v0.4.2
+   Compiling solana-zk-elgamal-proof-interface v0.1.3
+   Compiling tower-http v0.6.11
+   Compiling spl-type-length-value v0.9.1
+   Compiling itertools v0.10.5
+   Compiling solana-reward-info v7.0.0
+   Compiling solana-borsh v3.0.2
+   Compiling solana-version v4.3.0
+   Compiling solana-transaction-status-client-types v4.3.0
+   Compiling spl-token-metadata-interface v1.0.1
+   Compiling ark-poly v0.5.0
+   Compiling ark-ff v0.4.2
+   Compiling reqwest v0.12.28
+   Compiling spl-token-confidential-transfer-proof-extraction v0.6.1
+   Compiling spki v0.7.3
+   Compiling solana-vote v4.3.0
+   Compiling spl-token-group-interface v0.7.2
+   Compiling hashbrown v0.13.2
+   Compiling solana-account-view v3.0.0
+   Compiling solana-rpc-client-types v4.3.0
+   Compiling sec1 v0.7.3
+   Compiling spl-token-2022-interface v3.1.2
+   Compiling reqwest-middleware v0.4.2
+   Compiling solana-leader-schedule v4.3.0
+   Compiling solana-instruction-view v3.0.0
+   Compiling ark-poly v0.4.2
+   Compiling pkcs8 v0.10.2
+   Compiling jsonrpc-core v18.0.0
+   Compiling ark-ec v0.5.0
+   Compiling spl-token-interface v3.0.0
+   Compiling solana-bls-signatures v3.4.0
+   Compiling solana-stake-interface v4.4.0
+   Compiling solana-bls12-381-syscall v0.1.1
+   Compiling solana-address-lookup-table-interface v3.2.0
+   Compiling solana-signer-store v0.1.0
+   Compiling solana-config-interface v2.0.1
+   Compiling solana-precompile-error v3.0.0
+   Compiling crypto-bigint v0.5.5
+   Compiling solana-svm-timings v4.3.0
+   Compiling solana-svm-callback v4.3.0
+   Compiling solana-account-decoder v4.3.0
+   Compiling elliptic-curve v0.13.8
+   Compiling agave-votor-messages v4.3.0
+   Compiling ark-bn254 v0.5.0
+   Compiling solana-rpc-client-api v4.3.0
+   Compiling ark-ec v0.4.2
+   Compiling pinocchio v0.12.0
+   Compiling rfc6979 v0.4.0
+   Compiling solana-svm-log-collector v4.3.0
+   Compiling solana-stable-layout v3.0.1
+   Compiling solana-feature-gate-interface v4.0.0
+   Compiling solana-svm-type-overrides v4.3.0
+   Compiling digest v0.9.0
+   Compiling solana-program-runtime v4.3.0
+   Compiling ark-bn254 v0.4.0
+   Compiling solana-rpc-client v4.3.0
+   Compiling ecdsa v0.16.9
+   Compiling vector-interface v0.2.0-rc.2 (vendor/blueshift/vector/crates/verifier)
+   Compiling block-buffer v0.9.0
+   Compiling blake3 v1.8.4
+   Compiling sha2 v0.9.9
+   Compiling vector-signer v0.2.0-rc.2 (vendor/blueshift/vector/sdk/rust)
+   Compiling libsecp256k1-core v0.3.0
+   Compiling k256 v0.13.4
+   Compiling light-poseidon v0.2.0
+   Compiling light-poseidon v0.4.0
+   Compiling solana-sha512-hasher v1.0.1
+   Compiling solana-poseidon v4.0.0
+   Compiling solana-secp256k1-recover v3.3.0
+   Compiling libsecp256k1 v0.7.2
+   Compiling solana-blake3-hasher v3.1.0
+   Compiling solana-bn254 v3.2.1
+   Compiling solana-keccak-hasher v3.1.0
+   Compiling solana-big-mod-exp v4.0.0
+   Compiling solana-syscalls v4.3.0
+   Compiling solana-nonce-account v4.3.0
+   Compiling env_filter v1.0.1
+   Compiling env_logger v0.11.10
+   Compiling signal-hook v0.3.18
+   Compiling solana-bpf-loader-program v4.3.0
+   Compiling solana-loader-v4-interface v3.1.0
+   Compiling inout v0.1.4
+   Compiling cipher v0.4.4
+   Compiling solana-svm v4.3.0
+   Compiling solana-logger v3.0.0
+   Compiling solana-system-program v4.3.0
+   Compiling solana-compute-budget v4.3.0
+   Compiling solana-winternitz v0.3.0
+   Compiling mollusk-svm-result v0.16.0
+   Compiling mollusk-svm-error v0.16.0
+   Compiling solana-nostd-sha256 v0.2.0
+   Compiling solana-falcon512 v0.2.1
+   Compiling solana-quicknet v0.4.0 (quicknet)
+   Compiling mollusk-svm v0.16.0
+   Compiling solana-xmss v0.1.0
+   Compiling aes v0.8.4
+   Compiling spl-token-interface v2.0.0
+   Compiling mollusk-svm-programs-token-2022 v0.16.0
+   Compiling mayo2 v0.0.1
+   Compiling vector-xmss v0.1.0-rc.2 (vendor/blueshift/vector-xmss/sdk)
+   Compiling vector-tunneling-sdk v0.1.0 (sdk)
+   Compiling vector-falcon512 v0.1.0-rc.2 (vendor/blueshift/vector-falcon512/sdk)
+   Compiling vector-mayo2 v0.1.0-rc.2 (vendor/blueshift/vector-mayo2/sdk)
+   Compiling vector-mldsa44 v0.1.0-rc.2 (vendor/blueshift/vector-mldsa44/sdk)
+   Compiling fips204 v0.4.6
+   Compiling spl-associated-token-account-interface v2.0.0
+   Compiling rustix v1.1.7
+   Compiling mollusk-svm-programs-token v0.16.0
+   Compiling vector-tunneling-client v0.1.0 (client)
+   Compiling tempfile v3.27.0
+   Compiling vector-testing v0.2.0-rc.2 (vendor/blueshift/vector/crates/testing)
+    Finished `release` profile [optimized] target(s) in 4m 36s
+     Running tests/live_tunnel.rs (<target>/release/deps/live_tunnel-92db29d224724f67)
+
+running 1 test
+test live_the_moment_path_refuses_the_other_order_a_signer_that_stays_and_a_closed_window ... round 35138120 draws accounts [0, 0], person 2 stands first
+landed f863bfb0f6aa9b6dd599a0e26ba71b5c05891bc6d7e19d9d340cad26b0ebc83a (1310 bytes)
+6yeVgLq5hUVEXpYyh9VkLaNc2HfF2Mtfry5iTgxSrJ5U shows its key 75 (falcon512)
+landed e3450e269f23a62575f28c627586ecc8435d0613f4e307e5f32e3189d62670c0 (1620 bytes)
+CYoeAm7ofX8V7qogXDaqbNbGtkxzpHsj7eNWXrKPhvSo shows its key 67 (mldsa44)
+simulated: {"InstructionError":[2,{"Custom":273}]}
+simulated: {"InstructionError":[2,{"Custom":270}]}
+simulated: {"InstructionError":[2,{"Custom":269}]}
+simulated: null
+simulated: {"InstructionError":[2,{"Custom":260}]}
+landed b7eb38e7b46bab3d04cb358d98c7df777087383eb88bff7e8671b5dd96f9bc15 (2868 bytes)
+CYoeAm7ofX8V7qogXDaqbNbGtkxzpHsj7eNWXrKPhvSo moved to its next key
+landed 9316f20ad63e4cb23f505f848e76fcdc662d4db9015571eb4067c86831107cb7 (1114 bytes)
+6yeVgLq5hUVEXpYyh9VkLaNc2HfF2Mtfry5iTgxSrJ5U moved to its next key
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 39.96s
+
+exit 0 end 2026-12-25T16:55:48Z

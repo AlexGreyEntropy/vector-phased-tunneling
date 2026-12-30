@@ -1,0 +1,27 @@
+== vt tunnel moment 1000000 --people 2 --as 1 2026-12-28T06:15:27Z
+<keys>/stepped-2026-12-26/person1: folder.keys now lists the 24 key files in it that are not encrypted
+<keys>/stepped-2026-12-26/key4: folder.keys now lists the 5 key files in it that are not encrypted
+<keys>/stepped-2026-12-26/recovery: folder.keys now lists the 3 key files in it that are not encrypted
+<keys>/stepped-2026-12-26/key4/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+round 35211721 does not open the tunnel
+round 35211722 does not open the tunnel
+round 35211723 does not open the tunnel
+round 35211724 does not open the tunnel
+round 35211725 opens for person 2
+person 1 draws account 3 (falcon512)
+sent e1055ffa124f798317e16644f2283ba0ee26f26a9e1748209ad0d91402d4ec18 (1310 bytes)
+finalized in slot 2092886 fee 5000 compute 2662
+sent 5d94a36645e39f5dd1eef08d6d334e653a1378a6a52904717df68820dcc878f8 (1621 bytes)
+finalized in slot 2092898 fee 5000 compute 443044
+step 2 of 3 landed in slot 2092898, 1 slots after its window opened
+sent 41399ddac36ac25633f39f0d582f66f6756ce1c4202d0e8be42f089d2e67e8f2 (787 bytes)
+finalized in slot 2092907 fee 5000 compute 268363
+step 3 of 3 landed in slot 2092907, 0 slots after its window opened
+from the first round to finalized: 6.9 seconds
+exit 0 2026-12-28T06:15:48Z

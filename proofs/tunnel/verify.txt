@@ -1,0 +1,82 @@
+== the tunnel of two people YHbQJyPyxuoTrAVYBnus1QDWCiNwZcNKd8tt2xYQNFr: its runs and its two live tests
+start 2026-12-25T20:31:41Z
+key 4 the tunnel stored when these logs began: Eaut7FzM1Dp574LzNaRsrVH8SuXFqWELoZN3Px4ABLL2
+SENT NOTHING (exit 1): == vt tunnel recover --people 2 --person1 mldsa44 --person2 xmss 2026-12-25T16:35:04Z | error: not confirmed, nothing was sent
+SENT NOTHING (exit 1): == vt tunnel manual 1000000 --people 2 --person1 mldsa44 --person2 mldsa44 2026-12-25T16:37:52Z | error: person 1 has no mldsa44 account now, its accounts are: falcon512 xmss xmss mayo2
+transactions 793, failing any check 0, commands that sent nothing 2, commands that did not land 1, own moves 8
+moment: 16 distinct signer combinations on chain: {"falcon512+falcon512": 3, "falcon512+mayo2": 3, "falcon512+mldsa44": 1, "falcon512+xmss": 2, "mayo2+falcon512": 9, "mayo2+mayo2": 6, "mayo2+mldsa44": 4, "mayo2+xmss": 1, "mldsa44+falcon512": 7, "mldsa44+mayo2": 3, "mldsa44+mldsa44": 4, "mldsa44+xmss": 3, "xmss+falcon512": 3, "xmss+mayo2": 8, "xmss+mldsa44": 5, "xmss+xmss": 5}
+manual: 16 distinct signer combinations on chain: {"falcon512+falcon512": 3, "falcon512+mayo2": 5, "falcon512+mldsa44": 4, "falcon512+xmss": 2, "mayo2+falcon512": 2, "mayo2+mayo2": 2, "mayo2+mldsa44": 1, "mayo2+xmss": 1, "mldsa44+falcon512": 7, "mldsa44+mayo2": 5, "mldsa44+mldsa44": 4, "mldsa44+xmss": 2, "xmss+falcon512": 2, "xmss+mayo2": 5, "xmss+mldsa44": 1, "xmss+xmss": 2}
+recover: 1 distinct signer combinations on chain: {"mldsa44+xmss": 1}
+moment path, whose check stood first as the round asked: person 1 in 32, person 2 in 35
+key 4 signed with: {"falcon512": 16, "mayo2": 12, "mldsa44": 8, "xmss": 12}
+schemes of the keys moved to: {"falcon512": 75, "mayo2": 76, "mldsa44": 72, "xmss": 66}
+keys shown, by scheme and the transactions it took: {"falcon512 in 1": 77, "mayo2 in 6": 76, "mldsa44 in 1": 68, "xmss in 1": 62}
+moment: 67 landed, seconds to show 0.3 to 1.9 (median 1.1), bytes 1542 to 5968, compute 346616 to 1139149, seconds from the round to finalized 1.5 to 3.5 (median 2.5)
+manual: 48 landed, seconds to show 0.5 to 3.2 (median 1.6), bytes 1431 to 8006, compute 263317 to 1297325
+recover: 1 landed, seconds to show 0.9 to 0.9 (median 0.9), bytes 4927 to 4927, compute 483903 to 483903
+manual path with a MAYO-2 key of person 1, of person 2 and of key 4, three MAYO-2 checks in one transaction: landed, 1431 bytes, 1297325 compute units (4eb0f34ecace4862015c8fc8458f1f6225ab2efc80bd60cf3a9f2cec32fc8e1b)
+largest transaction 8006 bytes (1323af6e56eb5716d2a65f60ba73d5c0fcf9ef452787a31aa86d0ee68c719ec2), costliest 1297325 compute units (4eb0f34ecace4862015c8fc8458f1f6225ab2efc80bd60cf3a9f2cec32fc8e1b)
+accounts the ledger did not hold before their first use in these logs: 1 (BaVhHc1H6CxmVVa1poP6YFPgKVmug1FCXJs7deRJ9VV2)
+accounts the tunnel names or named as key 4 in these logs: 0 never created, 11 hold only the hash of their last move, 0 not used in these logs and hold only a hash, 0 wrong
+stored after on chain 35137723, last round of these logs 35137723: equal
+tunnel YHbQJyPyxuoTrAVYBnus1QDWCiNwZcNKd8tt2xYQNFr holds 196489200 lamports
+recoveries 1, key 4 stored on chain is the last one named: True
+exit 0 end 2026-12-25T20:33:59Z
+== the tunnel of one person Fcbhe12v9bFv3tKXfsHR4XFXeKRGtEbZn6CEE6LMdYtQ: its runs
+start 2026-12-25T17:16:16Z
+key 4 the tunnel stored when these logs began: 3hrrjyKw13tTkikKrhWAYshJCY9fG39L6iUFNKZMsEZm
+SENT NOTHING (exit 1): == vt tunnel recover --people 1 --person1 falcon512 2026-12-25T16:35:37Z | error: not confirmed, nothing was sent
+transactions 63, failing any check 0, commands that sent nothing 1, commands that did not land 0, own moves 2
+moment: 4 distinct signer combinations on chain: {"falcon512": 1, "mayo2": 2, "mldsa44": 1, "xmss": 1}
+manual: 4 distinct signer combinations on chain: {"falcon512": 1, "mayo2": 1, "mldsa44": 2, "xmss": 3}
+recover: 1 distinct signer combinations on chain: {"falcon512": 1}
+key 4 signed with: {"falcon512": 2, "mayo2": 2, "mldsa44": 2, "xmss": 1}
+schemes of the keys moved to: {"falcon512": 6, "mayo2": 4, "mldsa44": 4, "xmss": 9}
+keys shown, by scheme and the transactions it took: {"falcon512 in 1": 5, "mayo2 in 6": 5, "mldsa44 in 1": 5, "xmss in 1": 8}
+moment: 5 landed, seconds to show 0.2 to 1.6 (median 0.8), bytes 1248 to 3429, compute 306864 to 694727, seconds from the round to finalized 1.4 to 2.8 (median 1.9)
+manual: 7 landed, seconds to show 0.4 to 1.8 (median 1.0), bytes 1137 to 5499, compute 222323 to 871185
+recover: 1 landed, seconds to show 1.0 to 1.0 (median 1.0), bytes 2356 to 2356, compute 220539 to 220539
+largest transaction 5499 bytes (9ebc20c177fcf5c25f24e081026d4138e72de308c2287bd31d8649eb94c308a0), costliest 1216301 compute units (61550514a1b62527e3f4607c7396399845e9a563ca0a452314978adf79cd7de2)
+accounts the ledger did not hold before their first use in these logs: 1 (471y3SBY5ZVaTitWeMu5gnRKv8iUbTkNjVGNnAZXywuK)
+accounts the tunnel names or named as key 4 in these logs: 0 never created, 6 hold only the hash of their last move, 1 not used in these logs and hold only a hash, 0 wrong
+stored after on chain 35137765, last round of these logs 35137765: equal
+tunnel Fcbhe12v9bFv3tKXfsHR4XFXeKRGtEbZn6CEE6LMdYtQ holds 120598320 lamports
+recoveries 1, key 4 stored on chain is the last one named: True
+exit 0 end 2026-12-25T17:16:27Z
+== the tunnel of two people created in these logs, Gd1cs5c5uSXrVKfUZPyp3M5dyUFRNqjPhzjMxBPooG3g
+start 2026-12-25T17:14:04Z
+key 4 the tunnel stored when these logs began: 5SyT9GwuQiMw9uwRwacKxXUA8FcDzoTjzZB4vo8PQ7VU
+transactions 9, failing any check 0, commands that sent nothing 0, commands that did not land 0, own moves 0
+moment: 1 distinct signer combinations on chain: {"mldsa44+mldsa44": 1}
+manual: 1 distinct signer combinations on chain: {"xmss+xmss": 1}
+moment path, whose check stood first as the round asked: person 1 in 1, person 2 in 0
+key 4 signed with: {"mldsa44": 1}
+schemes of the keys moved to: {"falcon512": 2, "mayo2": 2, "xmss": 1}
+keys shown, by scheme and the transactions it took: {"mldsa44 in 1": 3, "xmss in 1": 2}
+moment: 1 landed, seconds to show 0.9 to 0.9 (median 0.9), bytes 5968 to 5968, compute 791199 to 791199, seconds from the round to finalized 2.1 to 2.1 (median 2.1)
+manual: 1 landed, seconds to show 0.9 to 0.9 (median 0.9), bytes 5290 to 5290, compute 349581 to 349581
+largest transaction 5968 bytes (53cac1677da3308ae3f1ef17456862ba80dc074c53b25e75c55cf7b29e87c1c4), costliest 1130876 compute units (e367d039c23776b7cf5b1eea22cbecb4409b83e4cf15705781e3428fa24283c8)
+accounts the ledger did not hold before their first use in these logs: 5 (36Qq2com31DXtmufjrTLmAf4vgHuBbjZ6dFJxg3nU38C 5SyT9GwuQiMw9uwRwacKxXUA8FcDzoTjzZB4vo8PQ7VU 82CzuKH1ENThhd8GTNxdLoxCDhMo8EvNYzfgLxY3dUSH A2nw9yNLwzw2QHRX8hQgW8nM5SP2TeGqtiVPtLEPX4br HjZg6xXzSL2LuY6SNgTWBbtrKz8PXFzG8nXnjNwMWTH)
+accounts the tunnel names or named as key 4 in these logs: 5 never created, 5 hold only the hash of their last move, 0 not used in these logs and hold only a hash, 0 wrong
+stored after on chain 35138387, last round of these logs 35138387: equal
+tunnel Gd1cs5c5uSXrVKfUZPyp3M5dyUFRNqjPhzjMxBPooG3g holds 7489200 lamports
+recoveries 0, key 4 stored on chain is the last one named: True
+exit 0 end 2026-12-25T17:14:07Z
+== the tunnel of one person created in these logs, 7Gpp9iqVzCh91uzgtyVMKMSSy3UkwPrqxaMkXYrGZBf2
+start 2026-12-25T17:14:07Z
+key 4 the tunnel stored when these logs began: 5X4Gdcde1YzU9ocThNNTJ5ZTMu3MtGBUiVSgw7XYZu4w
+transactions 7, failing any check 0, commands that sent nothing 0, commands that did not land 0, own moves 0
+moment: 1 distinct signer combinations on chain: {"falcon512": 1}
+manual: 1 distinct signer combinations on chain: {"xmss": 1}
+key 4 signed with: {"mldsa44": 1}
+schemes of the keys moved to: {"mayo2": 2, "xmss": 1}
+keys shown, by scheme and the transactions it took: {"falcon512 in 1": 1, "mldsa44 in 1": 1, "xmss in 1": 1}
+moment: 1 landed, seconds to show 0.9 to 0.9 (median 0.9), bytes 1675 to 1675, compute 432794 to 432794, seconds from the round to finalized 2.0 to 2.0 (median 2.0)
+manual: 1 landed, seconds to show 0.8 to 0.8 (median 0.8), bytes 4125 to 4125, compute 308342 to 308342
+largest transaction 4125 bytes (17957c0fe602807a5733630b978fba2bcd952b792469ae2de0dba84fef3adcdb), costliest 1127814 compute units (34c5f1e89250fbce72e87cc58c68f86931f9af0587324858b7b04d606cb2a6e0)
+accounts the ledger did not hold before their first use in these logs: 3 (4Kojj2qpyYg129veGka98tXpwdhKfnDXiAqLQKZTcaP4 5X4Gdcde1YzU9ocThNNTJ5ZTMu3MtGBUiVSgw7XYZu4w AUru9NhFwzMyQShnu4nasnwViJ8xKsvh1nDFEMkD5bvj)
+accounts the tunnel names or named as key 4 in these logs: 3 never created, 3 hold only the hash of their last move, 0 not used in these logs and hold only a hash, 0 wrong
+stored after on chain 35138451, last round of these logs 35138451: equal
+tunnel 7Gpp9iqVzCh91uzgtyVMKMSSy3UkwPrqxaMkXYrGZBf2 holds 6598320 lamports
+recoveries 0, key 4 stored on chain is the last one named: True
+exit 0 end 2026-12-25T17:14:09Z

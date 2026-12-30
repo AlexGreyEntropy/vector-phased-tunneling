@@ -1,0 +1,34 @@
+2026-12-28T03:18:17Z group list: client/src/sealed.rs, 10 faults, tests in stages: --test sealed --test terminal -- --test-threads=2 / --test chain --test at_once --bin vt -- --test-threads=2; program file at the start 63d6bc800cdcbb3f
+2026-12-28T03:33:19Z baseline --test sealed --test terminal -- --test-threads=2 exit 0 ok: test result: ok. 37 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 49.60s test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 17.55s
+2026-12-28T03:47:25Z baseline --test chain --test at_once --bin vt -- --test-threads=2 exit 0 ok: test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.11s test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 750.91s test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.61s
+2026-12-28T03:49:03Z B01 the check is skipped in opened: CAUGHT by 5 test(s): a_folder_stopped_before_its_mark_gets_the_mark_and_keeps_its_list, a_listed_plain_key_file_that_changed_is_refused, a_plain_key_file_of_a_folder_the_run_did_not_open_is_refused
+2026-12-28T03:50:31Z B02 the check is skipped in Seal::open: CAUGHT by 1 test(s): a_plain_winternitz_key_put_in_a_listed_folder_is_refused
+2026-12-28T03:51:59Z B03 the SHA-256 is not compared: CAUGHT by 1 test(s): a_listed_plain_key_file_that_changed_is_refused
+2026-12-28T03:53:30Z B04 the list leaves out the plain chain files: CAUGHT by 2 test(s): a_plain_chain_file_made_before_is_read_and_written_sealed_at_its_next_value, the_first_opening_lists_every_plain_key_file_with_its_sha256_and_marks_the_folder_file
+2026-12-28T03:54:50Z B05 the folder file is not marked: CAUGHT by 2 test(s): a_marked_folder_without_its_list_is_refused, the_first_opening_lists_every_plain_key_file_with_its_sha256_and_marks_the_folder_file
+2026-12-28T03:56:10Z B06 a marked folder without its list gets a new list: CAUGHT by 1 test(s): a_marked_folder_without_its_list_is_refused
+2026-12-28T03:57:28Z B07 a folder stopped before its mark is listed again: CAUGHT by 1 test(s): a_folder_stopped_before_its_mark_gets_the_mark_and_keeps_its_list
+2026-12-28T04:10:45Z B08 folder.keys is written in place: SURVIVED
+2026-12-28T04:12:01Z B09 folder.keys is sealed under another name: CAUGHT by 6 test(s): a_folder_stopped_before_its_mark_gets_the_mark_and_keeps_its_list, lock_files_records_the_join_file_and_the_identity_are_never_listed, the_first_folder_file_is_made_only_when_the_passphrase_given_again_is_the_same
+2026-12-28T04:13:26Z B10 a plain file of a folder the run did not open is read: CAUGHT by 1 test(s): a_plain_key_file_of_a_folder_the_run_did_not_open_is_refused
+2026-12-28T04:13:26Z 9 of 10 faults caught; file restored and the same as before: True; program file the same as at the start: True
+2026-12-28T05:16:00Z group list: client/src/sealed.rs, 12 faults, tests in stages: --test sealed --test terminal -- --test-threads=2 / --test chain --test at_once --bin vt -- --test-threads=2; program file at the start 63d6bc800cdcbb3f
+2026-12-28T05:25:40Z baseline --test sealed --test terminal -- --test-threads=2 exit 0 ok: test result: ok. 40 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 46.63s test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.21s
+2026-12-28T05:41:07Z baseline --test chain --test at_once --bin vt -- --test-threads=2 exit 0 ok: test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.73s test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 741.58s test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.38s
+2026-12-28T05:42:25Z B08 folder.keys is written in place: CAUGHT by 2 test(s): a_link_left_at_the_place_of_folder_keys_is_replaced_and_nothing_is_written_where_it_points, a_link_planted_where_vt_writes_the_new_list_is_refused_and_not_followed
+2026-12-28T05:43:46Z B11 the new list file is opened even when something stands at its name: CAUGHT by 1 test(s): a_link_planted_where_vt_writes_the_new_list_is_refused_and_not_followed
+2026-12-28T05:45:04Z B13 a key file written again follows a link in its place: CAUGHT by 1 test(s): a_key_file_written_again_is_not_written_through_a_link_in_its_place
+2026-12-28T05:45:04Z 3 of 3 faults caught; file restored and the same as before: True; program file the same as at the start: True
+2026-12-28T05:45:04Z group listchain: client/src/chain.rs, 1 faults, tests in stages: --test chain --test sealed -- --test-threads=2 / --test at_once -- --test-threads=2; program file at the start 63d6bc800cdcbb3f
+2026-12-28T05:46:16Z baseline --test chain --test sealed -- --test-threads=2 exit 0 ok: test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.66s test result: ok. 40 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 45.39s
+2026-12-28T05:58:05Z baseline --test at_once -- --test-threads=2 exit 0 ok: test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 742.71s
+2026-12-28T05:59:15Z B12 the new chain file is opened even when something stands at its name: CAUGHT by 1 test(s): a_link_planted_where_the_new_chain_file_is_written_is_refused_and_not_followed
+2026-12-28T05:59:15Z 1 of 1 faults caught; file restored and the same as before: True; program file the same as at the start: True
+2026-12-28T05:59:15Z group listmain: client/src/main.rs, 1 faults, tests in stages: --bin vt --test terminal -- --test-threads=2; program file at the start 63d6bc800cdcbb3f
+2026-12-28T06:00:03Z baseline --bin vt --test terminal -- --test-threads=2 exit 0 ok: test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.82s test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.40s
+2026-12-28T06:00:43Z B14 a kept file follows a link in its place: CAUGHT by 1 test(s): tests::a_file_kept_again_is_not_written_through_a_link_in_its_place
+2026-12-28T06:00:43Z 1 of 1 faults caught; file restored and the same as before: True; program file the same as at the start: True
+2026-12-28T11:34:47Z group liststore: client/src/store.rs, 1 faults, tests in stages: --test winternitz -- --test-threads=2; program file at the start 63d6bc800cdcbb3f
+2026-12-28T11:44:07Z baseline --test winternitz -- --test-threads=2 exit 0 ok: test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 23.07s
+2026-12-28T11:46:52Z B15 a record follows a link in its place: CAUGHT by 1 test(s): a_record_is_not_written_through_a_link_in_its_place
+2026-12-28T11:46:52Z 1 of 1 faults caught; file restored and the same as before: True; program file the same as at the start: True

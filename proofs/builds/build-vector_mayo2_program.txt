@@ -1,0 +1,33 @@
+== vector_mayo2_program start 2026-12-24T02:09:15Z
+$ solana-verify build <repo> --workspace-path <repo>/vendor/blueshift/vector-mayo2 --library-name vector_mayo2_program --arch v3
+Mounting path: <repo>
+Workspace path: <repo>/vendor/blueshift/vector-mayo2
+Found docker image for Solana version 4.3.0
+Workdir: /build
+Building program at /build//vendor/blueshift/vector-mayo2/program/
+Building manifest path: /build//vendor/blueshift/vector-mayo2/program/Cargo.toml
+No Docker resource limits are set.
+You can set the SVB_DOCKER_MEMORY_LIMIT and SVB_DOCKER_CPU_LIMIT environment variables to limit Docker resources.
+For example: SVB_DOCKER_MEMORY_LIMIT=2g SVB_DOCKER_CPU_LIMIT=2.
+Using container Rust toolchain: 1.97.1-x86_64-unknown-linux-gnu
+   Compiling five8_core v1.0.0
+   Compiling solana-define-syscall v5.4.0
+   Compiling solana-program-error v3.0.1
+   Compiling solana-mayo2 v0.0.1 (https://github.com/blueshift-gg/solana-mayo2?rev=ac8a344#ac8a344e)
+   Compiling solana-shake v0.1.1
+   Compiling five8 v1.0.0
+   Compiling five8_const v1.0.0
+   Compiling solana-address v2.10.0
+   Compiling solana-account-view v3.0.0
+   Compiling vector-mayo2 v0.1.0-rc.2 (/build/vendor/blueshift/vector-mayo2/sdk)
+   Compiling solana-instruction-view v3.1.0
+   Compiling pinocchio v0.12.0
+   Compiling vector-interface v0.2.0-rc.2 (/build/vendor/blueshift/vector/crates/verifier)
+   Compiling vector-mayo2-program v0.1.0-rc.2 (/build/vendor/blueshift/vector-mayo2/program)
+    Finished `release` profile [optimized] target(s) in 7.33s
+Finished building program
+Program Solana version: v4.3.0
+Docker image Solana version: v4.3.0
+013a22435fb0062d9af2eb5f75f77cbaec5ef3456e7cd9e9150f030da716a396
+== vector_mayo2_program exit 0 end 2026-12-24T02:09:33Z
+== vector_mayo2_program sha256 939ef3fd6d739b86559e33a4a7404d4138882b5aa252075733a800100c523384 bytes 267608 verify_hash 013a22435fb0062d9af2eb5f75f77cbaec5ef3456e7cd9e9150f030da716a396

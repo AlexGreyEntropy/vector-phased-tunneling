@@ -1,0 +1,17 @@
+{
+  "name": "Vector Ed25519",
+  "logo": "",
+  "description": "Ed25519 verifier for Vector accounts",
+  "project_url": "https://github.com/blueshift-gg/vector-ed25519",
+  "contacts": [],
+  "policy": "",
+  "preferred_languages": [
+    "en"
+  ],
+  "source_code": "https://github.com/blueshift-gg/vector-ed25519",
+  "source_release": "v0.1.0-rc.2",
+  "source_revision": "11d3c4c811eae91834e55c28c803fd7b7eba5311",
+  "auditors": [],
+  "sdk": "https://github.com/blueshift-gg/vector-ed25519/tree/master/sdk",
+  "version": "0.1.0-rc.2"
+}

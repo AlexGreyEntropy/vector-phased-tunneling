@@ -1,0 +1,27 @@
+start 2026-12-25T16:47:20Z
+transactions 35, failing any check 0
+account create mldsa44   CFx5TetzxWGnQJxoyT7V2kPVjp9EUPUcLm7rMBCrdasz: 3 transactions, Vector instruction codes [2], 286 to 1598 bytes, 181889 to 506678 compute units, the account holds 153788160 lamports after it
+account create falcon512 EyiVh5ERy26WuUWoVJ3YEZZPrm9vNRTXykJW6yVbYzei: 1 transactions, Vector instruction codes [2], 1310 to 1310 bytes, 6988 to 6988 compute units, the account holds 8797440 lamports after it
+account create mayo2     7dfoot6GAWjwAHmNypGR3wyBWFN1B3v3p1gWXwLqN5oX: 12 transactions, Vector instruction codes [2], 286 to 3214 bytes, 392441 to 609283 compute units, the account holds 855244800 lamports after it
+account create xmss      2nZ4BdDKMgCav836NbQiz2HouEkyieWE7Z9zaQTkae9b: 1 transactions, Vector instruction codes [2], 331 to 331 bytes, 7994 to 7994 compute units, the account holds 1983600 lamports after it
+alone mldsa44   v2 no error, 2775 bytes, 262564 compute units, instructions ['ML-DSA-44', 'Vector', 'Vector'], account change -1000000, payer change 995000
+alone falcon512 v2 no error, 1021 bytes, 176599 compute units, instructions ['Falcon-512', 'Vector', 'Vector'], account change -1000000, payer change 995000
+alone mayo2     v2 no error, 594 bytes, 435517 compute units, instructions ['MAYO-2', 'Vector', 'Vector'], account change -1000000, payer change 995000
+alone xmss      v2 no error, 1401 bytes, 40501 compute units, instructions ['XMSS', 'Vector', 'Vector'], account change -1000000, payer change 995000
+pair  mldsa44   + mldsa44   v2 no error, 5234 bytes, 522814 compute units, instructions ['ML-DSA-44', 'ML-DSA-44', 'Vector', 'Vector'], first account change -1000000, second account change 0, payer change 995000, Advance lists both: True
+pair  mldsa44   + falcon512 v2 no error, 3512 bytes, 426739 compute units, instructions ['ML-DSA-44', 'Falcon-512', 'Vector', 'Vector'], first account change -1000000, second account change 0, payer change 995000, Advance lists both: True
+pair  mldsa44   + mayo2     v2 no error, 3085 bytes, 687547 compute units, instructions ['ML-DSA-44', 'MAYO-2', 'Vector', 'Vector'], first account change -1000000, second account change 0, payer change 995000, Advance lists both: True
+pair  mldsa44   + xmss      v2 no error, 3892 bytes, 300284 compute units, instructions ['ML-DSA-44', 'XMSS', 'Vector', 'Vector'], first account change -1000000, second account change 0, payer change 995000, Advance lists both: True
+pair  falcon512 + falcon512 v2 no error, 1726 bytes, 340384 compute units, instructions ['Falcon-512', 'Falcon-512', 'Vector', 'Vector'], first account change -1000000, second account change 0, payer change 995000, Advance lists both: True
+pair  falcon512 + mayo2     v2 no error, 1331 bytes, 586990 compute units, instructions ['Falcon-512', 'MAYO-2', 'Vector', 'Vector'], first account change -1000000, second account change 0, payer change 995000, Advance lists both: True
+pair  falcon512 + xmss      v2 no error, 2138 bytes, 214220 compute units, instructions ['Falcon-512', 'XMSS', 'Vector', 'Vector'], first account change -1000000, second account change 0, payer change 995000, Advance lists both: True
+pair  mayo2     + mayo2     v2 no error, 872 bytes, 857448 compute units, instructions ['MAYO-2', 'MAYO-2', 'Vector', 'Vector'], first account change -1000000, second account change 0, payer change 995000, Advance lists both: True
+pair  mayo2     + xmss      v2 no error, 1711 bytes, 466874 compute units, instructions ['MAYO-2', 'XMSS', 'Vector', 'Vector'], first account change -1000000, second account change 0, payer change 995000, Advance lists both: True
+pair  xmss      + xmss      v2 no error, 2486 bytes, 78130 compute units, instructions ['XMSS', 'XMSS', 'Vector', 'Vector'], first account change -1000000, second account change 0, payer change 995000, Advance lists both: True
+pairs landed: 10, distinct: 10
+largest transaction 5234 bytes (38f6e9f934598448d69e1dc7a5bac811b717586f4a7bbd8c861d599357eb0d11), costliest 857448 compute units (c655aa665a7ee6b0963e69a0e9d8d3e961980b11f7abd405a2a10756ba2c7e32)
+account mldsa44   CFx5TetzxWGnQJxoyT7V2kPVjp9EUPUcLm7rMBCrdasz now: owner is Vector True, 21968 bytes, 168788160 lamports
+account falcon512 EyiVh5ERy26WuUWoVJ3YEZZPrm9vNRTXykJW6yVbYzei now: owner is Vector True, 1136 bytes, 24797440 lamports
+account mayo2     7dfoot6GAWjwAHmNypGR3wyBWFN1B3v3p1gWXwLqN5oX now: owner is Vector True, 122752 bytes, 872244800 lamports
+account xmss      2nZ4BdDKMgCav836NbQiz2HouEkyieWE7Z9zaQTkae9b now: owner is Vector True, 157 bytes, 19983600 lamports
+check_final_schemes exit 0 at 2026-12-25T16:47:33Z

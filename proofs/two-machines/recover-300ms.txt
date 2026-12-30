@@ -1,0 +1,30 @@
+== vt tunnel recover --people 2 --person1 mayo2 --as 1 --connect 172.17.0.3:7000 || tunnel recover --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <the new key 4> 2026-12-25T08:36:57Z
+P1 +0.416 | the new key 4 is J9Gy6tPtjEiwsgiJa5wArx89ZRhrARQhdVCfwx7Y72Rx
+P1 +0.418 | type its first 8 characters to go on:
+P2 +1.497 | waiting for the other person on port 7000
+P- +1.497 | -- typed by the driver on person 1's side: J9Gy6tPt
+P2 +3.076 | the other person is connected
+P2 +3.869 | sent 67cd9bd525f847fe8f942bb5ca367a49c1997c5ee29a93d097cf84a2eb7a81e4 (1620 bytes)
+P2 +4.527 | finalized in slot 773701 fee 5000 compute 1115426
+P2 +4.528 | the signers are shown after 0.8 seconds
+P1 +5.155 | sent f08c7168846e92e9a3fa8647f8d86c24dceb05f2841dad4403ef5f60a1d64a73 (3225 bytes)
+P1 +5.158 | sent 479acb5433ef37132c930d3158ade0b9016f171bed157283aa5abeae668d54e7 (1620 bytes)
+P1 +5.787 | finalized in slot 773707 fee 5000 compute 1115435
+P1 +5.815 | finalized in slot 773707 fee 5000 compute 965315
+P1 +5.908 | sent bc8a7bea9ca200d0996ca63401f04daa2dac61690ce1f542a54702270c356929 (297 bytes)
+P1 +5.925 | sent bc6f1101dfef85a755660b2a9c88fff2a933ab75e566865eddf04917249228d3 (297 bytes)
+P1 +5.930 | sent 6896eb799c89a2ac7a56c8c36846d2fa3f36d6bdb6c6e0dcc0c04edefcd39304 (297 bytes)
+P1 +5.955 | sent 9549e5874dfbe78b177c83af9b1d1bed932d836f155c632b6403aac31e9bdcf2 (297 bytes)
+P1 +5.967 | sent fd616e90ee6025395917302c5647ad6d95fdd8f3ac3f21f603ac179b40fb1f42 (297 bytes)
+P1 +6.551 | finalized in slot 773711 fee 5000 compute 1201253
+P1 +6.571 | finalized in slot 773711 fee 5000 compute 1213362
+P1 +6.582 | finalized in slot 773711 fee 5000 compute 1206464
+P1 +6.582 | finalized in slot 773711 fee 5000 compute 1176938
+P1 +6.625 | finalized in slot 773711 fee 5000 compute 1086091
+P1 +6.626 | the signers are shown after 3.2 seconds
+P1 +7.994 | sent 3c6c90e6bd9db8536d555b60218648ad4ecf80034794f6854a135404a2536f74 (5874 bytes)
+P2 +8.150 | key 4 is now J9Gy6tPtjEiwsgiJa5wArx89ZRhrARQhdVCfwx7Y72Rx
+P2 +8.160 | exit 0
+P1 +8.661 | finalized in slot 773721 fee 5000 compute 963225
+P1 +8.662 | key 4 is now J9Gy6tPtjEiwsgiJa5wArx89ZRhrARQhdVCfwx7Y72Rx
+P1 +8.673 | exit 0

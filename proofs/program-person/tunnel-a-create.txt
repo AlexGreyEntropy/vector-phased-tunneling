@@ -1,0 +1,22 @@
+== vt tunnel create --people 2 --program2 35r8GUC9pYmHHsCr53ZLyZt5WghMbPYn8c9mPhtrmDNh 2026-12-25T05:35:58Z
++0.463 | error: 35r8GUC9pYmHHsCr53ZLyZt5WghMbPYn8c9mPhtrmDNh is not a program
+exit 1
+== vt tunnel create --people 2 --program2 HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A --with /dev/null 2026-12-25T05:35:58Z
++0.005 | error: usage: vt tunnel <create [--with <file>] [--program1 <address>] [--program2 <address>] | join | fund <lamports> | moment <lamports> | manual <lamports> [--person1 <scheme>] [--person2 <scheme>] | recover [--person1 <scheme>] [--person2 <scheme>]> --people <1 | 2> [--as 1 --connect <host:port> | --as 2 --listen <port> --to <address>]
+exit 1
+== vt tunnel create --people 2 --program2 HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A --as 1 --connect 127.0.0.1:7000 2026-12-25T05:35:58Z
++0.005 | error: usage: vt tunnel <create [--with <file>] [--program1 <address>] [--program2 <address>] | join | fund <lamports> | moment <lamports> | manual <lamports> [--person1 <scheme>] [--person2 <scheme>] | recover [--person1 <scheme>] [--person2 <scheme>]> --people <1 | 2> [--as 1 --connect <host:port> | --as 2 --listen <port> --to <address>]
+exit 1
+== vt tunnel create --people 2 --program2 HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A 2026-12-25T05:35:58Z
++0.384 | tunnel account B5w2Hoir7TZEM4VjV7gAvtCgLtfJgz13EPhggFaxwadU
++0.533 | sent 75ff49e894494c7cd854e38c1ddb14b09d840ceac38a0b98588d7c6ce23a3496 (691 bytes)
++1.176 | finalized in slot 716564 fee 5000 compute 11737
++1.176 | created, odds 1 in 16, window 3 rounds
+exit 0
+== vt tunnel moment 1000000 --people 2 --program2 HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A 2026-12-25T05:36:00Z
++0.005 | error: usage: vt tunnel <create [--with <file>] [--program1 <address>] [--program2 <address>] | join | fund <lamports> | moment <lamports> | manual <lamports> [--person1 <scheme>] [--person2 <scheme>] | recover [--person1 <scheme>] [--person2 <scheme>]> --people <1 | 2> [--as 1 --connect <host:port> | --as 2 --listen <port> --to <address>]
+exit 1
+== vt tunnel fund 30000000 --people 2 2026-12-25T05:36:00Z
++0.256 | sent abe01655c8ca41d781843510864eb94586d6f64061f6b4e81b6fa833843cc7bf (229 bytes)
++0.351 | finalized in slot 716568 fee 5000 compute 150
+exit 0

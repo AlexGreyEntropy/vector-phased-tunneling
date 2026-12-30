@@ -1,0 +1,7 @@
+2026-12-27T06:20:07Z phase two starts
+2026-12-27T06:20:40Z two processes, moment 1: person 1 exit 0 (round 35183020 opens for person 2; step 2 of 3 landed in slot 1639866, 0 slots after its window opened; step 3 of 3 landed in slot 1639897, 0 slots after its window opened; from the first round to finalized: 14.7 seconds), person 2 exit 0 (round 35183020 opens for person 2; step 1 of 3 landed; step 2 of 3 landed; step 3 of 3 landed)
+2026-12-27T06:20:40Z phase two done
+2026-12-27T06:20:40Z phase finish starts
+2026-12-27T06:21:45Z the process of the second step was stopped after it
+2026-12-27T06:21:47Z vt tunnel finish: exit 0
+2026-12-27T06:21:47Z phase finish done

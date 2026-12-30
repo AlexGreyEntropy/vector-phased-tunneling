@@ -1,0 +1,54 @@
+== the test suite of vendor/blueshift/vector-falcon512: cargo test --release --locked --workspace --no-fail-fast -j 2, start 2026-12-25T20:18:17Z
+== the program files the tests load, with their SHA-256:
+02e882074e3f38f4ea117fdd30c1f01e4a9a0a86a335ad0016199a1b0b679c18  vendor/blueshift/vector-falcon512/target/deploy/vector_falcon512_program.so
+ce010de91ede3485e05ce00bbbff18b37431837f2e1cc1859aa6c053bc87d36d  vendor/blueshift/vector/crates/testing/vector.so
+== the run, without the lines of the compiler:
+     Running unittests src/lib.rs (<target>/release/deps/vector_falcon512-e9579e7cebc0a5a4)
+
+running 1 test
+test test_id ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<target>/release/deps/vector_falcon512_program-ce84f07bcfc265f5)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/verify.rs (<target>/release/deps/verify-708066ccf9e96ac6)
+
+running 18 tests
+test an_answer_that_is_no_signature_is_refused_before_the_next_key_signs ... ok
+test advance_refuses_the_instructions_in_another_order ... ok
+test a_verify_of_a_program_the_account_does_not_name_is_refused ... ok
+test advance_refuses_a_verify_of_another_message ... ok
+test advance_empty ... ok
+test advance_refuses_to_go_without_its_verify ... ok
+test the_idl_is_the_verify_the_sdk_builds ... ok
+test advance_refuses_a_verify_of_another_account ... ok
+test advance_round_trips_spl_mint_authority ... ok
+test the_typescript_sdk_builds_what_this_one_does ... ok
+test close_via_advance ... ok
+test initialize ... ok
+test verify_refuses_a_signature_of_another_length ... ok
+test verify_refuses_an_all_zero_signature ... ok
+test refusals ... ok
+test verify_refuses_an_account_whose_key_is_not_a_key ... ok
+test withdraw_via_advance ... ok
+test verify_refuses_a_signature_of_another_key ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+   Doc-tests vector_falcon512
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests vector_falcon512_program
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+== exit 0 end 2026-12-25T20:18:18Z

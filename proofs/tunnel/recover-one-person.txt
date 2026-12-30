@@ -1,0 +1,95 @@
+== vt tunnel recover --people 1 --person1 falcon512 2026-12-25T16:35:37Z
+the new key 4 is CfWJdisPpkmbkoaAxNFogGiunrgxAXpHqJVfFTs86Xtj
+type its first 8 characters to go on:
+-- typed by the driver: fWJdisPp
+error: not confirmed, nothing was sent
+exit 1
+== vt tunnel recover --people 1 --person1 falcon512 2026-12-25T16:35:37Z
+the new key 4 is 471y3SBY5ZVaTitWeMu5gnRKv8iUbTkNjVGNnAZXywuK
+type its first 8 characters to go on:
+-- typed by the driver: 471y3SBY
+sent 45bf013f42888e01426fa2edf4ca27f666f6320666f483494d4324aad91f7fc1 (1310 bytes)
+sent 09a52572aaed88abb0e64c7d2b5e6fcfd5059f8463f815ec7d2ca7499100efc2 (331 bytes)
+finalized in slot 924795 fee 5000 compute 2168
+finalized in slot 924795 fee 5000 compute 2662
+the signers are shown after 1.0 seconds
+sent d518a2c97d8374e15c8a444f0a6b918838e9bfad639b6393867c434c459e8903 (2356 bytes)
+finalized in slot 924800 fee 5000 compute 220539
+key 4 is now 471y3SBY5ZVaTitWeMu5gnRKv8iUbTkNjVGNnAZXywuK
+exit 0
+== vt tunnel manual 1000000 --people 1 --person1 xmss 2026-12-25T16:35:40Z
+sent 0b32803f3651a89a7199242a9597cbc9265adfabe3c7bf616cf962496b86ac9d (331 bytes)
+sent eaa50fe6e13186fc38b75e013e866821fbcb569dbfc69a7578522b662f10c538 (1620 bytes)
+finalized in slot 924811 fee 5000 compute 2168
+finalized in slot 924811 fee 5000 compute 1132465
+the signers are shown after 0.9 seconds
+sent fbc4bc192a17dc8391260041eceb2d5086cb0de0c73636341908a2661cb6c4a7 (4125 bytes)
+finalized in slot 924815 fee 5000 compute 308170
+exit 0
+== vt tunnel manual 1000000 --people 1 --person1 mldsa44 2026-12-25T16:35:44Z
+sent e9d545c392487741425bd2f3fb990e8287d67778c1262402205fede6a0ec7233 (1620 bytes)
+sent 40bab3a12237c2f15f2e538e62e8e5b18989f3b73f5bf6934813e1d39a794244 (1310 bytes)
+finalized in slot 924825 fee 5000 compute 2662
+finalized in slot 924825 fee 5000 compute 1116017
+the signers are shown after 1.0 seconds
+sent fb9ceae233f5d7951f1a5918fc236964d179b90422c16dba5652a1ca31b91484 (3745 bytes)
+finalized in slot 924830 fee 5000 compute 434937
+exit 0
+== vt tunnel moment 1000000 --people 1 2026-12-25T16:35:47Z
+round 35137727 does not open the tunnel
+round 35137728 does not open the tunnel
+round 35137729 does not open the tunnel
+round 35137730 does not open the tunnel
+round 35137731 does not open the tunnel
+round 35137732 does not open the tunnel
+round 35137733 does not open the tunnel
+round 35137734 does not open the tunnel
+round 35137735 does not open the tunnel
+round 35137736 does not open the tunnel
+round 35137737 does not open the tunnel
+round 35137738 does not open the tunnel
+round 35137739 does not open the tunnel
+round 35137740 does not open the tunnel
+round 35137741 does not open the tunnel
+round 35137742 does not open the tunnel
+round 35137743 does not open the tunnel
+round 35137744 does not open the tunnel
+round 35137745 does not open the tunnel
+round 35137746 does not open the tunnel
+round 35137747 does not open the tunnel
+round 35137748 does not open the tunnel
+round 35137749 does not open the tunnel
+round 35137750 does not open the tunnel
+round 35137751 does not open the tunnel
+round 35137752 does not open the tunnel
+round 35137753 does not open the tunnel
+round 35137754 does not open the tunnel
+round 35137755 does not open the tunnel
+round 35137756 does not open the tunnel
+round 35137757 does not open the tunnel
+round 35137758 does not open the tunnel
+round 35137759 does not open the tunnel
+round 35137760 does not open the tunnel
+round 35137761 does not open the tunnel
+round 35137762 does not open the tunnel
+round 35137763 does not open the tunnel
+round 35137764 does not open the tunnel
+round 35137765 opens the tunnel
+person 1 draws account 3 (mayo2)
+sent 837833124dcc03f493ed3a1532dca09caa156b4c56846d0ebbd4fb79db167e26 (3225 bytes)
+finalized in slot 925441 fee 5000 compute 965315
+sent 54b3901f62f471f94b03212e9992acdb95317988657cfdfcc8d53f602f3a11ec (297 bytes)
+sent ba5d75dc2d6b7edabe7ff6c25f41cb7e2e7002e97c7099a5a9f4b65eaf737257 (297 bytes)
+sent 1fa89bad83de5aa26e3e42d4ec7f68d085b3675d11c01974ca2be62b965c90c8 (297 bytes)
+sent e3aaac9145db137dbd4535c80c4d7ff37935a11df5f842792b163512b0fcaee1 (297 bytes)
+sent 3858e16b6c04e350ed916f0c245f8c8b829390003b6bd8126b3b4e3833330a8a (297 bytes)
+finalized in slot 925443 fee 5000 compute 1201253
+finalized in slot 925443 fee 5000 compute 1206464
+finalized in slot 925443 fee 5000 compute 1213362
+finalized in slot 925443 fee 5000 compute 1176938
+finalized in slot 925443 fee 5000 compute 1086091
+the signers are shown after 1.1 seconds
+sent 881fd7523e141bfa02ae128a7d4deb43189093e03424622e7830f1e3806b086c (1248 bytes)
+finalized in slot 925448 fee 5000 compute 694727
+from the round to finalized: 2.5 seconds
+exit 0

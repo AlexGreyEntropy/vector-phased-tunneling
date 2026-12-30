@@ -1,0 +1,82 @@
+== vt tunnel recover --people 2 --person1 mldsa44 --person2 xmss 2026-12-25T16:35:04Z
+the new key 4 is GqV3HhVvA5nydUvMQzKWR89rB15iTvEEe2ob7kptbs8r
+type its first 8 characters to go on:
+-- typed by the driver: qV3HhVvA
+error: not confirmed, nothing was sent
+exit 1
+== vt tunnel recover --people 2 --person1 mldsa44 --person2 xmss 2026-12-25T16:35:04Z
+the new key 4 is BaVhHc1H6CxmVVa1poP6YFPgKVmug1FCXJs7deRJ9VV2
+type its first 8 characters to go on:
+-- typed by the driver: BaVhHc1H
+sent fc41d6f179e55e9a222022f0d40fde8614ce158e6ce486d8aad671c70ab0f9cc (1620 bytes)
+sent 8f7d6ec72ac3221dea55999a86b08b342986aba6b4da53f764240e02b26e47de (331 bytes)
+sent 04074ca595fbbb4934b1adc63fae1f0abf479269335e56dd0fdadacc3d51d4d4 (1310 bytes)
+finalized in slot 924626 fee 5000 compute 2168
+finalized in slot 924626 fee 5000 compute 1115465
+finalized in slot 924627 fee 5000 compute 2662
+the signers are shown after 0.9 seconds
+sent ebfb593db2f15f3d71f627cd19aa364eae997f4f1850e8499de77ff3fd15674d (4927 bytes)
+finalized in slot 924631 fee 5000 compute 483903
+key 4 is now BaVhHc1H6CxmVVa1poP6YFPgKVmug1FCXJs7deRJ9VV2
+exit 0
+== vt tunnel manual 1000000 --people 2 --person1 mayo2 --person2 falcon512 2026-12-25T16:35:08Z
+sent e3df6e335b61348006489e46d77286a7a426a33a9a9291da39e57246508f2bc4 (3225 bytes)
+sent 87545809d9d910c4fb03c727cba2ed6ea753dd8d2c183ac22c47c51acc52ac40 (1310 bytes)
+sent 73c1bc42711a081caea35fc5efe53bf4c1aa30c8c5b970169499be9a7c8f45af (1620 bytes)
+finalized in slot 924643 fee 5000 compute 965315
+finalized in slot 924643 fee 5000 compute 2662
+finalized in slot 924643 fee 5000 compute 1125574
+sent b0aec8c773b5d31a743c6a8feb6bcc5ccc2db937fa8e580e2befa25cfcd93abd (297 bytes)
+sent f1c0acf08ed6f07a019a4d6b98f3ed6fa718d093639877dc78b00b76cc65bae8 (297 bytes)
+sent 4611331ce4b5bf9dc23428d20775e9c12ce25f5f75febc2a399382eb14acddc0 (297 bytes)
+sent 10e21ac4344ee199d1e6078fe44d3b44ac97dbb4ebe2032999f1f0403bb3425b (297 bytes)
+sent f643dd1e7a61bc86b909395eafe23a2b1ea89e7ceb862d670e79c6dad2203125 (297 bytes)
+finalized in slot 924647 fee 5000 compute 1201253
+finalized in slot 924647 fee 5000 compute 1206464
+finalized in slot 924647 fee 5000 compute 1213362
+finalized in slot 924647 fee 5000 compute 1176938
+finalized in slot 924647 fee 5000 compute 1086091
+the signers are shown after 1.8 seconds
+sent c4362e5115a80ed8166efd2ad3fd24bb215ce9286f2da13b2503bab5c0a635a3 (4103 bytes)
+finalized in slot 924653 fee 5000 compute 865829
+exit 0
+== vt tunnel manual 1000000 --people 2 --person1 falcon512 --person2 falcon512 2026-12-25T16:35:13Z
+sent a9426c6ddb6db0a81b8033d2413885d257276b287e341a701344cb66e29c87bc (1310 bytes)
+sent 234b46e95eb38fd2bc9aaa6eb83371b23068130d9f9fbdd782c028167961c579 (1310 bytes)
+sent 7dd0638355c2d8f2693ec14444e47a8de321c4ce89ca2bb30a78302dbdf545e8 (3225 bytes)
+finalized in slot 924668 fee 5000 compute 2662
+finalized in slot 924668 fee 5000 compute 2662
+finalized in slot 924668 fee 5000 compute 965315
+sent 07e82c5d84d96591605d8f954fd65f922a0c0ebdd78baaa4a04be5ef39c35cde (297 bytes)
+sent e766d77de51c31a592737ca14b30f3735db92e042c402019b05ca7bc8845b60a (297 bytes)
+sent d315022b9e30def9da6597ece719bbca8bdf15e6007a5cbd38cd841c442719ab (297 bytes)
+sent 2c381116f7af7dc88be6895f907cf40174faee3cfc372080452c69e76492ee38 (297 bytes)
+sent 5d756f77c4d732a7b3a491680ee387f07366b3ef740f06f85579f878a1fee4ef (297 bytes)
+finalized in slot 924672 fee 5000 compute 1203864
+finalized in slot 924672 fee 5000 compute 1180041
+finalized in slot 924672 fee 5000 compute 1209239
+finalized in slot 924672 fee 5000 compute 1216301
+finalized in slot 924672 fee 5000 compute 1089356
+the signers are shown after 1.7 seconds
+sent 3c0c4e47a6cc4b284bb705d18c66bab83b5cadff83417e95286528447760a524 (2349 bytes)
+finalized in slot 924677 fee 5000 compute 787440
+exit 0
+== vt tunnel moment 1000000 --people 2 2026-12-25T16:35:18Z
+round 35137717 does not open the tunnel
+round 35137718 does not open the tunnel
+round 35137719 does not open the tunnel
+round 35137720 does not open the tunnel
+round 35137721 does not open the tunnel
+round 35137722 does not open the tunnel
+round 35137723 opens the tunnel
+person 1 draws account 0 (xmss)
+person 2 draws account 0 (mldsa44)
+sent 4db2f3b169f44d91e74d7997cdea571fcbdfd8eee565e717021bd18e3c4af0f0 (331 bytes)
+sent 6c95c2fd87c24908a3063c91f65e9549217a9e72b553590ff99361399904ec92 (1620 bytes)
+finalized in slot 924778 fee 5000 compute 2168
+finalized in slot 924778 fee 5000 compute 1115271
+the signers are shown after 0.9 seconds
+sent 43311fba815903ce22905c6a714428e411283186d2a45355e87945e49e2e8ef7 (4594 bytes)
+finalized in slot 924783 fee 5000 compute 571823
+from the round to finalized: 2.1 seconds
+exit 0

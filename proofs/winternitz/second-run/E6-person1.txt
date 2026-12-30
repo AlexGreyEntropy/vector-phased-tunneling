@@ -1,0 +1,5 @@
+== vt tunnel manual 4000000 --people 2 --person1 falcon512 --as 1 --connect 127.0.0.1:47011 2026-12-27T04:07:23Z
+the signers are shown after 0.1 seconds
+sent 8ae536159094f52f64d11d051c141b1e81ce37c2360b9f6b6605eebeede03d09 (3005 bytes)
+finalized in slot 1597832 fee 5000 compute 378719
+exit 0 2026-12-27T04:07:25Z

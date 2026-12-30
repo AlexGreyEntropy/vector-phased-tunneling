@@ -1,0 +1,41 @@
+{
+  "name": "@blueshift-gg/vector",
+  "version": "0.2.0-rc.2",
+  "description": "TypeScript SDK for Vector: Solana accounts controlled by the keys of any verifier, which each verifier's own package makes",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blueshift-gg/vector.git",
+    "directory": "sdk/ts"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@noble/hashes": "^1.7.0"
+  },
+  "peerDependencies": {
+    "@solana/web3.js": "^3.2.1"
+  },
+  "devDependencies": {
+    "@blueshift-gg/solana-xmss": "^0.1.0",
+    "@noble/curves": "^1.8.0",
+    "@noble/post-quantum": "^0.6.1"
+  }
+}

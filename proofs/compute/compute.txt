@@ -1,0 +1,18 @@
+== python3 -I size_probe.py --live-compute <payer 2 file>: two real V2 transactions in the layout of client/src/v2.rs, sent to Edgenet (https://edgenet.solana.com) and read back by id at finalized, start 2026-12-29T14:19:56Z
+-- each: fee payer <payer 2>, one instruction to Vector (4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi) with no account and no data, the compute units below, loaded data 67108864, signed by <payer 2>
+<payer 2> holds 45399525600 lamports at the start (finalized)
+compute 1400000, 183 bytes, first byte 130 -> sent 34509abdd2ab218489bce573bfd99a1706946fe70a287e13612e1e8858374e32
+  finalized in slot 2700563, version 2, err {"InstructionError": [0, "InvalidInstructionData"]}, fee 5000, compute units consumed 45
+compute 2000000, 183 bytes, first byte 130 -> sent 09942d12f1601b7d9ddf01ab620bc2747e409e22d67b926de0fa5d214aff9c5e
+  finalized in slot 2700579, version 2, err {"InstructionError": [0, "InvalidInstructionData"]}, fee 5000, compute units consumed 45
+<payer 2> holds 45399515600 lamports at the end (finalized), 10000 less
+== end 2026-12-29T14:20:01Z
+== python3 -I size_probe.py --simulate-compute <payer 2 file>: the two transactions of --live-compute, simulated by Edgenet (https://edgenet.solana.com) with sigVerify off and replaceRecentBlockhash on, start 2026-12-29T14:39:09Z
+-- each: fee payer <payer 2>, one instruction to Vector (4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi) with no account and no data, the compute units below, loaded data 67108864, a signature of 64 zero bytes
+compute 1400000, 183 bytes, first byte 130 -> {"err": {"InstructionError": [0, "InvalidInstructionData"]}, "logs": ["Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi invoke [1]", "Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi consumed 45 of 1400000 compute units", "Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi failed: invalid instruction data"], "unitsConsumed": 45}
+compute 2000000, 183 bytes, first byte 130 -> {"err": {"InstructionError": [0, "InvalidInstructionData"]}, "logs": ["Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi invoke [1]", "Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi consumed 45 of 1400000 compute units", "Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi failed: invalid instruction data"], "unitsConsumed": 45}
+== end 2026-12-29T14:39:10Z
+== python3 -I size_probe.py --read-compute <payer 2 file> compute-live.txt: the transactions its sent lines name, asked from Edgenet (https://edgenet.solana.com) by their ids at finalized, start 2026-12-29T16:02:32Z
+34509abdd2ab218489bce573bfd99a1706946fe70a287e13612e1e8858374e32 slot 2700563, version 2, err {"InstructionError": [0, "InvalidInstructionData"]}, fee 5000, compute units consumed 45, the stored computeUnitLimit 1400000, paid by <payer 2>: True, instructions 1, all to Vector: True, log lines none
+09942d12f1601b7d9ddf01ab620bc2747e409e22d67b926de0fa5d214aff9c5e slot 2700579, version 2, err {"InstructionError": [0, "InvalidInstructionData"]}, fee 5000, compute units consumed 45, the stored computeUnitLimit 2000000, paid by <payer 2>: True, instructions 1, all to Vector: True, log lines none
+== end 2026-12-29T16:02:33Z

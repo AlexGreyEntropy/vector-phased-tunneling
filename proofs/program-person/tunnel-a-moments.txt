@@ -1,0 +1,190 @@
+== vt tunnel moment 1000000 --people 2 2026-12-25T16:40:20Z
++1.605 | round 35137818 does not open the tunnel
++4.707 | round 35137819 does not open the tunnel
++7.811 | round 35137820 does not open the tunnel
++11.635 | round 35137821 does not open the tunnel
++14.742 | round 35137822 does not open the tunnel
++17.848 | round 35137823 does not open the tunnel
++21.666 | round 35137824 does not open the tunnel
++24.776 | round 35137825 does not open the tunnel
++27.878 | round 35137826 does not open the tunnel
++30.980 | round 35137827 does not open the tunnel
++34.808 | round 35137828 does not open the tunnel
++37.915 | round 35137829 does not open the tunnel
++41.018 | round 35137830 does not open the tunnel
++44.119 | round 35137831 does not open the tunnel
++47.951 | round 35137832 does not open the tunnel
++51.053 | round 35137833 does not open the tunnel
++54.156 | round 35137834 does not open the tunnel
++57.979 | round 35137835 does not open the tunnel
++61.084 | round 35137836 does not open the tunnel
++64.187 | round 35137837 does not open the tunnel
++67.290 | round 35137838 does not open the tunnel
++71.110 | round 35137839 does not open the tunnel
++74.212 | round 35137840 does not open the tunnel
++77.319 | round 35137841 does not open the tunnel
++80.415 | round 35137842 does not open the tunnel
++84.240 | round 35137843 does not open the tunnel
++87.342 | round 35137844 does not open the tunnel
++90.446 | round 35137845 does not open the tunnel
++94.269 | round 35137846 does not open the tunnel
++97.373 | round 35137847 does not open the tunnel
++100.480 | round 35137848 does not open the tunnel
++103.585 | round 35137849 does not open the tunnel
++107.407 | round 35137850 does not open the tunnel
++110.509 | round 35137851 does not open the tunnel
++113.612 | round 35137852 does not open the tunnel
++116.721 | round 35137853 does not open the tunnel
++120.547 | round 35137854 does not open the tunnel
++123.649 | round 35137855 does not open the tunnel
++126.749 | round 35137856 does not open the tunnel
++130.571 | round 35137857 does not open the tunnel
++133.682 | round 35137858 does not open the tunnel
++136.792 | round 35137859 does not open the tunnel
++139.919 | round 35137860 does not open the tunnel
++143.768 | round 35137861 does not open the tunnel
++146.870 | round 35137862 does not open the tunnel
++149.977 | round 35137863 does not open the tunnel
++153.086 | round 35137864 does not open the tunnel
++156.909 | round 35137865 does not open the tunnel
++160.014 | round 35137866 does not open the tunnel
++163.119 | round 35137867 does not open the tunnel
++166.267 | round 35137868 does not open the tunnel
++170.113 | round 35137869 does not open the tunnel
++173.216 | round 35137870 opens the tunnel
++173.535 | person 1 draws account 3 (mldsa44)
++173.581 | person 2 draws account 1 (program)
++173.868 | sent bad04b0154fab2fa6b794d9a9ff83a6ed6e1ae55ca9c5479975b3a7e7cbc1d84 (1620 bytes)
++174.505 | finalized in slot 927099 fee 5000 compute 1119115
++174.505 | the signers are shown after 0.9 seconds
++174.829 | sent 4c82975d5e4074dad1e8e2972c1141d540d951a099cf18466d67c0a9f83bea68 (3626 bytes)
++175.466 | finalized in slot 927103 fee 5000 compute 537529
++175.467 | from the round to finalized: 2.3 seconds
+exit 0
+== vt tunnel moment 1000000 --people 2 2026-12-25T16:42:58Z
++1.756 | round 35137871 does not open the tunnel
++4.151 | round 35137872 does not open the tunnel
++7.278 | round 35137873 does not open the tunnel
++11.113 | round 35137874 does not open the tunnel
++14.250 | round 35137875 does not open the tunnel
++17.366 | round 35137876 does not open the tunnel
++20.478 | round 35137877 does not open the tunnel
++24.306 | round 35137878 does not open the tunnel
++27.424 | round 35137879 does not open the tunnel
++30.542 | round 35137880 does not open the tunnel
++33.676 | round 35137881 does not open the tunnel
++37.522 | round 35137882 does not open the tunnel
++40.642 | round 35137883 does not open the tunnel
++43.756 | round 35137884 does not open the tunnel
++46.866 | round 35137885 does not open the tunnel
++50.704 | round 35137886 does not open the tunnel
++53.840 | round 35137887 does not open the tunnel
++56.960 | round 35137888 does not open the tunnel
++60.076 | round 35137889 does not open the tunnel
++63.909 | round 35137890 does not open the tunnel
++67.024 | round 35137891 does not open the tunnel
++70.139 | round 35137892 does not open the tunnel
++73.252 | round 35137893 does not open the tunnel
++77.089 | round 35137894 does not open the tunnel
++80.235 | round 35137895 opens the tunnel
++80.406 | person 1 draws account 1 (mayo2)
++80.455 | person 2 draws account 2 (program)
++80.565 | sent 09fcf8d0d5adf9df423ea6bdd5f7199abce4e1c8cb2ea8233aa7aa5ec8d120af (3225 bytes)
++81.217 | finalized in slot 927492 fee 5000 compute 965315
++81.433 | sent 6af7057a152b8fbfbc5b5146a7f22dc95d4eee58dfdaa08ec475d89247d32227 (297 bytes)
++81.439 | sent d4fdaf1183cf55ea44bfd20ae9dd5c7fc04e43ab4e52f981ab409f181068c736 (297 bytes)
++81.439 | sent 47f18502ddfbac089df29626cb478aafe6d0802a56a4b2f2b554c94e712911d0 (297 bytes)
++81.462 | sent ad20a6051f1283cb4449247d1e8e357256c759e104e057141a06ee5c3aed025d (297 bytes)
++81.488 | sent 4536941cba4a76e1d980991ab3e53eed32c41100e3bde4e7aacd691b3bdb3d9e (297 bytes)
++82.085 | finalized in slot 927496 fee 5000 compute 1201253
++82.088 | finalized in slot 927496 fee 5000 compute 1206464
++82.088 | finalized in slot 927496 fee 5000 compute 1213362
++82.112 | finalized in slot 927496 fee 5000 compute 1176938
++82.140 | finalized in slot 927496 fee 5000 compute 1086091
++82.140 | the signers are shown after 1.7 seconds
++82.611 | sent 580296285a777dd96a4ead42992043df72556d78dc4760c5d87636a1802dc123 (1445 bytes)
++83.269 | finalized in slot 927502 fee 5000 compute 698369
++83.269 | from the round to finalized: 3.0 seconds
+exit 0
+== vt tunnel moment 1000000 --people 2 2026-12-25T16:44:15Z
++1.727 | round 35137896 does not open the tunnel
++3.413 | round 35137897 opens the tunnel
++3.574 | person 1 draws account 0 (xmss)
++3.617 | person 2 draws account 3 (program)
++3.823 | sent 0acb664432f4942585235a8996f24143c4b22116f04fa3c29591f140ddf872fd (331 bytes)
++4.453 | finalized in slot 927523 fee 5000 compute 2168
++4.453 | the signers are shown after 0.8 seconds
++4.689 | sent d93fa907bde17b73eea66f5ac66e44ff469d4aab3a52d6ae9d439584ce99bf54 (2220 bytes)
++5.319 | finalized in slot 927527 fee 5000 compute 314039
++5.320 | from the round to finalized: 1.9 seconds
+exit 0
+== vt tunnel moment 1000000 --people 2 2026-12-25T16:44:18Z
++1.823 | round 35137898 does not open the tunnel
++4.942 | round 35137899 does not open the tunnel
++8.057 | round 35137900 does not open the tunnel
++11.181 | round 35137901 does not open the tunnel
++14.301 | round 35137902 does not open the tunnel
++18.139 | round 35137903 does not open the tunnel
++21.259 | round 35137904 does not open the tunnel
++24.378 | round 35137905 does not open the tunnel
++27.496 | round 35137906 does not open the tunnel
++31.333 | round 35137907 does not open the tunnel
++34.451 | round 35137908 does not open the tunnel
++37.565 | round 35137909 does not open the tunnel
++40.677 | round 35137910 opens the tunnel
++40.876 | person 1 draws account 2 (mldsa44)
++40.926 | person 2 draws account 3 (program)
++41.077 | sent 0637617e237bde8bc062784c572c1bae0eec6f0c5e2127c8ac655d1626783b78 (319 bytes)
++41.089 | sent 793be6d9a16ae9a8b6629939a268d7f78bd4bfcc06d7bd237de8208f4c1f8b0b (1620 bytes)
++41.723 | finalized in slot 927727 fee 5000 compute 2158
++41.732 | finalized in slot 927727 fee 5000 compute 1115398
++41.733 | the signers are shown after 0.8 seconds
++42.046 | sent 3fafd78f41c782c62b481a61b65319961ff44477d39d4832dca46cd3b7cc0988 (3594 bytes)
++42.134 | finalized in slot 927731 fee 5000 compute 536343
++42.135 | from the round to finalized: 1.5 seconds
+exit 0
+== vt tunnel moment 2000000 --people 2 2026-12-25T16:45:14Z
++1.618 | round 35137916 does not open the tunnel
++5.479 | round 35137917 does not open the tunnel
++8.631 | round 35137918 does not open the tunnel
++11.786 | round 35137919 does not open the tunnel
++14.921 | round 35137920 does not open the tunnel
++18.044 | round 35137921 does not open the tunnel
++21.884 | round 35137922 does not open the tunnel
++25.004 | round 35137923 does not open the tunnel
++28.127 | round 35137924 opens the tunnel
++28.377 | person 1 draws account 3 (xmss)
++28.433 | person 2 draws account 2 (program)
++28.593 | sent 2cea7ed0301358af5db898fb8f3d0bafa38aed15496e27d8d79e3de0d18d95ab (319 bytes)
++28.602 | sent 2c03e6aea1ee83f50edf7a74c3be6f4522f7239715289c338486f4f15778ce8c (331 bytes)
++29.258 | finalized in slot 927949 fee 5000 compute 2158
++29.260 | finalized in slot 927949 fee 5000 compute 2168
++29.260 | the signers are shown after 0.8 seconds
++29.522 | sent d7ba8e9156a1971b33f9ccd20e731459476e0e84fa54f5bfdf3c7e676c2af8a8 (2252 bytes)
++30.175 | finalized in slot 927954 fee 5000 compute 313117
++30.176 | from the round to finalized: 2.1 seconds
+exit 0
+== vt tunnel moment 1000000 --people 2 2026-12-25T16:45:51Z
++1.588 | round 35137928 does not open the tunnel
++1.813 | round 35137929 opens the tunnel
++1.987 | person 1 draws account 3 (mayo2)
++2.031 | person 2 draws account 1 (program)
++2.190 | sent bfdbea49224a070451ab31facc6c71ff712b288c58200bafd8a55b89ce85c758 (319 bytes)
++2.191 | sent bffce5b58a03b6b222c8ee8fba7cd06a76ca621ee9122a9c64cd54d3eec70712 (3225 bytes)
++2.278 | finalized in slot 928027 fee 5000 compute 2158
++2.288 | finalized in slot 928027 fee 5000 compute 965315
++2.382 | sent 4c7f638a5e7933997bcad395101a299066a40a52bd39e14862834cccd8eda441 (297 bytes)
++2.392 | sent 50870a41ed3bdf61e0ecc8dd991180ccf1b495e377cac52f80857a98314415a1 (297 bytes)
++2.397 | sent 95575d285a1118d98832ed5bb88a8f438f74406f8737243e53e5f3ea49df578d (297 bytes)
++2.426 | sent 70e59ddb6fc6060ecde54ec8e33a8fd403174fb908d892d228971ee1e6efa2c9 (297 bytes)
++2.432 | sent 4a3cb2efb1f93e033cb3150f894055b78f7a8245de9febc50b4f33e85c1c11b7 (297 bytes)
++3.049 | finalized in slot 928029 fee 5000 compute 1203864
++3.052 | finalized in slot 928029 fee 5000 compute 1216301
++3.057 | finalized in slot 928029 fee 5000 compute 1209239
++3.061 | finalized in slot 928029 fee 5000 compute 1089356
++3.074 | finalized in slot 928029 fee 5000 compute 1180041
++3.074 | the signers are shown after 1.0 seconds
++3.534 | sent 7dbb98b4687b832e5521b4272fa3708c4c9d84d62e6ed4df0a18bb24a45ccf35 (1445 bytes)
++4.185 | finalized in slot 928034 fee 5000 compute 706194
++4.185 | from the round to finalized: 2.4 seconds
+exit 0

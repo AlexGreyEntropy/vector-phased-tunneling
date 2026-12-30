@@ -1,0 +1,32 @@
+2026-12-27T04:03:51Z phase C4 starts
+2026-12-27T04:04:54Z C4-moment: exit 0, payer 2 change -702490240, group ACD spent 1886882960
+2026-12-27T04:04:54Z C4 done: the moment printed the line of a spent key 4 and landed
+2026-12-27T04:04:54Z phase C4 done
+2026-12-27T04:04:54Z phase N starts
+2026-12-27T04:04:56Z N-create: exit 0, payer 2 change -4807400, group N spent 4807400
+2026-12-27T04:04:57Z N-fund: exit 0, payer 2 change -1005000, group N spent 5812400
+2026-12-27T04:04:57Z N done: a new tunnel like D2, funded with 1,000,000
+2026-12-27T04:04:57Z phase N done
+2026-12-27T04:04:57Z phase B starts
+2026-12-27T04:05:06Z B1-miss: exit 1, payer 2 change -309484440, group B spent 309484440
+2026-12-27T04:05:09Z B2-again: exit 0, payer 2 change -5000, group B spent 309489440
+2026-12-27T04:05:09Z B done: the held recovery missed, the same command named the same new key 4 again and landed
+2026-12-27T04:05:09Z phase B done
+2026-12-27T04:05:09Z phase D starts
+2026-12-27T04:05:10Z D: p1-0 data 144 B mldsa44 lamports 153788160; p1-1 never created falcon512 lamports 0; p1-2 never created mayo2 lamports 0; p1-3 never created xmss lamports 0; person 1 -> mldsa44 (place 0, about 0 lamports to show); p2-0 data 144 B mayo2 lamports 153788160; p2-1 never created falcon512 lamports 0; p2-2 never created mayo2 lamports 0; p2-3 never created xmss lamports 0; person 2 -> falcon512 (place 1, about 8797440 lamports to show)
+2026-12-27T04:05:14Z D1-unknown: exit 0, payer 2 change -8817440, group ACD spent 1895700400
+2026-12-27T04:05:14Z D done: the unknown-kind line, and the new key 4 is an ML-DSA-44 key in the new folder
+2026-12-27T04:05:14Z phase D done
+2026-12-27T04:05:14Z phase E starts
+2026-12-27T04:05:15Z E1-join: exit 0, payer 2 change 0, group E spent 0
+2026-12-27T04:05:16Z E2-create: exit 0, payer 2 change -4807400, group E spent 4807400
+2026-12-27T04:05:16Z E3-fund: exit 0, payer 2 change -3005000, group E spent 7812400
+2026-12-27T04:05:16Z E: p1-0 never created mldsa44 lamports 0; p1-1 never created falcon512 lamports 0; p1-2 never created mayo2 lamports 0; p1-3 never created xmss lamports 0; person 1 -> falcon512 (place 1, about 8797440 lamports to show); p2-0 never created mldsa44 lamports 0; p2-1 never created falcon512 lamports 0; p2-2 never created mayo2 lamports 0; p2-3 never created xmss lamports 0; person 2 -> falcon512 (place 1, about 8797440 lamports to show)
+2026-12-27T04:05:22Z R3-person1: exit 1, R3-person2: exit 1, payer 2 change -1993600, group R spent 1993600
+2026-12-27T04:05:22Z R3 done: person 1's side refused person 2's XMSS account, person 2's account moved
+2026-12-27T04:05:22Z E after R3: p1-0 never created mldsa44 lamports 0; p1-1 never created falcon512 lamports 0; p1-2 never created mayo2 lamports 0; p1-3 never created xmss lamports 0; person 1 -> falcon512 (place 1, about 8797440 lamports to show); p2-0 never created mldsa44 lamports 0; p2-1 never created falcon512 lamports 0; p2-2 never created mayo2 lamports 0; p2-3 data 144 B mayo2 lamports 1983600; person 2 -> falcon512 (place 1, about 8797440 lamports to show)
+2026-12-27T04:07:21Z E4-person1: exit 1, E4-person2: exit 1, payer 2 change -19503000, group E spent 27315400
+2026-12-27T04:07:22Z E5-fund: exit 0, payer 2 change -3005000, group E spent 30320400
+2026-12-27T04:07:25Z E6-person1: exit 0, E6-person2: exit 0, payer 2 change 3995000, group E spent 26325400
+2026-12-27T04:07:25Z E done: a miss on both machines, then both again: they waited and the transaction landed
+2026-12-27T04:07:25Z phase E done

@@ -1,0 +1,20 @@
+ids returned 200 | id format hex 64: True
+payer 2 transactions in the window 46 | named by the vt logs 29 | others 17 | vt log ids not in the window 0
+slot 1984300 time 00:31:40Z version 2 no error fee 5000 compute 1115293 paid by payer 2 True
+slot 1984300 time 00:31:40Z version 2 no error fee 5000 compute 2662 paid by payer 2 True
+slot 1984413 time 00:32:01Z version 2 no error fee 5000 compute 177259 paid by payer 2 True
+slot 1984417 time 00:32:02Z version 2 no error fee 5000 compute 263063 paid by payer 2 True
+slot 1984435 time 00:32:06Z version 2 no error fee 5000 compute 1115332 paid by payer 2 True
+slot 1984437 time 00:32:06Z version 2 no error fee 5000 compute 965315 paid by payer 2 True
+slot 1984440 time 00:32:07Z version 2 no error fee 5000 compute 1201253 paid by payer 2 True
+slot 1984444 time 00:32:07Z version 2 no error fee 5000 compute 1206464 paid by payer 2 True
+slot 1984447 time 00:32:08Z version 2 no error fee 5000 compute 1213362 paid by payer 2 True
+slot 1984451 time 00:32:09Z version 2 no error fee 5000 compute 1176938 paid by payer 2 True
+slot 1984454 time 00:32:09Z version 2 no error fee 5000 compute 1086091 paid by payer 2 True
+slot 1984458 time 00:32:10Z version 2 no error fee 5000 compute 1133836 paid by payer 2 True
+slot 1984462 time 00:32:11Z version 2 no error fee 5000 compute 1115965 paid by payer 2 True
+slot 1984487 time 00:32:16Z version 2 no error fee 5000 compute 263060 paid by payer 2 True
+slot 1984492 time 00:32:16Z version 2 no error fee 5000 compute 432377 paid by payer 2 True
+slot 1984496 time 00:32:17Z version 2 no error fee 5000 compute 263330 paid by payer 2 True
+slot 1984500 time 00:32:18Z version 2 no error fee 5000 compute 262705 paid by payer 2 True
+other transactions 17, failing any check 0

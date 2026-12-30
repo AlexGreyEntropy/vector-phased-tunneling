@@ -1,0 +1,17 @@
+== vt tunnel moment 2000001 --people 1 2026-12-25T16:48:45Z
++1.204 | round 35137987 opens the tunnel
++1.254 | person 1 draws account 1 (program)
++1.355 | sent f26c0be60442ffaa6a853fde6ade909b373aa3a789747e0e1c4571c8ce3a77aa (319 bytes)
++2.005 | finalized in slot 928942 fee 5000 compute 2158
++2.006 | the signers are shown after 0.8 seconds
++2.255 | the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 log messages:
++2.256 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A invoke [1]
++2.256 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A consumed 866 of 1400000 compute units
++2.256 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A failed: custom program error: 0x1
++2.256 | 
++2.256 | error: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 log messages:
++2.256 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A invoke [1]
++2.256 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A consumed 866 of 1400000 compute units
++2.257 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A failed: custom program error: 0x1
++2.257 | 
+exit 1

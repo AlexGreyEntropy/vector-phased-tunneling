@@ -1,0 +1,119 @@
+start 2026-12-25T11:43:49Z the two live refusal tests on the tunnel of the two machines, commit <commit> + client/tests/live_tunnel.rs of the working tree
+$ cargo test --release --locked -p vector-tunneling-client --test live_tunnel -- --ignored --test-threads 1 --nocapture live_the_moment_path live_without_a_round
+   Compiling solana-get-sysvar v1.0.0
+   Compiling solana-account-info v3.1.1
+   Compiling solana-clock v4.0.0
+   Compiling solana-transaction-error v3.4.0
+   Compiling solana-clock v3.2.1
+   Compiling solana-serialize-utils v3.1.2
+   Compiling solana-signer v3.0.1
+   Compiling solana-account v4.7.0
+   Compiling solana-rent v4.5.0
+   Compiling solana-message v4.6.0
+   Compiling solana-epoch-schedule v3.4.0
+   Compiling solana-instructions-sysvar v4.0.0
+   Compiling solana-transaction-context v4.3.0
+   Compiling solana-transaction v4.3.0
+   Compiling solana-svm-transaction v5.0.0
+   Compiling solana-stake-history v1.1.0
+   Compiling solana-slot-hashes v3.2.0
+   Compiling solana-program-entrypoint v3.1.1
+   Compiling solana-last-restart-slot v3.2.0
+   Compiling solana-slot-history v3.2.0
+   Compiling solana-epoch-rewards v3.2.0
+   Compiling solana-cpi v3.1.0
+   Compiling solana-keypair v3.1.2
+   Compiling solana-sysvar v4.3.0
+   Compiling solana-instructions-sysvar v3.0.1
+   Compiling solana-account-decoder-client-types v4.3.0
+   Compiling solana-vote-interface v6.1.0
+   Compiling agave-feature-set v4.3.0
+   Compiling spl-type-length-value v0.9.1
+   Compiling solana-version v4.3.0
+   Compiling solana-transaction-status-client-types v4.3.0
+   Compiling spl-token-metadata-interface v1.0.1
+   Compiling spl-token-confidential-transfer-proof-extraction v0.6.1
+   Compiling solana-vote v4.3.0
+   Compiling solana-rpc-client-types v4.3.0
+   Compiling spl-token-2022-interface v3.1.2
+   Compiling solana-leader-schedule v4.3.0
+   Compiling solana-bls-signatures v3.4.0
+   Compiling solana-stake-interface v4.4.0
+   Compiling solana-address-lookup-table-interface v3.2.0
+   Compiling solana-svm-callback v4.3.0
+   Compiling agave-votor-messages v4.3.0
+   Compiling solana-account-decoder v4.3.0
+   Compiling solana-rpc-client-api v4.3.0
+   Compiling solana-program-runtime v4.3.0
+   Compiling solana-rpc-client v4.3.0
+   Compiling solana-syscalls v4.3.0
+   Compiling vector-signer v0.2.0-rc.2 (vendor/blueshift/vector/sdk/rust)
+   Compiling solana-nonce-account v4.3.0
+   Compiling solana-bpf-loader-program v4.3.0
+   Compiling solana-svm v4.3.0
+   Compiling solana-system-program v4.3.0
+   Compiling solana-compute-budget v4.3.0
+   Compiling mollusk-svm-result v0.16.0
+   Compiling mollusk-svm v0.16.0
+   Compiling mollusk-svm-programs-token-2022 v0.16.0
+   Compiling vector-xmss v0.1.0-rc.2 (vendor/blueshift/vector-xmss/sdk)
+   Compiling vector-tunneling-sdk v0.1.0 (sdk)
+   Compiling vector-falcon512 v0.1.0-rc.2 (vendor/blueshift/vector-falcon512/sdk)
+   Compiling vector-mldsa44 v0.1.0-rc.2 (vendor/blueshift/vector-mldsa44/sdk)
+   Compiling vector-mayo2 v0.1.0-rc.2 (vendor/blueshift/vector-mayo2/sdk)
+   Compiling mollusk-svm-programs-token v0.16.0
+   Compiling vector-tunneling-client v0.1.0 (client)
+   Compiling vector-testing v0.2.0-rc.2 (vendor/blueshift/vector/crates/testing)
+    Finished `release` profile [optimized] target(s) in 3m 03s
+     Running tests/live_tunnel.rs (<target>/release/deps/live_tunnel-92db29d224724f67)
+
+running 2 tests
+test live_the_moment_path_refuses_the_other_order_a_signer_that_stays_and_a_closed_window ... round 35132048 draws accounts [1, 1], person 2 stands first
+landed 4d8f1742120d77979c0dfc441c44b937d3be8a3478abd1cff461f12a471c52fa (331 bytes)
+H4EZcr54oKPWhR25WCGMAFE1jAjNjvnNZWVKvt1GNkWp shows its key 132 (xmss)
+landed 130d2a34eabe109ac46c6cd178c77b5700b74ab3b4edd4a09a1d9bd8aff1ec89 (1620 bytes)
+9xXqFwzjboNUBVE52N1hkXRTGgLK4NS9E48Lu557zHPZ shows its key 129 (mldsa44)
+simulated: {"InstructionError":[2,{"Custom":273}]}
+simulated: {"InstructionError":[2,{"Custom":270}]}
+simulated: {"InstructionError":[2,{"Custom":269}]}
+simulated: null
+simulated: {"InstructionError":[2,{"Custom":260}]}
+landed 81078a5a6d8814630babec570fe3ced2bd70b311eb05a9b21c2031e004baa3c1 (1494 bytes)
+H4EZcr54oKPWhR25WCGMAFE1jAjNjvnNZWVKvt1GNkWp moved to its next key
+landed 72a0ca2bf6ec500515a68a0cf2b9a0087629a7bcff4e68830170431eef07e8c8 (2836 bytes)
+9xXqFwzjboNUBVE52N1hkXRTGgLK4NS9E48Lu557zHPZ moved to its next key
+ok
+test live_without_a_round_the_tunnel_refuses_a_missing_key_a_signer_that_stays_and_a_recovery_that_acts ... landed fba60cb4a47c71cc3a5bb0702c4e52e1ad61d9e0bc919a63b5f1d797e928bca7 (3225 bytes)
+landed bdbede19c112fa08764454d2518b662daca76fe7ed39be6b1b42dcf5e498a6a5 (297 bytes)
+landed 86410091ff8cd938f9d12028a38c5057348da48a4fe3cfdf7392e1c717692479 (297 bytes)
+landed 9f6744a5e10ebb5696c50a2fe330145f487ff958edcd5f8460e801642eb15560 (297 bytes)
+landed 68a78420615c97ba3d4b6979f20efddee17bd70ab6c651cc563e1875c0d89707 (297 bytes)
+landed 2f578ee57d72e00085a8f549db9d2a765d7f5b6ae5826b77936b6531322166f1 (297 bytes)
+7MDFHbAAjEmpbhthjoH41r6S5P7dGe8WkBwzoXMKcsNx shows its key 265 (mayo2)
+landed 6af7086cd103159445f3ac960b0549f2b13a1ef1c7901515ee3eef8b6a8d583a (1310 bytes)
+5XX3bJzwvSfmpzU6mWraw7a48a1oyGnrFwkUC2wxm8De shows its key 283 (falcon512)
+landed 30b538f7b9f4ad270c72ec33425193151fbe1a5b289943e72f486536b9dab649 (1310 bytes)
+J9Gy6tPtjEiwsgiJa5wArx89ZRhrARQhdVCfwx7Y72Rx shows its key 7 (falcon512)
+landed a0f9c11efb20a7cb88b4eb5fc69484c4278500db79dadaa56828b7f729f754a1 (1620 bytes)
+Ec4oy1VaHji8ZnbHVroiwoPqeYreBvHU8MBirzQKfTyq shows its key 7 (mldsa44)
+simulated: {"InstructionError":[2,{"Custom":267}]}
+simulated: {"InstructionError":[3,{"Custom":270}]}
+simulated: null
+simulated: {"InstructionError":[2,{"Custom":271}]}
+simulated: {"InstructionError":[3,{"Custom":272}]}
+simulated: {"InstructionError":[3,{"Custom":256}]}
+simulated: null
+landed 0c25e34af28287fff9303fe3e91fcd5f5927789edcf39b91b182d793266aab5e (687 bytes)
+7MDFHbAAjEmpbhthjoH41r6S5P7dGe8WkBwzoXMKcsNx moved to its next key
+landed a22b0d7b9df39f410b25a5195deb5938d2809c16787b54cd2ab642a79b6c2ea5 (1082 bytes)
+5XX3bJzwvSfmpzU6mWraw7a48a1oyGnrFwkUC2wxm8De moved to its next key
+landed bf3b586947838688a41f909263cdcc2c019e6f59bf6d727a0e504dad4c3eabe7 (1082 bytes)
+J9Gy6tPtjEiwsgiJa5wArx89ZRhrARQhdVCfwx7Y72Rx moved to its next key
+landed 223d688109635325be5478b32d29d1aea215126e2056e1235e7380f77e5dc387 (2868 bytes)
+Ec4oy1VaHji8ZnbHVroiwoPqeYreBvHU8MBirzQKfTyq moved to its next key
+ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 375.44s
+
+exit 0 end 2026-12-25T11:52:25Z
+payer 1 holds 4.8989032 SOL

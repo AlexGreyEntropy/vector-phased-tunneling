@@ -1,0 +1,39 @@
+start 2026-12-25T17:24:04Z
+key 4 the tunnel stored when these logs began: 3T2eT3oaMgtz9jGLEaY3GiMTX8r3JmzDQXq9z2qMdCbv
+SENT NOTHING (exit 1): == vt tunnel create --people 2 --with /keys/p1/tunnel2.join (person 1's machine) 2026-12-25T05:47:31Z | error: invalid data
+SENT NOTHING (exit 1): == vt tunnel manual 1000000 --people 2 --person2 mayo2 --as 2 --listen 7000 --to <payer 1> (person 2's machine) 2026-12-25T05:47:31Z | error: No such file or directory (os error 2)
+SENT NOTHING (exit 0): == vt tunnel join --people 2 (person 2's machine) 2026-12-25T05:47:33Z | 
+SENT NOTHING (exit 0): == vt tunnel create --people 2 --with /keys/p1/tunnel2.join (person 1's machine) 2026-12-25T05:47:33Z | 
+SENT NOTHING (exit 0): == vt tunnel join --people 2 (person 2's machine) 2026-12-25T05:47:34Z | 
+SENT NOTHING (exit 1): == vt tunnel recover --people 2 --person1 xmss --as 1 --connect 172.17.0.3:7000 || tunnel recover --people 2 --person2 mayo2 --as 2 --listen 7000 --to <another address> 2026-12-25T06:21:41Z | error: not confirmed, nothing was sent
+SENT NOTHING (exit 1): == vt tunnel manual 2000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 xmss --as 2 --listen 7000 --to <payer 1> 2026-12-25T10:26:10Z | error: the other person asks for 2000000 lamports to <payer 1>, nothing was signed
+SENT NOTHING (exit 1): == vt tunnel manual 1000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 xmss --as 2 --listen 7000 --to cGfHiC6Kgg3FpFZvgwGcswsCRtp4aBP2fzuXRQPizuN 2026-12-25T10:26:16Z | error: the other person asks for 1000000 lamports to <payer 1>, nothing was signed
+SENT NOTHING (exit 1): == vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.1:7100 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> [relay: value1] 2026-12-25T10:26:18Z | error: the other person's chain value does not reach the stored end, nothing was signed
+SENT NOTHING (exit None): == vt --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T10:34:36Z | error: the other person did not answer in 120 seconds
+SENT NOTHING (exit 1): == vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.1:7100 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> [relay: check-bit] 2026-12-25T10:36:28Z | error: invalid data
+SENT NOTHING (exit 1): == vt tunnel manual 1000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.1:7100 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> [relay: check-bit] 2026-12-25T10:37:07Z | error: invalid data
+SENT NOTHING (exit None): == vt [a stranger that says no fresh bytes] || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T10:37:18Z | error: invalid data
+SENT NOTHING (exit None): == vt [a stranger without the link key] || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T10:37:20Z | error: invalid data
+SENT NOTHING (exit None): == vt [the first bytes of an earlier run sent again] || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T10:37:22Z | error: invalid data
+SENT NOTHING (exit 1): == vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.1:7100 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> [relay: hold1] 2026-12-25T10:38:02Z | error: the other person did not answer in 9 seconds
+account 2iRCemsiQFEtjKy3YeMViwncJ1LtnqBBN9ZCfDPjpX9a holds the hash of a later move that is not in these logs: transaction 701cd9d350c6bed3b638653f024363b4346cab1b8118d41023663d2a350dfec3 in slot 775669, its last move in these logs was in slot 773678
+transactions 2129, failing any check 0, commands that sent nothing 16, commands that did not land 10, own moves 26
+paid by machine 1's payer: 1339, paid by machine 2's payer: 790
+moment path, seconds from the round's own time to the block the transaction is in: 3 to 7 (median 4), over 190 landed
+moment path, seconds after machine 1 saw the round open: machine 2 saw it 0.9 to 1.5 (median 1.1), the transaction was sent 2.0 to 6.8 (median 3.4), it was finalized 2.3 to 7.5 (median 4.0); machine 2's own round to its account moved: 2.3 to 7.3 (median 3.5)
+moment: 16 distinct signer combinations on chain: {"falcon512+falcon512": 15, "falcon512+mayo2": 16, "falcon512+mldsa44": 5, "falcon512+xmss": 10, "mayo2+falcon512": 8, "mayo2+mayo2": 15, "mayo2+mldsa44": 14, "mayo2+xmss": 12, "mldsa44+falcon512": 12, "mldsa44+mayo2": 9, "mldsa44+mldsa44": 12, "mldsa44+xmss": 9, "xmss+falcon512": 13, "xmss+mayo2": 17, "xmss+mldsa44": 12, "xmss+xmss": 11}
+manual: 16 distinct signer combinations on chain: {"falcon512+falcon512": 8, "falcon512+mayo2": 12, "falcon512+mldsa44": 11, "falcon512+xmss": 5, "mayo2+falcon512": 4, "mayo2+mayo2": 4, "mayo2+mldsa44": 5, "mayo2+xmss": 11, "mldsa44+falcon512": 6, "mldsa44+mayo2": 7, "mldsa44+mldsa44": 7, "mldsa44+xmss": 5, "xmss+falcon512": 12, "xmss+mayo2": 7, "xmss+mldsa44": 11, "xmss+xmss": 7}
+recover: 3 distinct signer combinations on chain: {"mayo2+mldsa44": 1, "xmss+mayo2": 1, "xmss+mldsa44": 1}
+moment path, whose check stood first as the round asked: person 1 in 90, person 2 in 100
+key 4 signed with: {"falcon512": 20, "mayo2": 31, "mldsa44": 39, "xmss": 32}
+schemes of the keys moved to: {"falcon512": 193, "mayo2": 198, "mldsa44": 192, "xmss": 198}
+keys shown, by scheme and the transactions it took: {"falcon512 in 1": 182, "mayo2 in 6": 200, "mldsa44 in 1": 192, "xmss in 1": 201}
+moment: 190 landed, seconds to show 0.2 to 3.9 (median 0.8), bytes 1542 to 5968, compute 347112 to 1137394, seconds from the round to finalized 2.3 to 7.5 (median 4.0)
+manual: 122 landed, seconds to show 0.8 to 7.0 (median 2.5), bytes 1858 to 8006, compute 127172 to 1131056
+recover: 3 landed, seconds to show 2.0 to 3.6 (median 3.2), bytes 2287 to 5874, compute 347374 to 963225
+largest transaction 8006 bytes (ed65575fa35cb0f6bda8d093638d382cd434a7bc14e702a379b087a14c449a4f), costliest 1216301 compute units (2346defe5d73d66915f3f9a569e90ed5e29aad5e723f6e38de9fe36f5efa8195)
+accounts the tunnel names or named as key 4 in these logs: 0 never created, 12 hold only the hash of their last move in these logs, 1 hold only the hash of a later move that is not in these logs, 0 not used in these logs and hold only a hash, 0 wrong
+stored after on chain 35128149, last round of these logs 35128149: equal
+tunnel 9kaP7PxiMtkkpLf46yPs9Hu1rfxQkhoK8R3qAfavDUoe holds 38489200 lamports
+recoveries 3, key 4 stored on chain is the last one named: True
+exit 0 end 2026-12-25T17:29:42Z

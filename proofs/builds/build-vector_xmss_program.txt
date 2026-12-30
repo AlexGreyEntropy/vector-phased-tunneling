@@ -1,0 +1,34 @@
+== vector_xmss_program start 2026-12-24T02:08:56Z
+$ solana-verify build <repo> --workspace-path <repo>/vendor/blueshift/vector-xmss --library-name vector_xmss_program --arch v3
+Mounting path: <repo>
+Workspace path: <repo>/vendor/blueshift/vector-xmss
+Found docker image for Solana version 4.3.0
+Workdir: /build
+Building program at /build//vendor/blueshift/vector-xmss/program/
+Building manifest path: /build//vendor/blueshift/vector-xmss/program/Cargo.toml
+No Docker resource limits are set.
+You can set the SVB_DOCKER_MEMORY_LIMIT and SVB_DOCKER_CPU_LIMIT environment variables to limit Docker resources.
+For example: SVB_DOCKER_MEMORY_LIMIT=2g SVB_DOCKER_CPU_LIMIT=2.
+Using container Rust toolchain: 1.97.1-x86_64-unknown-linux-gnu
+   Compiling five8_core v1.0.0
+   Compiling solana-define-syscall v5.4.0
+   Compiling solana-program-error v3.0.1
+   Compiling solana-winternitz v0.3.0
+   Compiling solana-nostd-sha256 v0.2.0
+   Compiling five8 v1.0.0
+   Compiling five8_const v1.0.0
+   Compiling solana-xmss v0.1.0
+   Compiling solana-address v2.9.1
+   Compiling solana-account-view v3.0.0
+   Compiling solana-instruction-view v3.0.0
+   Compiling pinocchio v0.12.0
+   Compiling vector-xmss v0.1.0-rc.2 (/build/vendor/blueshift/vector-xmss/sdk)
+   Compiling vector-interface v0.2.0-rc.2 (/build/vendor/blueshift/vector/crates/verifier)
+   Compiling vector-xmss-program v0.1.0-rc.2 (/build/vendor/blueshift/vector-xmss/program)
+    Finished `release` profile [optimized] target(s) in 7.89s
+Finished building program
+Program Solana version: v4.3.0
+Docker image Solana version: v4.3.0
+1adebc064c302be9dce4edf68e61a3b86f7392342226473bf14ed98eb82d3b71
+== vector_xmss_program exit 0 end 2026-12-24T02:09:14Z
+== vector_xmss_program sha256 e49c3362045e821ac80603cb446da9cf5a3e459be1d1080ab1ea971e39adb7cf bytes 13768 verify_hash 1adebc064c302be9dce4edf68e61a3b86f7392342226473bf14ed98eb82d3b71

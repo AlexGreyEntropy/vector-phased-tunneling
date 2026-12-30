@@ -1,0 +1,23 @@
+== cargo test --release --locked -p vector-tunneling-client --test live_tunnel -- --ignored --test-threads 1 --nocapture live_the_limit_of_the_demo_program_cannot_be_passed_by_moving_the_tunnel 2026-12-25T17:01:15Z
+    Finished `release` profile [optimized] target(s) in 1.59s
+     Running tests/live_tunnel.rs (<target>/release/deps/live_tunnel-92db29d224724f67)
+
+running 1 test
+test live_the_limit_of_the_demo_program_cannot_be_passed_by_moving_the_tunnel ... landed 938eed2e2234a9b3b2b2f3508ead97aed1beab4aad02f9a16cb46e373d7ab1f0 (319 bytes)
+landed 12f7974698424b99759e0cb6f9beafc9cf2c8f88202991afeca7ed99af9d68a7 (319 bytes)
+round 35138261 draws accounts [0]
+at a moment: with the move of the tunnel, then without it
+simulated: {"InstructionError":[0,{"Custom":1}]}
+simulated: null
+landed f57215a2fba3a569350040ff541eea0542e1d5a25fe9957e12c4141039554a5e (1620 bytes)
+Bz7jRuWwvR6qwWou4AaQBCNdqP4RpDVamzHQykXUHwib shows its key 17 (mldsa44)
+on the manual path: with the move of the tunnel, then without it
+simulated: {"InstructionError":[0,{"Custom":1}]}
+simulated: null
+landed 807dd513f1da58c4e0c68a66b4aaf27f54fd49b5a47958ded6d2ea1aa2a04c3b (2868 bytes)
+Bz7jRuWwvR6qwWou4AaQBCNdqP4RpDVamzHQykXUHwib moved to its next key
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 83.73s
+
+exit 0 end 2026-12-25T17:02:32Z

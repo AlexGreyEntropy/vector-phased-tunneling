@@ -1,0 +1,23 @@
+== every transaction that a sent or landed line names in the logs of schemes, tunnel, two-machines and program-person, asked from Edgenet once, start 2026-12-26T04:08:13Z
+transactions named by a sent or landed line in 48 files: 3207
+found on Edgenet 3207, not found 0, with an error 0, versions 2
+signatures on the transaction itself and signers its message asks for, as (signatures, signers): (1, 1)
+instructions of the transactions that landed, by the program that runs them:
+  Vector                             6057
+  tunnel verifier                     474
+  MAYO-2 verifier                     296
+  ML-DSA-44 verifier                  295
+  XMSS verifier                       294
+  Falcon-512 verifier                 279
+  program key verifier                 33
+  demo program                         26
+  system program                       13
+  demo program, second address          7
+checks of a post-quantum signature that landed, one instruction of the verifier each:
+  ML-DSA-44 verifier                  295 checks in 242 transactions
+  Falcon-512 verifier                 279 checks in 232 transactions
+  MAYO-2 verifier                     296 checks in 248 transactions
+  XMSS verifier                       294 checks in 245 transactions
+  all four together                  1164
+instructions that are one of Solana's own signature checks: 0
+exit 0 end 2026-12-26T04:10:38Z

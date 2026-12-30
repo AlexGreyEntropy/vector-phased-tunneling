@@ -1,0 +1,9 @@
+== vt tunnel manual 4000000 --people 2 --person2 falcon512 --as 2 --listen 47011 --to <payer 2> 2026-12-27T04:05:22Z
+waiting for the other person on port 47011
+the other person is connected
+sent 9b88cd7b1000fe1cf4c80254d7c400de1322b70123884d7c29f0b87c63409634 (1310 bytes)
+finalized in slot 1597201 fee 5000 compute 12988
+the signers are shown after 0.8 seconds
+the transaction did not land: a Winternitz key signs only once, so run the same command again to send the same signed transaction
+error: the other person did not answer in 120 seconds
+exit 1 2026-12-27T04:07:21Z

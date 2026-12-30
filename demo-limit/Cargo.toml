@@ -1,0 +1,19 @@
+[package]
+name = "vector-tunneling-demo-limit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+description = "A demo program that is a person of a tunnel: it agrees only to a transaction that pays at most 2,000,000 lamports once"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+pinocchio = { version = "0.12.0", default-features = false }
+vector-interface = { path = "../vendor/blueshift/vector/crates/verifier" }
+vector-tunneling-reader = { path = "../reader" }
+vector-tunneling-sdk = { path = "../sdk", default-features = false }
+
+[lints]
+workspace = true

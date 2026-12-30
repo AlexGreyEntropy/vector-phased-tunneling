@@ -1,0 +1,32 @@
+== vector_tunneling_demo_limit from a clean copy of the working tree, start 2026-12-26T00:22:40Z
+$ solana-verify build <repo> --library-name vector_tunneling_demo_limit --arch v3
+Mounting path: <repo>
+Workspace path: <repo>
+Found docker image for Solana version 4.3.0
+Workdir: /build
+Building program at /build//demo-limit/
+Building manifest path: /build//demo-limit/Cargo.toml
+Using docker resource limits: memory: Some("3g"), cpus: Some("2")
+Using container Rust toolchain: 1.97.1-x86_64-unknown-linux-gnu
+   Compiling five8_core v1.0.0
+   Compiling solana-define-syscall v5.4.0
+   Compiling five8 v1.0.0
+   Compiling five8_const v1.0.0
+   Compiling solana-program-error v3.0.1
+   Compiling solana-address v2.9.1
+   Compiling solana-nostd-sha256 v0.2.0
+   Compiling solana-account-view v3.0.0
+   Compiling solana-instruction-view v3.0.0
+   Compiling solana-quicknet v0.4.0 (/build/quicknet)
+   Compiling pinocchio v0.12.0
+   Compiling vector-tunneling-sdk v0.1.0 (/build/sdk)
+   Compiling vector-interface v0.2.0-rc.2 (/build/vendor/blueshift/vector/crates/verifier)
+   Compiling vector-tunneling-reader v0.1.0 (/build/reader)
+   Compiling vector-tunneling-demo-limit v0.1.0 (/build/demo-limit)
+    Finished `release` profile [optimized] target(s) in 6.72s
+Finished building program
+Program Solana version: v4.3.0
+Docker image Solana version: v4.3.0
+b2741f48878031243dc416d6376551470285d86ac51cb9fa54bad2be4faec6b3
+== vector_tunneling_demo_limit exit 0 end 2026-12-26T00:23:02Z
+== vector_tunneling_demo_limit sha256 1dc5ca23e44cce44f41405072c3f52a0123e0505b538915085a64398f3f2dc8d bytes 8120 verify_hash b2741f48878031243dc416d6376551470285d86ac51cb9fa54bad2be4faec6b3

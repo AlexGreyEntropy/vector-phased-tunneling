@@ -1,0 +1,20 @@
+== vt tunnel recover --people 2 --person1 xmss --as 1 --connect 172.17.0.3:7000 || tunnel recover --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <the new key 4> 2026-12-25T07:53:30Z
+P1 +0.482 | the new key 4 is 5SrSwN7ETi8hhLRpaBYUa659Q7N9LWMkP4Z47Dpuj9DS
+P1 +0.482 | type its first 8 characters to go on:
+P2 +1.687 | waiting for the other person on port 7000
+P- +1.695 | -- typed by the driver on person 1's side: 5SrSwN7E
+P2 +3.205 | the other person is connected
+P2 +3.519 | sent e6d25629a5775f27929545818a0700ee6c8c1bd9fa62984dcdc57ca00bfad83e (1620 bytes)
+P2 +4.184 | finalized in slot 759984 fee 5000 compute 1115326
+P2 +4.185 | the signers are shown after 0.8 seconds
+P1 +4.629 | sent a20c455b94d51095dbfcc48a2ad8ecdbda39e6982d832dcda9fcb968626e6fbe (331 bytes)
+P1 +4.644 | sent eecc183ffc0835e3414f890230a70c1bd76b74d19de16ca9247a2a0463cdf4b5 (331 bytes)
+P1 +5.283 | finalized in slot 759989 fee 5000 compute 2168
+P1 +5.293 | finalized in slot 759989 fee 5000 compute 2168
+P1 +5.294 | the signers are shown after 2.0 seconds
+P1 +5.900 | sent 5d351f2492744d3422e263fb8068fb13b692776f340e50e52d97831a6cc024d1 (5275 bytes)
+P2 +6.332 | key 4 is now 5SrSwN7ETi8hhLRpaBYUa659Q7N9LWMkP4Z47Dpuj9DS
+P2 +6.344 | exit 0
+P1 +6.544 | finalized in slot 759995 fee 5000 compute 347374
+P1 +6.544 | key 4 is now 5SrSwN7ETi8hhLRpaBYUa659Q7N9LWMkP4Z47Dpuj9DS
+P1 +6.557 | exit 0

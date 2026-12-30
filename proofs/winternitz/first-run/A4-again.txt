@@ -1,0 +1,5 @@
+== vt tunnel manual 2000000 --people 2 --person1 falcon512 --person2 falcon512 2026-12-27T03:59:13Z
+the signers are shown after 0.3 seconds
+sent 748f6cfb7a2dbcdacf83207fe6512248ae7600976cec673c61b13f2b47720979 (3005 bytes)
+finalized in slot 1595256 fee 5000 compute 398942
+exit 0 2026-12-27T03:59:16Z

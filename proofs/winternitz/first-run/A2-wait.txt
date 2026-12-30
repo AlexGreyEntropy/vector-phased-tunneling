@@ -1,0 +1,4 @@
+== vt tunnel manual 1500000 --people 2 --person1 falcon512 --person2 falcon512 2026-12-27T03:59:09Z
+the signers are shown after 0.2 seconds
+error: this Winternitz key has signed a transaction that has not landed yet: run the same command again to send it
+exit 1 2026-12-27T03:59:11Z

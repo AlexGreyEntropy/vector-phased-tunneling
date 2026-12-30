@@ -1,0 +1,4 @@
+== vt tunnel manual 4000000 --people 2 --person1 falcon512 --as 1 --connect 127.0.0.1:47011 2026-12-27T04:05:18Z
+the transaction did not land: an XMSS account cannot sign beside a Winternitz key, since its leaf changes the signed message on every try: name another scheme
+error: an XMSS account cannot sign beside a Winternitz key, since its leaf changes the signed message on every try: name another scheme
+exit 1 2026-12-27T04:05:20Z

@@ -1,0 +1,32 @@
+== vt tunnel moment 1000000 --people 2 2026-12-27T03:59:23Z
+round 35180199 does not open the tunnel
+round 35180200 does not open the tunnel
+round 35180201 opens for person 2
+person 2 draws account 3 (xmss)
+sent c75bdb873ca464063092610820e60098c151d162f89205f0e7a716935172816f (331 bytes)
+finalized in slot 1595330 fee 5000 compute 7994
+the signers are shown after 0.7 seconds
+sent 052ec76cdb8a857de9f229fc0f7cd14f2bb089986a3ff060a7c16ce1e8c9412f (2045 bytes)
+finalized in slot 1595334 fee 5000 compute 306574
+step 1 of 3 landed
+person 1 draws account 2 (mayo2)
+sent adf991a2b3c647697713b0f9aa58e15665d42417f5f17c837c0ef2675cf8eb39 (3225 bytes)
+finalized in slot 1595339 fee 5000 compute 972087
+sent 525d7a5c16dc7627364c046b9dce0f84ced8a05fc9ea98ef1bc473e95df87e48 (297 bytes)
+sent 72a5120315b37e8d75514ef8bdaca2765c07979eb30bd1542ebda63573a98d0f (297 bytes)
+sent ce1a5f44b99754ad8a534eac32566426e4a773f917c4b8d04c706d583c6add17 (297 bytes)
+sent 04baabbb9619b3b34c7627298582fb9e3ad58d3739c3b5434dd391d8bac4d696 (297 bytes)
+sent f32830f5ec3cbea76b7ba455e226283539eb1e82aa52b000b54878d947eb2c7c (297 bytes)
+finalized in slot 1595343 fee 5000 compute 1203864
+finalized in slot 1595343 fee 5000 compute 1209239
+finalized in slot 1595343 fee 5000 compute 1216301
+finalized in slot 1595343 fee 5000 compute 1089356
+finalized in slot 1595343 fee 5000 compute 1180041
+sent 4abfad0b38143833548be06bc1b9937a6be9a484ffb0a2594039b557ee7f1ce0 (1194 bytes)
+finalized in slot 1595365 fee 5000 compute 694580
+step 2 of 3 landed in slot 1595365, 0 slots after its window opened
+sent 75190125a7fadb505a49de771316bbb813d685879a21b9a1034748f26504d493 (787 bytes)
+finalized in slot 1595391 fee 5000 compute 268000
+step 3 of 3 landed in slot 1595391, 0 slots after its window opened
+from the first round to finalized: 12.7 seconds
+exit 0 2026-12-27T03:59:40Z

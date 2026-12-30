@@ -1,0 +1,91 @@
+== vt tunnel create --people 1 2026-12-25T17:08:48Z
+tunnel account 7Gpp9iqVzCh91uzgtyVMKMSSy3UkwPrqxaMkXYrGZBf2
+sent 05999cd61941bbb6142345964d1d74fbfd1fdee370c1a80b791671800e2c0149 (563 bytes)
+finalized in slot 935273 fee 5000 compute 11435
+created, odds 1 in 16, window 3 rounds
+exit 0
+== vt tunnel fund 5000000 --people 1 2026-12-25T17:08:50Z
+sent a874c6d1026e6722c0d04b3f587c8d53ad17e70bb68198b530bebd4eced0e9db (229 bytes)
+finalized in slot 935277 fee 5000 compute 150
+exit 0
+== vt tunnel manual 1000000 --people 1 --person1 xmss 2026-12-25T17:08:50Z
+sent 2a794ec4c94881c25fb2c9467be30c66a03a85b5b40a63b760d8e43c12cad4db (331 bytes)
+sent 34c5f1e89250fbce72e87cc58c68f86931f9af0587324858b7b04d606cb2a6e0 (1620 bytes)
+finalized in slot 935284 fee 5000 compute 1127814
+finalized in slot 935284 fee 5000 compute 12494
+the signers are shown after 0.8 seconds
+sent 17957c0fe602807a5733630b978fba2bcd952b792469ae2de0dba84fef3adcdb (4125 bytes)
+finalized in slot 935289 fee 5000 compute 308342
+exit 0
+== vt tunnel moment 1000000 --people 1 2026-12-25T17:08:53Z
+round 35138389 does not open the tunnel
+round 35138390 does not open the tunnel
+round 35138391 does not open the tunnel
+round 35138392 does not open the tunnel
+round 35138393 does not open the tunnel
+round 35138394 does not open the tunnel
+round 35138395 does not open the tunnel
+round 35138396 does not open the tunnel
+round 35138397 does not open the tunnel
+round 35138398 does not open the tunnel
+round 35138399 does not open the tunnel
+round 35138400 does not open the tunnel
+round 35138401 does not open the tunnel
+round 35138402 does not open the tunnel
+round 35138403 does not open the tunnel
+round 35138404 does not open the tunnel
+round 35138405 does not open the tunnel
+round 35138406 does not open the tunnel
+round 35138407 does not open the tunnel
+round 35138408 does not open the tunnel
+round 35138409 does not open the tunnel
+round 35138410 does not open the tunnel
+round 35138411 does not open the tunnel
+round 35138412 does not open the tunnel
+round 35138413 does not open the tunnel
+round 35138414 does not open the tunnel
+round 35138415 does not open the tunnel
+round 35138416 does not open the tunnel
+round 35138417 does not open the tunnel
+round 35138418 does not open the tunnel
+round 35138419 does not open the tunnel
+round 35138420 does not open the tunnel
+round 35138421 does not open the tunnel
+round 35138422 does not open the tunnel
+round 35138423 does not open the tunnel
+round 35138424 does not open the tunnel
+round 35138425 does not open the tunnel
+round 35138426 does not open the tunnel
+round 35138427 does not open the tunnel
+round 35138428 does not open the tunnel
+round 35138429 does not open the tunnel
+round 35138430 does not open the tunnel
+round 35138431 does not open the tunnel
+round 35138432 does not open the tunnel
+round 35138433 does not open the tunnel
+round 35138434 does not open the tunnel
+round 35138435 does not open the tunnel
+round 35138436 does not open the tunnel
+round 35138437 does not open the tunnel
+round 35138438 does not open the tunnel
+round 35138439 does not open the tunnel
+round 35138440 does not open the tunnel
+round 35138441 does not open the tunnel
+round 35138442 does not open the tunnel
+round 35138443 does not open the tunnel
+round 35138444 does not open the tunnel
+round 35138445 does not open the tunnel
+round 35138446 does not open the tunnel
+round 35138447 does not open the tunnel
+round 35138448 does not open the tunnel
+round 35138449 does not open the tunnel
+round 35138450 does not open the tunnel
+round 35138451 opens the tunnel
+person 1 draws account 1 (falcon512)
+sent d17f9edea5ba1d8afa1bd0077085a93fa0b801619e099c07edf41382e2591b06 (1310 bytes)
+finalized in slot 936270 fee 5000 compute 11488
+the signers are shown after 0.9 seconds
+sent caa4acc5a06bd9b6422390b6e844c5bc4646ec79391a065006bcc05decfb389b (1675 bytes)
+finalized in slot 936274 fee 5000 compute 432794
+from the round to finalized: 2.0 seconds
+exit 0

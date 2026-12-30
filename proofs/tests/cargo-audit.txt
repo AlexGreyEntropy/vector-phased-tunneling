@@ -1,0 +1,1551 @@
+== cargo audit --file Cargo.lock --db <advisory list> --no-fetch --stale, HEAD <commit>, 2026-12-28T01:04:23Z
+      Loaded 1691 security advisories (from <advisory list>)
+    Scanning Cargo.lock for vulnerabilities (549 crate dependencies)
+Crate:     crypto-bigint
+Version:   0.5.5
+Title:     Multiple timing variability issues in operations intended to be constant-time
+Date:      2026-10-23
+ID:        RUSTSEC-2026-0387
+URL:       https://github.com/RustCrypto/crypto-bigint/pull/1365
+Solution:  Upgrade to >=0.7.6 (patched)
+
+Crate:     curve25519-dalek
+Version:   4.1.3
+Title:     Scalar Multiplication Arithmetic Bug in AVX-512 Backend
+Date:      2026-11-29
+ID:        RUSTSEC-2026-0620
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0620
+Solution:  Upgrade to >=5.1.0 (patched)
+
+Crate:     pqcrypto-falcon
+Version:   0.4.1
+Title:     Deserialised `DetachedSignature` length is unchecked, out-of-bounds read in the Falcon verifier
+Date:      2026-12-06
+ID:        RUSTSEC-2026-0651
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0651
+Severity:  5.3 (medium)
+Solution:  No fixed upgrade is available!
+
+Crate:     bincode
+Version:   1.3.3
+Warning:   unmaintained
+Title:     Bincode is unmaintained
+Date:      2025-12-16
+ID:        RUSTSEC-2025-0141
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0141
+Solution:  No fixed upgrade is available!
+
+Crate:     derivative
+Version:   2.2.0
+Warning:   unmaintained
+Title:     `derivative` is unmaintained; consider using an alternative
+Date:      2024-06-26
+ID:        RUSTSEC-2024-0388
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0388
+Solution:  No fixed upgrade is available!
+
+Crate:     libsecp256k1
+Version:   0.7.2
+Warning:   unmaintained
+Title:     libsecp256k1 is unmaintained
+Date:      2025-01-14
+ID:        RUSTSEC-2025-0161
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0161
+Solution:  No fixed upgrade is available!
+
+Crate:     paste
+Version:   1.0.15
+Warning:   unmaintained
+Title:     paste - no longer maintained
+Date:      2024-10-07
+ID:        RUSTSEC-2024-0436
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0436
+Solution:  No fixed upgrade is available!
+
+Crate:     pqcrypto-falcon
+Version:   0.4.1
+Warning:   unmaintained
+Title:     `pqcrypto-falcon` is unmaintained: upstream PQClean project being archived
+Date:      2026-06-04
+ID:        RUSTSEC-2026-0165
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0165
+Solution:  No fixed upgrade is available!
+
+Crate:     pqcrypto-internals
+Version:   0.2.11
+Warning:   unmaintained
+Title:     `pqcrypto-internals` is unmaintained: upstream PQClean project being archived
+Date:      2026-06-04
+ID:        RUSTSEC-2026-0163
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0163
+Solution:  No fixed upgrade is available!
+
+Crate:     pqcrypto-traits
+Version:   0.3.5
+Warning:   unmaintained
+Title:     `pqcrypto-traits` is unmaintained: upstream PQClean project being archived
+Date:      2026-06-04
+ID:        RUSTSEC-2026-0162
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0162
+Solution:  No fixed upgrade is available!
+
+Crate:     serde
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_core
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_derive
+Version:   1.0.229
+Warning:   yanked
+
+error: 3 vulnerabilities found!
+warning: 10 allowed warnings found
+== exit 1
+== cargo audit --file vendor/blueshift/vector/Cargo.lock --db <advisory list> --no-fetch --stale, HEAD <commit>, 2026-12-28T01:04:24Z
+      Loaded 1691 security advisories (from <advisory list>)
+    Scanning vendor/blueshift/vector/Cargo.lock for vulnerabilities (527 crate dependencies)
+Crate:     crypto-bigint
+Version:   0.5.5
+Title:     Multiple timing variability issues in operations intended to be constant-time
+Date:      2026-10-23
+ID:        RUSTSEC-2026-0387
+URL:       https://github.com/RustCrypto/crypto-bigint/pull/1365
+Solution:  Upgrade to >=0.7.6 (patched)
+
+Crate:     curve25519-dalek
+Version:   4.1.3
+Title:     Scalar Multiplication Arithmetic Bug in AVX-512 Backend
+Date:      2026-11-29
+ID:        RUSTSEC-2026-0620
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0620
+Solution:  Upgrade to >=5.1.0 (patched)
+
+Crate:     fips204
+Version:   0.4.6
+Title:     Compiler-introduced branches on secret coefficients on some targets
+Date:      2026-12-20
+ID:        RUSTSEC-2026-0707
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0707
+Severity:  3.7 (low)
+Solution:  Upgrade to >=0.5.2 (patched)
+
+Crate:     fips204
+Version:   0.4.6
+Title:     Possible 32-bit overflow in ML-DSA verification; no triggering input known
+Date:      2026-12-13
+ID:        RUSTSEC-2026-0682
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0682
+Severity:  6.5 (medium)
+Solution:  Upgrade to >=0.5.1 (patched)
+
+Crate:     pqcrypto-falcon
+Version:   0.4.1
+Title:     Deserialised `DetachedSignature` length is unchecked, out-of-bounds read in the Falcon verifier
+Date:      2026-12-06
+ID:        RUSTSEC-2026-0651
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0651
+Severity:  5.3 (medium)
+Solution:  No fixed upgrade is available!
+
+Crate:     serde_json
+Version:   1.0.154
+Title:     Deserialization of `bool` in a map key can produce non-UTF-8 error message
+Date:      2026-12-06
+ID:        RUSTSEC-2026-0659
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0659
+Solution:  Upgrade to >=1.0.156 (patched)
+
+Crate:     serde_json
+Version:   1.0.154
+Title:     Parsing Value from untrusted input can overflow stack
+Date:      2026-12-06
+ID:        RUSTSEC-2026-0650
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0650
+Solution:  Upgrade to >=1.0.157 (patched)
+
+Crate:     serde_json
+Version:   1.0.154
+Title:     Deserializing RawValue from Map skips JSON validation
+Date:      2026-12-06
+ID:        RUSTSEC-2026-0649
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0649
+Solution:  Upgrade to >=1.0.157 (patched)
+
+Crate:     bincode
+Version:   1.3.3
+Warning:   unmaintained
+Title:     Bincode is unmaintained
+Date:      2025-12-16
+ID:        RUSTSEC-2025-0141
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0141
+Solution:  No fixed upgrade is available!
+
+Crate:     derivative
+Version:   2.2.0
+Warning:   unmaintained
+Title:     `derivative` is unmaintained; consider using an alternative
+Date:      2024-06-26
+ID:        RUSTSEC-2024-0388
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0388
+Solution:  No fixed upgrade is available!
+
+Crate:     libsecp256k1
+Version:   0.7.2
+Warning:   unmaintained
+Title:     libsecp256k1 is unmaintained
+Date:      2025-01-14
+ID:        RUSTSEC-2025-0161
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0161
+Solution:  No fixed upgrade is available!
+
+Crate:     paste
+Version:   1.0.15
+Warning:   unmaintained
+Title:     paste - no longer maintained
+Date:      2024-10-07
+ID:        RUSTSEC-2024-0436
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0436
+Solution:  No fixed upgrade is available!
+
+Crate:     pqcrypto-falcon
+Version:   0.4.1
+Warning:   unmaintained
+Title:     `pqcrypto-falcon` is unmaintained: upstream PQClean project being archived
+Date:      2026-06-04
+ID:        RUSTSEC-2026-0165
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0165
+Solution:  No fixed upgrade is available!
+
+Crate:     pqcrypto-internals
+Version:   0.2.11
+Warning:   unmaintained
+Title:     `pqcrypto-internals` is unmaintained: upstream PQClean project being archived
+Date:      2026-06-04
+ID:        RUSTSEC-2026-0163
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0163
+Solution:  No fixed upgrade is available!
+
+Crate:     pqcrypto-traits
+Version:   0.3.5
+Warning:   unmaintained
+Title:     `pqcrypto-traits` is unmaintained: upstream PQClean project being archived
+Date:      2026-06-04
+ID:        RUSTSEC-2026-0162
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0162
+Solution:  No fixed upgrade is available!
+
+Crate:     rustix
+Version:   1.1.5
+Warning:   unsound
+Title:     xattr functions mark unwritten bytes as initialized when given a zero-length buffer
+Date:      2026-10-27
+ID:        RUSTSEC-2026-0486
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0486
+Solution:  Upgrade to >=1.1.6 (patched)
+
+Crate:     serde
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_core
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_derive
+Version:   1.0.229
+Warning:   yanked
+
+error: 8 vulnerabilities found!
+warning: 11 allowed warnings found
+== exit 1
+== cargo audit --file vendor/blueshift/vector-mldsa44/Cargo.lock --db <advisory list> --no-fetch --stale, HEAD <commit>, 2026-12-28T01:04:25Z
+      Loaded 1691 security advisories (from <advisory list>)
+    Scanning vendor/blueshift/vector-mldsa44/Cargo.lock for vulnerabilities (330 crate dependencies)
+Crate:     crypto-bigint
+Version:   0.5.5
+Title:     Multiple timing variability issues in operations intended to be constant-time
+Date:      2026-10-23
+ID:        RUSTSEC-2026-0387
+URL:       https://github.com/RustCrypto/crypto-bigint/pull/1365
+Solution:  Upgrade to >=0.7.6 (patched)
+
+Crate:     curve25519-dalek
+Version:   4.1.3
+Title:     Scalar Multiplication Arithmetic Bug in AVX-512 Backend
+Date:      2026-11-29
+ID:        RUSTSEC-2026-0620
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0620
+Solution:  Upgrade to >=5.1.0 (patched)
+
+Crate:     fips204
+Version:   0.4.6
+Title:     Compiler-introduced branches on secret coefficients on some targets
+Date:      2026-12-20
+ID:        RUSTSEC-2026-0707
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0707
+Severity:  3.7 (low)
+Solution:  Upgrade to >=0.5.2 (patched)
+
+Crate:     fips204
+Version:   0.4.6
+Title:     Possible 32-bit overflow in ML-DSA verification; no triggering input known
+Date:      2026-12-13
+ID:        RUSTSEC-2026-0682
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0682
+Severity:  6.5 (medium)
+Solution:  Upgrade to >=0.5.1 (patched)
+
+Crate:     bincode
+Version:   1.3.3
+Warning:   unmaintained
+Title:     Bincode is unmaintained
+Date:      2025-12-16
+ID:        RUSTSEC-2025-0141
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0141
+Solution:  No fixed upgrade is available!
+
+Crate:     derivative
+Version:   2.2.0
+Warning:   unmaintained
+Title:     `derivative` is unmaintained; consider using an alternative
+Date:      2024-06-26
+ID:        RUSTSEC-2024-0388
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0388
+Solution:  No fixed upgrade is available!
+
+Crate:     libsecp256k1
+Version:   0.7.2
+Warning:   unmaintained
+Title:     libsecp256k1 is unmaintained
+Date:      2025-01-14
+ID:        RUSTSEC-2025-0161
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0161
+Solution:  No fixed upgrade is available!
+
+Crate:     paste
+Version:   1.0.15
+Warning:   unmaintained
+Title:     paste - no longer maintained
+Date:      2024-10-07
+ID:        RUSTSEC-2024-0436
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0436
+Solution:  No fixed upgrade is available!
+
+Crate:     rand
+Version:   0.8.5
+Warning:   unsound
+Title:     Rand is unsound with a custom logger using `rand::rng()`
+Date:      2026-04-09
+ID:        RUSTSEC-2026-0097
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0097
+Solution:  Upgrade to >=0.10.1 OR <0.10.0, >=0.9.3 OR <0.9.0, >=0.8.6 (patched)
+
+Crate:     serde
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_core
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_derive
+Version:   1.0.229
+Warning:   yanked
+
+error: 4 vulnerabilities found!
+warning: 8 allowed warnings found
+== exit 1
+== cargo audit --file vendor/blueshift/vector-falcon512/Cargo.lock --db <advisory list> --no-fetch --stale, HEAD <commit>, 2026-12-28T01:04:26Z
+      Loaded 1691 security advisories (from <advisory list>)
+    Scanning vendor/blueshift/vector-falcon512/Cargo.lock for vulnerabilities (334 crate dependencies)
+Crate:     crypto-bigint
+Version:   0.5.5
+Title:     Multiple timing variability issues in operations intended to be constant-time
+Date:      2026-10-23
+ID:        RUSTSEC-2026-0387
+URL:       https://github.com/RustCrypto/crypto-bigint/pull/1365
+Solution:  Upgrade to >=0.7.6 (patched)
+
+Crate:     curve25519-dalek
+Version:   4.1.3
+Title:     Scalar Multiplication Arithmetic Bug in AVX-512 Backend
+Date:      2026-11-29
+ID:        RUSTSEC-2026-0620
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0620
+Solution:  Upgrade to >=5.1.0 (patched)
+
+Crate:     pqcrypto-falcon
+Version:   0.4.1
+Title:     Deserialised `DetachedSignature` length is unchecked, out-of-bounds read in the Falcon verifier
+Date:      2026-12-06
+ID:        RUSTSEC-2026-0651
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0651
+Severity:  5.3 (medium)
+Solution:  No fixed upgrade is available!
+
+Crate:     bincode
+Version:   1.3.3
+Warning:   unmaintained
+Title:     Bincode is unmaintained
+Date:      2025-12-16
+ID:        RUSTSEC-2025-0141
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0141
+Solution:  No fixed upgrade is available!
+
+Crate:     derivative
+Version:   2.2.0
+Warning:   unmaintained
+Title:     `derivative` is unmaintained; consider using an alternative
+Date:      2024-06-26
+ID:        RUSTSEC-2024-0388
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0388
+Solution:  No fixed upgrade is available!
+
+Crate:     libsecp256k1
+Version:   0.7.2
+Warning:   unmaintained
+Title:     libsecp256k1 is unmaintained
+Date:      2025-01-14
+ID:        RUSTSEC-2025-0161
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0161
+Solution:  No fixed upgrade is available!
+
+Crate:     paste
+Version:   1.0.15
+Warning:   unmaintained
+Title:     paste - no longer maintained
+Date:      2024-10-07
+ID:        RUSTSEC-2024-0436
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0436
+Solution:  No fixed upgrade is available!
+
+Crate:     pqcrypto-falcon
+Version:   0.4.1
+Warning:   unmaintained
+Title:     `pqcrypto-falcon` is unmaintained: upstream PQClean project being archived
+Date:      2026-06-04
+ID:        RUSTSEC-2026-0165
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0165
+Solution:  No fixed upgrade is available!
+
+Crate:     pqcrypto-internals
+Version:   0.2.11
+Warning:   unmaintained
+Title:     `pqcrypto-internals` is unmaintained: upstream PQClean project being archived
+Date:      2026-06-04
+ID:        RUSTSEC-2026-0163
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0163
+Solution:  No fixed upgrade is available!
+
+Crate:     pqcrypto-traits
+Version:   0.3.5
+Warning:   unmaintained
+Title:     `pqcrypto-traits` is unmaintained: upstream PQClean project being archived
+Date:      2026-06-04
+ID:        RUSTSEC-2026-0162
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0162
+Solution:  No fixed upgrade is available!
+
+Crate:     rand
+Version:   0.8.5
+Warning:   unsound
+Title:     Rand is unsound with a custom logger using `rand::rng()`
+Date:      2026-04-09
+ID:        RUSTSEC-2026-0097
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0097
+Solution:  Upgrade to >=0.10.1 OR <0.10.0, >=0.9.3 OR <0.9.0, >=0.8.6 (patched)
+
+Crate:     serde
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_core
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_derive
+Version:   1.0.229
+Warning:   yanked
+
+error: 3 vulnerabilities found!
+warning: 11 allowed warnings found
+== exit 1
+== cargo audit --file vendor/blueshift/vector-xmss/Cargo.lock --db <advisory list> --no-fetch --stale, HEAD <commit>, 2026-12-28T01:04:27Z
+      Loaded 1691 security advisories (from <advisory list>)
+    Scanning vendor/blueshift/vector-xmss/Cargo.lock for vulnerabilities (334 crate dependencies)
+Crate:     crypto-bigint
+Version:   0.5.5
+Title:     Multiple timing variability issues in operations intended to be constant-time
+Date:      2026-10-23
+ID:        RUSTSEC-2026-0387
+URL:       https://github.com/RustCrypto/crypto-bigint/pull/1365
+Solution:  Upgrade to >=0.7.6 (patched)
+
+Crate:     curve25519-dalek
+Version:   4.1.3
+Title:     Scalar Multiplication Arithmetic Bug in AVX-512 Backend
+Date:      2026-11-29
+ID:        RUSTSEC-2026-0620
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0620
+Solution:  Upgrade to >=5.1.0 (patched)
+
+Crate:     bincode
+Version:   1.3.3
+Warning:   unmaintained
+Title:     Bincode is unmaintained
+Date:      2025-12-16
+ID:        RUSTSEC-2025-0141
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0141
+Solution:  No fixed upgrade is available!
+
+Crate:     derivative
+Version:   2.2.0
+Warning:   unmaintained
+Title:     `derivative` is unmaintained; consider using an alternative
+Date:      2024-06-26
+ID:        RUSTSEC-2024-0388
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0388
+Solution:  No fixed upgrade is available!
+
+Crate:     libsecp256k1
+Version:   0.7.2
+Warning:   unmaintained
+Title:     libsecp256k1 is unmaintained
+Date:      2025-01-14
+ID:        RUSTSEC-2025-0161
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0161
+Solution:  No fixed upgrade is available!
+
+Crate:     paste
+Version:   1.0.15
+Warning:   unmaintained
+Title:     paste - no longer maintained
+Date:      2024-10-07
+ID:        RUSTSEC-2024-0436
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0436
+Solution:  No fixed upgrade is available!
+
+Crate:     rand
+Version:   0.8.5
+Warning:   unsound
+Title:     Rand is unsound with a custom logger using `rand::rng()`
+Date:      2026-04-09
+ID:        RUSTSEC-2026-0097
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0097
+Solution:  Upgrade to >=0.10.1 OR <0.10.0, >=0.9.3 OR <0.9.0, >=0.8.6 (patched)
+
+Crate:     serde
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_core
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_derive
+Version:   1.0.229
+Warning:   yanked
+
+error: 2 vulnerabilities found!
+warning: 8 allowed warnings found
+== exit 1
+== cargo audit --file vendor/blueshift/vector-mayo2/Cargo.lock --db <advisory list> --no-fetch --stale, HEAD <commit>, 2026-12-28T01:04:27Z
+      Loaded 1691 security advisories (from <advisory list>)
+    Scanning vendor/blueshift/vector-mayo2/Cargo.lock for vulnerabilities (333 crate dependencies)
+Crate:     crypto-bigint
+Version:   0.5.5
+Title:     Multiple timing variability issues in operations intended to be constant-time
+Date:      2026-10-23
+ID:        RUSTSEC-2026-0387
+URL:       https://github.com/RustCrypto/crypto-bigint/pull/1365
+Solution:  Upgrade to >=0.7.6 (patched)
+
+Crate:     curve25519-dalek
+Version:   4.1.3
+Title:     Scalar Multiplication Arithmetic Bug in AVX-512 Backend
+Date:      2026-11-29
+ID:        RUSTSEC-2026-0620
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0620
+Solution:  Upgrade to >=5.1.0 (patched)
+
+Crate:     bincode
+Version:   1.3.3
+Warning:   unmaintained
+Title:     Bincode is unmaintained
+Date:      2025-12-16
+ID:        RUSTSEC-2025-0141
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0141
+Solution:  No fixed upgrade is available!
+
+Crate:     derivative
+Version:   2.2.0
+Warning:   unmaintained
+Title:     `derivative` is unmaintained; consider using an alternative
+Date:      2024-06-26
+ID:        RUSTSEC-2024-0388
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0388
+Solution:  No fixed upgrade is available!
+
+Crate:     libsecp256k1
+Version:   0.7.2
+Warning:   unmaintained
+Title:     libsecp256k1 is unmaintained
+Date:      2025-01-14
+ID:        RUSTSEC-2025-0161
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0161
+Solution:  No fixed upgrade is available!
+
+Crate:     paste
+Version:   1.0.15
+Warning:   unmaintained
+Title:     paste - no longer maintained
+Date:      2024-10-07
+ID:        RUSTSEC-2024-0436
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0436
+Solution:  No fixed upgrade is available!
+
+Crate:     rand
+Version:   0.8.5
+Warning:   unsound
+Title:     Rand is unsound with a custom logger using `rand::rng()`
+Date:      2026-04-09
+ID:        RUSTSEC-2026-0097
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0097
+Solution:  Upgrade to >=0.10.1 OR <0.10.0, >=0.9.3 OR <0.9.0, >=0.8.6 (patched)
+
+Crate:     serde
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_core
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_derive
+Version:   1.0.229
+Warning:   yanked
+
+error: 2 vulnerabilities found!
+warning: 8 allowed warnings found
+== exit 1
+== cargo audit --file vendor/blueshift/vector-winternitz/Cargo.lock --db <advisory list> --no-fetch --stale, HEAD <commit>, 2026-12-28T01:04:28Z
+      Loaded 1691 security advisories (from <advisory list>)
+    Scanning vendor/blueshift/vector-winternitz/Cargo.lock for vulnerabilities (333 crate dependencies)
+Crate:     crypto-bigint
+Version:   0.5.5
+Title:     Multiple timing variability issues in operations intended to be constant-time
+Date:      2026-10-23
+ID:        RUSTSEC-2026-0387
+URL:       https://github.com/RustCrypto/crypto-bigint/pull/1365
+Solution:  Upgrade to >=0.7.6 (patched)
+
+Crate:     curve25519-dalek
+Version:   4.1.3
+Title:     Scalar Multiplication Arithmetic Bug in AVX-512 Backend
+Date:      2026-11-29
+ID:        RUSTSEC-2026-0620
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0620
+Solution:  Upgrade to >=5.1.0 (patched)
+
+Crate:     bincode
+Version:   1.3.3
+Warning:   unmaintained
+Title:     Bincode is unmaintained
+Date:      2025-12-16
+ID:        RUSTSEC-2025-0141
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0141
+Solution:  No fixed upgrade is available!
+
+Crate:     derivative
+Version:   2.2.0
+Warning:   unmaintained
+Title:     `derivative` is unmaintained; consider using an alternative
+Date:      2024-06-26
+ID:        RUSTSEC-2024-0388
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0388
+Solution:  No fixed upgrade is available!
+
+Crate:     libsecp256k1
+Version:   0.7.2
+Warning:   unmaintained
+Title:     libsecp256k1 is unmaintained
+Date:      2025-01-14
+ID:        RUSTSEC-2025-0161
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0161
+Solution:  No fixed upgrade is available!
+
+Crate:     paste
+Version:   1.0.15
+Warning:   unmaintained
+Title:     paste - no longer maintained
+Date:      2024-10-07
+ID:        RUSTSEC-2024-0436
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0436
+Solution:  No fixed upgrade is available!
+
+Crate:     rand
+Version:   0.8.5
+Warning:   unsound
+Title:     Rand is unsound with a custom logger using `rand::rng()`
+Date:      2026-04-09
+ID:        RUSTSEC-2026-0097
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0097
+Solution:  Upgrade to >=0.10.1 OR <0.10.0, >=0.9.3 OR <0.9.0, >=0.8.6 (patched)
+
+Crate:     serde
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_core
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_derive
+Version:   1.0.229
+Warning:   yanked
+
+error: 2 vulnerabilities found!
+warning: 8 allowed warnings found
+== exit 1
+== cargo audit --file vendor/blueshift/solana-winternitz/Cargo.lock --db <advisory list> --no-fetch --stale, HEAD <commit>, 2026-12-28T01:04:28Z
+      Loaded 1691 security advisories (from <advisory list>)
+    Scanning vendor/blueshift/solana-winternitz/Cargo.lock for vulnerabilities (307 crate dependencies)
+Crate:     crypto-bigint
+Version:   0.5.5
+Title:     Multiple timing variability issues in operations intended to be constant-time
+Date:      2026-10-23
+ID:        RUSTSEC-2026-0387
+URL:       https://github.com/RustCrypto/crypto-bigint/pull/1365
+Solution:  Upgrade to >=0.7.6 (patched)
+
+Crate:     curve25519-dalek
+Version:   4.1.3
+Title:     Scalar Multiplication Arithmetic Bug in AVX-512 Backend
+Date:      2026-11-29
+ID:        RUSTSEC-2026-0620
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0620
+Solution:  Upgrade to >=5.1.0 (patched)
+
+Crate:     serde_json
+Version:   1.0.151
+Title:     Deserialization of `bool` in a map key can produce non-UTF-8 error message
+Date:      2026-12-06
+ID:        RUSTSEC-2026-0659
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0659
+Solution:  Upgrade to >=1.0.156 (patched)
+
+Crate:     serde_json
+Version:   1.0.151
+Title:     Parsing Value from untrusted input can overflow stack
+Date:      2026-12-06
+ID:        RUSTSEC-2026-0650
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0650
+Solution:  Upgrade to >=1.0.157 (patched)
+
+Crate:     serde_json
+Version:   1.0.151
+Title:     Deserializing RawValue from Map skips JSON validation
+Date:      2026-12-06
+ID:        RUSTSEC-2026-0649
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0649
+Solution:  Upgrade to >=1.0.157 (patched)
+
+Crate:     bincode
+Version:   1.3.3
+Warning:   unmaintained
+Title:     Bincode is unmaintained
+Date:      2025-12-16
+ID:        RUSTSEC-2025-0141
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0141
+Solution:  No fixed upgrade is available!
+
+Crate:     derivative
+Version:   2.2.0
+Warning:   unmaintained
+Title:     `derivative` is unmaintained; consider using an alternative
+Date:      2024-06-26
+ID:        RUSTSEC-2024-0388
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0388
+Solution:  No fixed upgrade is available!
+
+Crate:     libsecp256k1
+Version:   0.7.2
+Warning:   unmaintained
+Title:     libsecp256k1 is unmaintained
+Date:      2025-01-14
+ID:        RUSTSEC-2025-0161
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0161
+Solution:  No fixed upgrade is available!
+
+Crate:     paste
+Version:   1.0.15
+Warning:   unmaintained
+Title:     paste - no longer maintained
+Date:      2024-10-07
+ID:        RUSTSEC-2024-0436
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0436
+Solution:  No fixed upgrade is available!
+
+Crate:     serde
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_core
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_derive
+Version:   1.0.229
+Warning:   yanked
+
+error: 5 vulnerabilities found!
+warning: 7 allowed warnings found
+== exit 1
+== cargo audit --file vendor/blueshift/vector-ed25519/Cargo.lock --db <advisory list> --no-fetch --stale, HEAD <commit>, 2026-12-28T01:04:29Z
+      Loaded 1691 security advisories (from <advisory list>)
+    Scanning vendor/blueshift/vector-ed25519/Cargo.lock for vulnerabilities (329 crate dependencies)
+Crate:     crypto-bigint
+Version:   0.5.5
+Title:     Multiple timing variability issues in operations intended to be constant-time
+Date:      2026-10-23
+ID:        RUSTSEC-2026-0387
+URL:       https://github.com/RustCrypto/crypto-bigint/pull/1365
+Solution:  Upgrade to >=0.7.6 (patched)
+
+Crate:     curve25519-dalek
+Version:   4.1.3
+Title:     Scalar Multiplication Arithmetic Bug in AVX-512 Backend
+Date:      2026-11-29
+ID:        RUSTSEC-2026-0620
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0620
+Solution:  Upgrade to >=5.1.0 (patched)
+
+Crate:     bincode
+Version:   1.3.3
+Warning:   unmaintained
+Title:     Bincode is unmaintained
+Date:      2025-12-16
+ID:        RUSTSEC-2025-0141
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0141
+Solution:  No fixed upgrade is available!
+
+Crate:     derivative
+Version:   2.2.0
+Warning:   unmaintained
+Title:     `derivative` is unmaintained; consider using an alternative
+Date:      2024-06-26
+ID:        RUSTSEC-2024-0388
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0388
+Solution:  No fixed upgrade is available!
+
+Crate:     libsecp256k1
+Version:   0.7.2
+Warning:   unmaintained
+Title:     libsecp256k1 is unmaintained
+Date:      2025-01-14
+ID:        RUSTSEC-2025-0161
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0161
+Solution:  No fixed upgrade is available!
+
+Crate:     paste
+Version:   1.0.15
+Warning:   unmaintained
+Title:     paste - no longer maintained
+Date:      2024-10-07
+ID:        RUSTSEC-2024-0436
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0436
+Solution:  No fixed upgrade is available!
+
+Crate:     rand
+Version:   0.8.5
+Warning:   unsound
+Title:     Rand is unsound with a custom logger using `rand::rng()`
+Date:      2026-04-09
+ID:        RUSTSEC-2026-0097
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0097
+Solution:  Upgrade to >=0.10.1 OR <0.10.0, >=0.9.3 OR <0.9.0, >=0.8.6 (patched)
+
+Crate:     serde
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_core
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_derive
+Version:   1.0.229
+Warning:   yanked
+
+error: 2 vulnerabilities found!
+warning: 8 allowed warnings found
+== exit 1
+== cargo audit --file vendor/blueshift/vector-eip191/Cargo.lock --db <advisory list> --no-fetch --stale, HEAD <commit>, 2026-12-28T01:04:29Z
+      Loaded 1691 security advisories (from <advisory list>)
+    Scanning vendor/blueshift/vector-eip191/Cargo.lock for vulnerabilities (328 crate dependencies)
+Crate:     crypto-bigint
+Version:   0.5.5
+Title:     Multiple timing variability issues in operations intended to be constant-time
+Date:      2026-10-23
+ID:        RUSTSEC-2026-0387
+URL:       https://github.com/RustCrypto/crypto-bigint/pull/1365
+Solution:  Upgrade to >=0.7.6 (patched)
+
+Crate:     curve25519-dalek
+Version:   4.1.3
+Title:     Scalar Multiplication Arithmetic Bug in AVX-512 Backend
+Date:      2026-11-29
+ID:        RUSTSEC-2026-0620
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0620
+Solution:  Upgrade to >=5.1.0 (patched)
+
+Crate:     bincode
+Version:   1.3.3
+Warning:   unmaintained
+Title:     Bincode is unmaintained
+Date:      2025-12-16
+ID:        RUSTSEC-2025-0141
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0141
+Solution:  No fixed upgrade is available!
+
+Crate:     derivative
+Version:   2.2.0
+Warning:   unmaintained
+Title:     `derivative` is unmaintained; consider using an alternative
+Date:      2024-06-26
+ID:        RUSTSEC-2024-0388
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0388
+Solution:  No fixed upgrade is available!
+
+Crate:     libsecp256k1
+Version:   0.7.2
+Warning:   unmaintained
+Title:     libsecp256k1 is unmaintained
+Date:      2025-01-14
+ID:        RUSTSEC-2025-0161
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0161
+Solution:  No fixed upgrade is available!
+
+Crate:     paste
+Version:   1.0.15
+Warning:   unmaintained
+Title:     paste - no longer maintained
+Date:      2024-10-07
+ID:        RUSTSEC-2024-0436
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0436
+Solution:  No fixed upgrade is available!
+
+Crate:     rand
+Version:   0.8.5
+Warning:   unsound
+Title:     Rand is unsound with a custom logger using `rand::rng()`
+Date:      2026-04-09
+ID:        RUSTSEC-2026-0097
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0097
+Solution:  Upgrade to >=0.10.1 OR <0.10.0, >=0.9.3 OR <0.9.0, >=0.8.6 (patched)
+
+Crate:     serde
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_core
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_derive
+Version:   1.0.229
+Warning:   yanked
+
+error: 2 vulnerabilities found!
+warning: 8 allowed warnings found
+== exit 1
+== cargo audit --file vendor/blueshift/vector-secp256k1/Cargo.lock --db <advisory list> --no-fetch --stale, HEAD <commit>, 2026-12-28T01:04:30Z
+      Loaded 1691 security advisories (from <advisory list>)
+    Scanning vendor/blueshift/vector-secp256k1/Cargo.lock for vulnerabilities (339 crate dependencies)
+Crate:     crypto-bigint
+Version:   0.5.5
+Title:     Multiple timing variability issues in operations intended to be constant-time
+Date:      2026-10-23
+ID:        RUSTSEC-2026-0387
+URL:       https://github.com/RustCrypto/crypto-bigint/pull/1365
+Solution:  Upgrade to >=0.7.6 (patched)
+
+Crate:     curve25519-dalek
+Version:   4.1.3
+Title:     Scalar Multiplication Arithmetic Bug in AVX-512 Backend
+Date:      2026-11-29
+ID:        RUSTSEC-2026-0620
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0620
+Solution:  Upgrade to >=5.1.0 (patched)
+
+Crate:     bincode
+Version:   1.3.3
+Warning:   unmaintained
+Title:     Bincode is unmaintained
+Date:      2025-12-16
+ID:        RUSTSEC-2025-0141
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0141
+Solution:  No fixed upgrade is available!
+
+Crate:     derivative
+Version:   2.2.0
+Warning:   unmaintained
+Title:     `derivative` is unmaintained; consider using an alternative
+Date:      2024-06-26
+ID:        RUSTSEC-2024-0388
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0388
+Solution:  No fixed upgrade is available!
+
+Crate:     libsecp256k1
+Version:   0.7.2
+Warning:   unmaintained
+Title:     libsecp256k1 is unmaintained
+Date:      2025-01-14
+ID:        RUSTSEC-2025-0161
+URL:       https://rustsec.org/advisories/RUSTSEC-2025-0161
+Solution:  No fixed upgrade is available!
+
+Crate:     paste
+Version:   1.0.15
+Warning:   unmaintained
+Title:     paste - no longer maintained
+Date:      2024-10-07
+ID:        RUSTSEC-2024-0436
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0436
+Solution:  No fixed upgrade is available!
+
+Crate:     rand
+Version:   0.8.5
+Warning:   unsound
+Title:     Rand is unsound with a custom logger using `rand::rng()`
+Date:      2026-04-09
+ID:        RUSTSEC-2026-0097
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0097
+Solution:  Upgrade to >=0.10.1 OR <0.10.0, >=0.9.3 OR <0.9.0, >=0.8.6 (patched)
+
+Crate:     serde
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_core
+Version:   1.0.229
+Warning:   yanked
+
+Crate:     serde_derive
+Version:   1.0.229
+Warning:   yanked
+
+error: 2 vulnerabilities found!
+warning: 8 allowed warnings found
+== exit 1
+== cargo tree --offline --locked -e normal --manifest-path Cargo.toml -p vector-tunneling-verifier , 2026-12-28T01:05:36Z
+vector-tunneling-verifier v0.1.0 (verifier)
+├── pinocchio v0.12.0
+│   ├── solana-account-view v3.0.0
+│   │   ├── solana-address v2.9.1
+│   │   │   ├── five8 v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   ├── five8_const v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   └── solana-program-error v3.0.1
+│   │   └── solana-program-error v3.0.1
+│   ├── solana-address v2.9.1 (*)
+│   ├── solana-instruction-view v3.0.0
+│   │   ├── solana-account-view v3.0.0 (*)
+│   │   ├── solana-address v2.9.1 (*)
+│   │   └── solana-program-error v3.0.1
+│   └── solana-program-error v3.0.1
+├── solana-quicknet v0.4.0 (quicknet)
+│   ├── solana-bls12-381-syscall v0.1.1
+│   │   ├── blst v0.3.17
+│   │   │   ├── threadpool v1.8.1
+│   │   │   │   └── num_cpus v1.17.0
+│   │   │   │       └── libc v0.2.192
+│   │   │   └── zeroize v1.8.2
+│   │   │       └── zeroize_derive v1.4.3 (proc-macro)
+│   │   │           ├── proc-macro2 v1.0.106
+│   │   │           │   └── unicode-ident v1.0.24
+│   │   │           ├── quote v1.0.45
+│   │   │           │   └── proc-macro2 v1.0.106 (*)
+│   │   │           └── syn v2.0.117
+│   │   │               ├── proc-macro2 v1.0.106 (*)
+│   │   │               ├── quote v1.0.45 (*)
+│   │   │               └── unicode-ident v1.0.24
+│   │   ├── blstrs v0.7.1
+│   │   │   ├── blst v0.3.17 (*)
+│   │   │   ├── byte-slice-cast v1.2.3
+│   │   │   ├── ff v0.13.1
+│   │   │   │   ├── bitvec v1.1.1
+│   │   │   │   │   ├── funty v2.0.0
+│   │   │   │   │   ├── radium v0.7.0
+│   │   │   │   │   ├── tap v1.0.1
+│   │   │   │   │   └── wyz v0.5.1
+│   │   │   │   │       └── tap v1.0.1
+│   │   │   │   ├── rand_core v0.6.4
+│   │   │   │   └── subtle v2.6.1
+│   │   │   ├── group v0.13.0
+│   │   │   │   ├── ff v0.13.1 (*)
+│   │   │   │   ├── rand v0.8.8
+│   │   │   │   │   └── rand_core v0.6.4
+│   │   │   │   ├── rand_core v0.6.4
+│   │   │   │   ├── rand_xorshift v0.3.0
+│   │   │   │   │   └── rand_core v0.6.4
+│   │   │   │   └── subtle v2.6.1
+│   │   │   ├── pairing v0.23.0
+│   │   │   │   └── group v0.13.0 (*)
+│   │   │   ├── rand_core v0.6.4
+│   │   │   ├── serde v1.0.229
+│   │   │   │   ├── serde_core v1.0.229
+│   │   │   │   └── serde_derive v1.0.229 (proc-macro)
+│   │   │   │       ├── proc-macro2 v1.0.106 (*)
+│   │   │   │       ├── quote v1.0.45 (*)
+│   │   │   │       └── syn v3.0.6
+│   │   │   │           ├── proc-macro2 v1.0.106 (*)
+│   │   │   │           ├── quote v1.0.45 (*)
+│   │   │   │           └── unicode-ident v1.0.24
+│   │   │   └── subtle v2.6.1
+│   │   ├── bytemuck v1.25.0
+│   │   ├── bytemuck_derive v1.10.2 (proc-macro)
+│   │   │   ├── proc-macro2 v1.0.106 (*)
+│   │   │   ├── quote v1.0.45 (*)
+│   │   │   └── syn v2.0.117 (*)
+│   │   └── pairing v0.23.0 (*)
+│   └── solana-nostd-sha256 v0.2.0
+│       └── sha2 v0.10.9
+│           ├── cfg-if v1.0.4
+│           ├── cpufeatures v0.2.17
+│           └── digest v0.10.7
+│               ├── block-buffer v0.10.4
+│               │   └── generic-array v0.14.7
+│               │       └── typenum v1.20.0
+│               └── crypto-common v0.1.7
+│                   ├── generic-array v0.14.7 (*)
+│                   └── typenum v1.20.0
+├── vector-interface v0.2.0-rc.2 (vendor/blueshift/vector/crates/verifier)
+│   ├── pinocchio v0.12.0 (*)
+│   └── solana-address v2.9.1 (*)
+└── vector-tunneling-sdk v0.1.0 (sdk)
+    ├── pinocchio v0.12.0 (*)
+    ├── solana-address v2.9.1 (*)
+    ├── solana-nostd-sha256 v0.2.0 (*)
+    └── solana-quicknet v0.4.0 (quicknet) (*)
+== exit 0 2026-12-28T01:05:37Z
+== cargo tree --offline --locked -e normal --manifest-path Cargo.toml -p vector-tunneling-program-key , 2026-12-28T01:05:37Z
+vector-tunneling-program-key v0.1.0 (program-key)
+├── pinocchio v0.12.0
+│   ├── solana-account-view v3.0.0
+│   │   ├── solana-address v2.9.1
+│   │   │   ├── five8 v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   ├── five8_const v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   └── solana-program-error v3.0.1
+│   │   └── solana-program-error v3.0.1
+│   ├── solana-address v2.9.1 (*)
+│   ├── solana-instruction-view v3.0.0
+│   │   ├── solana-account-view v3.0.0 (*)
+│   │   ├── solana-address v2.9.1 (*)
+│   │   └── solana-program-error v3.0.1
+│   └── solana-program-error v3.0.1
+├── solana-nostd-sha256 v0.2.0
+│   └── sha2 v0.10.9
+│       ├── cfg-if v1.0.4
+│       ├── cpufeatures v0.2.17
+│       └── digest v0.10.7
+│           ├── block-buffer v0.10.4
+│           │   └── generic-array v0.14.7
+│           │       └── typenum v1.20.0
+│           └── crypto-common v0.1.7
+│               ├── generic-array v0.14.7 (*)
+│               └── typenum v1.20.0
+├── vector-interface v0.2.0-rc.2 (vendor/blueshift/vector/crates/verifier)
+│   ├── pinocchio v0.12.0 (*)
+│   └── solana-address v2.9.1 (*)
+├── vector-tunneling-reader v0.1.0 (reader)
+└── vector-tunneling-sdk v0.1.0 (sdk)
+    ├── pinocchio v0.12.0 (*)
+    ├── solana-address v2.9.1 (*)
+    ├── solana-nostd-sha256 v0.2.0 (*)
+    └── solana-quicknet v0.4.0 (quicknet)
+        ├── solana-bls12-381-syscall v0.1.1
+        │   ├── blst v0.3.17
+        │   │   ├── threadpool v1.8.1
+        │   │   │   └── num_cpus v1.17.0
+        │   │   │       └── libc v0.2.192
+        │   │   └── zeroize v1.8.2
+        │   │       └── zeroize_derive v1.4.3 (proc-macro)
+        │   │           ├── proc-macro2 v1.0.106
+        │   │           │   └── unicode-ident v1.0.24
+        │   │           ├── quote v1.0.45
+        │   │           │   └── proc-macro2 v1.0.106 (*)
+        │   │           └── syn v2.0.117
+        │   │               ├── proc-macro2 v1.0.106 (*)
+        │   │               ├── quote v1.0.45 (*)
+        │   │               └── unicode-ident v1.0.24
+        │   ├── blstrs v0.7.1
+        │   │   ├── blst v0.3.17 (*)
+        │   │   ├── byte-slice-cast v1.2.3
+        │   │   ├── ff v0.13.1
+        │   │   │   ├── bitvec v1.1.1
+        │   │   │   │   ├── funty v2.0.0
+        │   │   │   │   ├── radium v0.7.0
+        │   │   │   │   ├── tap v1.0.1
+        │   │   │   │   └── wyz v0.5.1
+        │   │   │   │       └── tap v1.0.1
+        │   │   │   ├── rand_core v0.6.4
+        │   │   │   └── subtle v2.6.1
+        │   │   ├── group v0.13.0
+        │   │   │   ├── ff v0.13.1 (*)
+        │   │   │   ├── rand v0.8.8
+        │   │   │   │   └── rand_core v0.6.4
+        │   │   │   ├── rand_core v0.6.4
+        │   │   │   ├── rand_xorshift v0.3.0
+        │   │   │   │   └── rand_core v0.6.4
+        │   │   │   └── subtle v2.6.1
+        │   │   ├── pairing v0.23.0
+        │   │   │   └── group v0.13.0 (*)
+        │   │   ├── rand_core v0.6.4
+        │   │   ├── serde v1.0.229
+        │   │   │   ├── serde_core v1.0.229
+        │   │   │   └── serde_derive v1.0.229 (proc-macro)
+        │   │   │       ├── proc-macro2 v1.0.106 (*)
+        │   │   │       ├── quote v1.0.45 (*)
+        │   │   │       └── syn v3.0.6
+        │   │   │           ├── proc-macro2 v1.0.106 (*)
+        │   │   │           ├── quote v1.0.45 (*)
+        │   │   │           └── unicode-ident v1.0.24
+        │   │   └── subtle v2.6.1
+        │   ├── bytemuck v1.25.0
+        │   ├── bytemuck_derive v1.10.2 (proc-macro)
+        │   │   ├── proc-macro2 v1.0.106 (*)
+        │   │   ├── quote v1.0.45 (*)
+        │   │   └── syn v2.0.117 (*)
+        │   └── pairing v0.23.0 (*)
+        └── solana-nostd-sha256 v0.2.0 (*)
+== exit 0 2026-12-28T01:05:39Z
+== cargo tree --offline --locked -e normal --manifest-path Cargo.toml -p vector-tunneling-demo-limit , 2026-12-28T01:05:39Z
+vector-tunneling-demo-limit v0.1.0 (demo-limit)
+├── pinocchio v0.12.0
+│   ├── solana-account-view v3.0.0
+│   │   ├── solana-address v2.9.1
+│   │   │   ├── five8 v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   ├── five8_const v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   └── solana-program-error v3.0.1
+│   │   └── solana-program-error v3.0.1
+│   ├── solana-address v2.9.1 (*)
+│   ├── solana-instruction-view v3.0.0
+│   │   ├── solana-account-view v3.0.0 (*)
+│   │   ├── solana-address v2.9.1 (*)
+│   │   └── solana-program-error v3.0.1
+│   └── solana-program-error v3.0.1
+├── vector-interface v0.2.0-rc.2 (vendor/blueshift/vector/crates/verifier)
+│   ├── pinocchio v0.12.0 (*)
+│   └── solana-address v2.9.1 (*)
+├── vector-tunneling-reader v0.1.0 (reader)
+└── vector-tunneling-sdk v0.1.0 (sdk)
+    ├── pinocchio v0.12.0 (*)
+    ├── solana-address v2.9.1 (*)
+    ├── solana-nostd-sha256 v0.2.0
+    │   └── sha2 v0.10.9
+    │       ├── cfg-if v1.0.4
+    │       ├── cpufeatures v0.2.17
+    │       └── digest v0.10.7
+    │           ├── block-buffer v0.10.4
+    │           │   └── generic-array v0.14.7
+    │           │       └── typenum v1.20.0
+    │           └── crypto-common v0.1.7
+    │               ├── generic-array v0.14.7 (*)
+    │               └── typenum v1.20.0
+    └── solana-quicknet v0.4.0 (quicknet)
+        ├── solana-bls12-381-syscall v0.1.1
+        │   ├── blst v0.3.17
+        │   │   ├── threadpool v1.8.1
+        │   │   │   └── num_cpus v1.17.0
+        │   │   │       └── libc v0.2.192
+        │   │   └── zeroize v1.8.2
+        │   │       └── zeroize_derive v1.4.3 (proc-macro)
+        │   │           ├── proc-macro2 v1.0.106
+        │   │           │   └── unicode-ident v1.0.24
+        │   │           ├── quote v1.0.45
+        │   │           │   └── proc-macro2 v1.0.106 (*)
+        │   │           └── syn v2.0.117
+        │   │               ├── proc-macro2 v1.0.106 (*)
+        │   │               ├── quote v1.0.45 (*)
+        │   │               └── unicode-ident v1.0.24
+        │   ├── blstrs v0.7.1
+        │   │   ├── blst v0.3.17 (*)
+        │   │   ├── byte-slice-cast v1.2.3
+        │   │   ├── ff v0.13.1
+        │   │   │   ├── bitvec v1.1.1
+        │   │   │   │   ├── funty v2.0.0
+        │   │   │   │   ├── radium v0.7.0
+        │   │   │   │   ├── tap v1.0.1
+        │   │   │   │   └── wyz v0.5.1
+        │   │   │   │       └── tap v1.0.1
+        │   │   │   ├── rand_core v0.6.4
+        │   │   │   └── subtle v2.6.1
+        │   │   ├── group v0.13.0
+        │   │   │   ├── ff v0.13.1 (*)
+        │   │   │   ├── rand v0.8.8
+        │   │   │   │   └── rand_core v0.6.4
+        │   │   │   ├── rand_core v0.6.4
+        │   │   │   ├── rand_xorshift v0.3.0
+        │   │   │   │   └── rand_core v0.6.4
+        │   │   │   └── subtle v2.6.1
+        │   │   ├── pairing v0.23.0
+        │   │   │   └── group v0.13.0 (*)
+        │   │   ├── rand_core v0.6.4
+        │   │   ├── serde v1.0.229
+        │   │   │   ├── serde_core v1.0.229
+        │   │   │   └── serde_derive v1.0.229 (proc-macro)
+        │   │   │       ├── proc-macro2 v1.0.106 (*)
+        │   │   │       ├── quote v1.0.45 (*)
+        │   │   │       └── syn v3.0.6
+        │   │   │           ├── proc-macro2 v1.0.106 (*)
+        │   │   │           ├── quote v1.0.45 (*)
+        │   │   │           └── unicode-ident v1.0.24
+        │   │   └── subtle v2.6.1
+        │   ├── bytemuck v1.25.0
+        │   ├── bytemuck_derive v1.10.2 (proc-macro)
+        │   │   ├── proc-macro2 v1.0.106 (*)
+        │   │   ├── quote v1.0.45 (*)
+        │   │   └── syn v2.0.117 (*)
+        │   └── pairing v0.23.0 (*)
+        └── solana-nostd-sha256 v0.2.0 (*)
+== exit 0 2026-12-28T01:05:40Z
+== cargo tree --offline --locked -e normal --manifest-path vendor/blueshift/vector/Cargo.toml -p vector-program , 2026-12-28T01:05:40Z
+vector-program v0.2.0-rc.2 (vendor/blueshift/vector/programs/vector)
+├── pinocchio v0.12.0
+│   ├── solana-account-view v3.0.0
+│   │   ├── solana-address v2.9.1
+│   │   │   ├── five8 v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   ├── five8_const v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   ├── sha2-const-stable v0.1.0
+│   │   │   ├── solana-ed25519 v0.3.0
+│   │   │   │   ├── cfg-if v1.0.4
+│   │   │   │   ├── cpufeatures v0.3.0
+│   │   │   │   ├── curve25519-dalek-derive v0.1.1 (proc-macro)
+│   │   │   │   │   ├── proc-macro2 v1.0.106
+│   │   │   │   │   │   └── unicode-ident v1.0.24
+│   │   │   │   │   ├── quote v1.0.45
+│   │   │   │   │   │   └── proc-macro2 v1.0.106 (*)
+│   │   │   │   │   └── syn v2.0.117
+│   │   │   │   │       ├── proc-macro2 v1.0.106 (*)
+│   │   │   │   │       ├── quote v1.0.45 (*)
+│   │   │   │   │       └── unicode-ident v1.0.24
+│   │   │   │   ├── ed25519 v2.2.3
+│   │   │   │   │   └── signature v2.2.0
+│   │   │   │   ├── hashbrown v0.15.5
+│   │   │   │   │   ├── allocator-api2 v0.2.21
+│   │   │   │   │   ├── equivalent v1.0.2
+│   │   │   │   │   └── foldhash v0.1.5
+│   │   │   │   ├── sha2 v0.11.3
+│   │   │   │   │   ├── cfg-if v1.0.4
+│   │   │   │   │   ├── cpufeatures v0.3.0
+│   │   │   │   │   └── digest v0.11.3
+│   │   │   │   │       ├── block-buffer v0.12.2
+│   │   │   │   │       │   └── hybrid-array v0.4.16
+│   │   │   │   │       │       └── typenum v1.20.0
+│   │   │   │   │       └── crypto-common v0.2.2
+│   │   │   │   │           └── hybrid-array v0.4.16 (*)
+│   │   │   │   └── subtle v2.6.1
+│   │   │   ├── solana-program-error v3.0.1
+│   │   │   └── solana-sha256-hasher v3.1.0
+│   │   │       ├── sha2 v0.10.9
+│   │   │       │   ├── cfg-if v1.0.4
+│   │   │       │   ├── cpufeatures v0.2.17
+│   │   │       │   └── digest v0.10.7
+│   │   │       │       ├── block-buffer v0.10.4
+│   │   │       │       │   └── generic-array v0.14.7
+│   │   │       │       │       └── typenum v1.20.0
+│   │   │       │       └── crypto-common v0.1.7
+│   │   │       │           ├── generic-array v0.14.7 (*)
+│   │   │       │           └── typenum v1.20.0
+│   │   │       └── solana-hash v4.7.0
+│   │   └── solana-program-error v3.0.1
+│   ├── solana-address v2.9.1 (*)
+│   ├── solana-instruction-view v3.0.0
+│   │   ├── solana-account-view v3.0.0 (*)
+│   │   ├── solana-address v2.9.1 (*)
+│   │   └── solana-program-error v3.0.1
+│   └── solana-program-error v3.0.1
+├── pinocchio-system v0.7.1
+│   ├── pinocchio v0.12.0 (*)
+│   └── solana-address v2.9.1 (*)
+├── solana-address v2.9.1 (*)
+├── solana-nostd-sha256 v0.2.0
+│   └── sha2 v0.10.9 (*)
+├── vector-interface v0.2.0-rc.2 (vendor/blueshift/vector/crates/verifier)
+│   ├── pinocchio v0.12.0 (*)
+│   └── solana-address v2.9.1 (*)
+└── vector-signer v0.2.0-rc.2 (vendor/blueshift/vector/sdk/rust)
+    ├── pinocchio v0.12.0 (*)
+    ├── solana-address v2.9.1 (*)
+    └── vector-interface v0.2.0-rc.2 (vendor/blueshift/vector/crates/verifier) (*)
+== exit 0 2026-12-28T01:05:41Z
+== cargo tree --offline --locked -e normal --manifest-path vendor/blueshift/vector-mldsa44/Cargo.toml -p vector-mldsa44-program , 2026-12-28T01:05:41Z
+vector-mldsa44-program v0.1.0-rc.2 (vendor/blueshift/vector-mldsa44/program)
+├── pinocchio v0.12.0
+│   ├── solana-account-view v3.0.0
+│   │   ├── solana-address v2.9.1
+│   │   │   ├── five8 v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   ├── five8_const v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   └── solana-program-error v3.0.1
+│   │   └── solana-program-error v3.0.1
+│   ├── solana-address v2.9.1 (*)
+│   ├── solana-instruction-view v3.0.0
+│   │   ├── solana-account-view v3.0.0 (*)
+│   │   ├── solana-address v2.9.1 (*)
+│   │   └── solana-program-error v3.0.1
+│   └── solana-program-error v3.0.1
+├── solana-ml-dsa v0.2.0 (https://github.com/blueshift-gg/solana-ml-dsa?rev=ffbadd4c42d4f22def26374c0854a7f72a514dc1#ffbadd4c)
+│   └── solana-shake v0.1.1
+├── vector-interface v0.2.0-rc.2 (vendor/blueshift/vector/crates/verifier)
+│   ├── pinocchio v0.12.0 (*)
+│   └── solana-address v2.9.1 (*)
+└── vector-mldsa44 v0.1.0-rc.2 (vendor/blueshift/vector-mldsa44/sdk)
+    ├── pinocchio v0.12.0 (*)
+    └── solana-address v2.9.1 (*)
+== exit 0 2026-12-28T01:05:41Z
+== cargo tree --offline --locked -e normal --manifest-path vendor/blueshift/vector-falcon512/Cargo.toml -p vector-falcon512-program , 2026-12-28T01:05:41Z
+vector-falcon512-program v0.1.0-rc.2 (vendor/blueshift/vector-falcon512/program)
+├── pinocchio v0.12.0
+│   ├── solana-account-view v3.0.0
+│   │   ├── solana-address v2.9.1
+│   │   │   ├── five8 v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   ├── five8_const v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   └── solana-program-error v3.0.1
+│   │   └── solana-program-error v3.0.1
+│   ├── solana-address v2.9.1 (*)
+│   ├── solana-instruction-view v3.0.0
+│   │   ├── solana-account-view v3.0.0 (*)
+│   │   ├── solana-address v2.9.1 (*)
+│   │   └── solana-program-error v3.0.1
+│   └── solana-program-error v3.0.1
+├── solana-falcon512 v0.2.1
+│   ├── solana-program-error v3.0.1
+│   └── solana-shake v0.1.1
+├── vector-falcon512 v0.1.0-rc.2 (vendor/blueshift/vector-falcon512/sdk)
+│   ├── pinocchio v0.12.0 (*)
+│   ├── solana-address v2.9.1 (*)
+│   └── solana-falcon512 v0.2.1 (*)
+└── vector-interface v0.2.0-rc.2 (vendor/blueshift/vector/crates/verifier)
+    ├── pinocchio v0.12.0 (*)
+    └── solana-address v2.9.1 (*)
+== exit 0 2026-12-28T01:05:42Z
+== cargo tree --offline --locked -e normal --manifest-path vendor/blueshift/vector-xmss/Cargo.toml -p vector-xmss-program , 2026-12-28T01:05:42Z
+vector-xmss-program v0.1.0-rc.2 (vendor/blueshift/vector-xmss/program)
+├── pinocchio v0.12.0
+│   ├── solana-account-view v3.0.0
+│   │   ├── solana-address v2.9.1
+│   │   │   ├── five8 v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   ├── five8_const v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   └── solana-program-error v3.0.1
+│   │   └── solana-program-error v3.0.1
+│   ├── solana-address v2.9.1 (*)
+│   ├── solana-instruction-view v3.0.0
+│   │   ├── solana-account-view v3.0.0 (*)
+│   │   ├── solana-address v2.9.1 (*)
+│   │   └── solana-program-error v3.0.1
+│   └── solana-program-error v3.0.1
+├── solana-nostd-sha256 v0.2.0
+│   └── sha2 v0.10.9
+│       ├── cfg-if v1.0.4
+│       ├── cpufeatures v0.2.17
+│       └── digest v0.10.7
+│           ├── block-buffer v0.10.4
+│           │   └── generic-array v0.14.7
+│           │       └── typenum v1.20.0
+│           └── crypto-common v0.1.7
+│               ├── generic-array v0.14.7 (*)
+│               └── typenum v1.20.0
+├── solana-xmss v0.1.0
+│   └── solana-winternitz v0.3.0
+│       └── sha3 v0.10.8
+│           ├── digest v0.10.7 (*)
+│           └── keccak v0.1.6
+├── vector-interface v0.2.0-rc.2 (vendor/blueshift/vector/crates/verifier)
+│   ├── pinocchio v0.12.0 (*)
+│   └── solana-address v2.9.1 (*)
+└── vector-xmss v0.1.0-rc.2 (vendor/blueshift/vector-xmss/sdk)
+    ├── pinocchio v0.12.0 (*)
+    └── solana-address v2.9.1 (*)
+== exit 0 2026-12-28T01:05:42Z
+== cargo tree --offline --locked -e normal --manifest-path vendor/blueshift/vector-mayo2/Cargo.toml -p vector-mayo2-program , 2026-12-28T01:05:42Z
+vector-mayo2-program v0.1.0-rc.2 (vendor/blueshift/vector-mayo2/program)
+├── pinocchio v0.12.0
+│   ├── solana-account-view v3.0.0
+│   │   ├── solana-address v2.10.0
+│   │   │   ├── five8 v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   ├── five8_const v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   └── solana-program-error v3.0.1
+│   │   └── solana-program-error v3.0.1
+│   ├── solana-address v2.10.0 (*)
+│   ├── solana-instruction-view v3.1.0
+│   │   ├── solana-account-view v3.0.0 (*)
+│   │   ├── solana-address v2.10.0 (*)
+│   │   └── solana-program-error v3.0.1
+│   └── solana-program-error v3.0.1
+├── solana-mayo2 v0.0.1 (https://github.com/blueshift-gg/solana-mayo2?rev=ac8a344#ac8a344e)
+│   ├── solana-program-error v3.0.1
+│   └── solana-shake v0.1.1
+├── vector-interface v0.2.0-rc.2 (vendor/blueshift/vector/crates/verifier)
+│   ├── pinocchio v0.12.0 (*)
+│   └── solana-address v2.10.0 (*)
+└── vector-mayo2 v0.1.0-rc.2 (vendor/blueshift/vector-mayo2/sdk)
+    └── solana-address v2.10.0 (*)
+== exit 0 2026-12-28T01:05:43Z
+== cargo tree --offline --locked -e normal --manifest-path vendor/blueshift/vector-winternitz/Cargo.toml -p vector-winternitz-program , 2026-12-28T01:05:43Z
+vector-winternitz-program v0.1.0-rc.1 (vendor/blueshift/vector-winternitz/program)
+├── pinocchio v0.12.0
+│   ├── solana-account-view v3.0.0
+│   │   ├── solana-address v2.9.1
+│   │   │   ├── five8 v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   ├── five8_const v1.0.0
+│   │   │   │   └── five8_core v1.0.0
+│   │   │   └── solana-program-error v3.0.1
+│   │   └── solana-program-error v3.0.1
+│   ├── solana-address v2.9.1 (*)
+│   ├── solana-instruction-view v3.0.0
+│   │   ├── solana-account-view v3.0.0 (*)
+│   │   ├── solana-address v2.9.1 (*)
+│   │   └── solana-program-error v3.0.1
+│   └── solana-program-error v3.0.1
+├── solana-nostd-sha256 v0.2.0
+│   └── sha2 v0.10.9
+│       ├── cfg-if v1.0.4
+│       ├── cpufeatures v0.2.17
+│       └── digest v0.10.7
+│           ├── block-buffer v0.10.4
+│           │   └── generic-array v0.14.7
+│           │       └── typenum v1.20.0
+│           └── crypto-common v0.1.7
+│               ├── generic-array v0.14.7 (*)
+│               └── typenum v1.20.0
+├── solana-winternitz v0.3.0
+│   └── sha3 v0.10.8
+│       ├── digest v0.10.7 (*)
+│       └── keccak v0.1.6
+├── vector-interface v0.2.0-rc.2 (vendor/blueshift/vector/crates/verifier)
+│   ├── pinocchio v0.12.0 (*)
+│   └── solana-address v2.9.1 (*)
+└── vector-winternitz v0.1.0-rc.1 (vendor/blueshift/vector-winternitz/sdk)
+    ├── pinocchio v0.12.0 (*)
+    └── solana-address v2.9.1 (*)
+== exit 0 2026-12-28T01:05:44Z

@@ -1,0 +1,16 @@
+== vt tunnel recover --people 2 --person1 mldsa44 --person2 falcon512 2026-12-27T04:05:10Z
+the kind of the old key 4 is not known on this machine, so the new key 4 is an ML-DSA-44 key
+the new key 4 is BTrWUr6pvA4gKEi4Qis6dGMDPWLcub4uWcoZntqVnauo
+-- the driver typed the first 8 characters of the new key 4 2026-12-27T04:05:10Z
+type its first 8 characters to go on:
+sent 93c80e1b468a5442bc8ed33b539c0e8766a4ddb3fe6360e8e4e4b8b59a4620a2 (1620 bytes)
+sent dfd825907abc46a100ff12d0368f893355c56611f4b5240a1b376413f22c9955 (1310 bytes)
+sent adb4a0751028b88d55202f851b0bdccd5ce3089f02eae065c72484c79a6b24af (318 bytes)
+finalized in slot 1597130 fee 5000 compute 1115965
+finalized in slot 1597130 fee 5000 compute 11488
+finalized in slot 1597130 fee 5000 compute 2124
+the signers are shown after 0.9 seconds
+sent 4787d48ee73d9cc4fb4448e7b55d02e24e78472d6899be331a7eec7f5db5170f (4808 bytes)
+finalized in slot 1597135 fee 5000 compute 482509
+key 4 is now BTrWUr6pvA4gKEi4Qis6dGMDPWLcub4uWcoZntqVnauo
+exit 0 2026-12-27T04:05:14Z

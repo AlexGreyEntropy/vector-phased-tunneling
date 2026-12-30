@@ -1,0 +1,39 @@
+== vector_secp256k1_program from a clean copy of the working tree, start 2026-12-26T00:24:20Z
+$ solana-verify build <repo> --workspace-path <repo>/vendor/blueshift/vector-secp256k1 --library-name vector_secp256k1_program --arch v3
+Mounting path: <repo>
+Workspace path: <repo>/vendor/blueshift/vector-secp256k1
+Found docker image for Solana version 4.3.0
+Workdir: /build
+Building program at /build//vendor/blueshift/vector-secp256k1/program/
+Building manifest path: /build//vendor/blueshift/vector-secp256k1/program/Cargo.toml
+Using docker resource limits: memory: Some("3g"), cpus: Some("2")
+Using container Rust toolchain: 1.97.1-x86_64-unknown-linux-gnu
+   Compiling solana-program-error v3.0.1
+   Compiling five8_core v1.0.0
+   Compiling five8_const v1.0.0
+   Compiling five8 v1.0.0
+   Compiling autocfg v1.5.0
+   Compiling solana-define-syscall v5.4.0
+   Compiling solana-address v2.9.1
+   Compiling num-traits v0.2.19
+   Compiling cmov v0.5.4
+   Compiling ctutils v0.4.9
+   Compiling solana-account-view v3.0.0
+   Compiling cpubits v0.1.1
+   Compiling solana-instruction-view v3.0.0
+   Compiling solana-nostd-secp256k1-recover v0.2.0
+   Compiling pinocchio v0.12.0
+   Compiling solana-nostd-sha256 v0.2.0
+   Compiling vector-interface v0.2.0-rc.2 (/build/vendor/blueshift/vector/crates/verifier)
+   Compiling crypto-bigint v0.7.12
+   Compiling vector-secp256k1 v0.1.0-rc.2 (/build/vendor/blueshift/vector-secp256k1/sdk)
+   Compiling solana-secp256k1 v0.2.1
+   Compiling solana-secp256k1-ecdsa v0.2.0
+   Compiling vector-secp256k1-program v0.1.0-rc.2 (/build/vendor/blueshift/vector-secp256k1/program)
+    Finished `release` profile [optimized] target(s) in 18.91s
+Finished building program
+Program Solana version: v4.3.0
+Docker image Solana version: v4.3.0
+88d38dd1123dacce10b63f6c366cccf222f8e48b62c321e6d2e510eed7c6b3c8
+== vector_secp256k1_program exit 0 end 2026-12-26T00:24:49Z
+== vector_secp256k1_program sha256 51adfe9fb4790df467c8bb835c446c77b6cd9b7c29d422bc2b6150d63673cd74 bytes 66000 verify_hash 88d38dd1123dacce10b63f6c366cccf222f8e48b62c321e6d2e510eed7c6b3c8

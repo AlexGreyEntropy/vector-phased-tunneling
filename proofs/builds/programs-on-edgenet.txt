@@ -1,0 +1,145 @@
+== solana program show 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi -u https://edgenet.solana.com 2026-12-25T15:42:22Z
+
+Program Id: 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi
+Owner: BPFLoaderUpgradeab1e11111111111111111111111
+ProgramData Address: Eix4fMKcEgaYMvtk8btWkM5xjt3iBGHjqkHBRoKk4jhr
+Authority: <payer 1>
+Last Deployed In Slot: 2940
+Data Length: 39608 (0x9ab8) bytes
+Balance: 0.27687576 SOL
+
+exit 0
+== solana program dump 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi <a folder in RAM>/vector_program.so -u https://edgenet.solana.com 2026-12-25T15:42:23Z
+Wrote program to <a folder in RAM>/vector_program.so
+exit 0
+== sha256sum <a folder in RAM>/vector_program.so
+ce010de91ede3485e05ce00bbbff18b37431837f2e1cc1859aa6c053bc87d36d  <a folder in RAM>/vector_program.so
+exit 0
+-- vector_program.so: 39608 bytes read back from Edgenet, SHA-256 equal to the one of the build (ce010de91ede3485e05ce00bbbff18b37431837f2e1cc1859aa6c053bc87d36d)
+== solana program show 2BEWmav38mpWhuP3sHR2ADsv1FXL34vs7iqbn34Caky4 -u https://edgenet.solana.com 2026-12-25T15:42:23Z
+
+Program Id: 2BEWmav38mpWhuP3sHR2ADsv1FXL34vs7iqbn34Caky4
+Owner: BPFLoaderUpgradeab1e11111111111111111111111
+ProgramData Address: 39jx7bbB1UWxjJ3gTUo5MiBGZ86yPnWPCMcFdkhmmHcf
+Authority: <payer 1>
+Last Deployed In Slot: 2957
+Data Length: 281240 (0x44a98) bytes
+Balance: 1.95863448 SOL
+
+exit 0
+== solana program dump 2BEWmav38mpWhuP3sHR2ADsv1FXL34vs7iqbn34Caky4 <a folder in RAM>/vector_mldsa44_program.so -u https://edgenet.solana.com 2026-12-25T15:42:23Z
+Wrote program to <a folder in RAM>/vector_mldsa44_program.so
+exit 0
+== sha256sum <a folder in RAM>/vector_mldsa44_program.so
+4c16fa05105e28950309a2196e0a742950c9810687dea3c5d63fd31c4444d7c2  <a folder in RAM>/vector_mldsa44_program.so
+exit 0
+-- vector_mldsa44_program.so: 281240 bytes read back from Edgenet, SHA-256 equal to the one of the build (4c16fa05105e28950309a2196e0a742950c9810687dea3c5d63fd31c4444d7c2)
+== solana program show 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg -u https://edgenet.solana.com 2026-12-25T15:42:24Z
+
+Program Id: 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg
+Owner: BPFLoaderUpgradeab1e11111111111111111111111
+ProgramData Address: FN5pyU84KjBvJCWqNFNubV1nqKQNPquzorKZLG5kwv7f
+Authority: <payer 1>
+Last Deployed In Slot: 202667
+Data Length: 103848 (0x195a8) bytes
+Balance: 0.72398616 SOL
+
+exit 0
+== solana program dump 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg <a folder in RAM>/vector_falcon512_program.so -u https://edgenet.solana.com 2026-12-25T15:42:24Z
+Wrote program to <a folder in RAM>/vector_falcon512_program.so
+exit 0
+== sha256sum <a folder in RAM>/vector_falcon512_program.so
+02e882074e3f38f4ea117fdd30c1f01e4a9a0a86a335ad0016199a1b0b679c18  <a folder in RAM>/vector_falcon512_program.so
+exit 0
+-- vector_falcon512_program.so: 103848 bytes read back from Edgenet, SHA-256 equal to the one of the build (02e882074e3f38f4ea117fdd30c1f01e4a9a0a86a335ad0016199a1b0b679c18)
+== solana program show CpCwrDnyi2kuLa1vdcPboiLUTbFEgb5hVci3WgbDYBau -u https://edgenet.solana.com 2026-12-25T15:42:24Z
+
+Program Id: CpCwrDnyi2kuLa1vdcPboiLUTbFEgb5hVci3WgbDYBau
+Owner: BPFLoaderUpgradeab1e11111111111111111111111
+ProgramData Address: 6SdMVgRGWSdMjeJGf4muNVwcrvdxWp2zUG3fVcnRTDXG
+Authority: <payer 1>
+Last Deployed In Slot: 202691
+Data Length: 13768 (0x35c8) bytes
+Balance: 0.09702936 SOL
+
+exit 0
+== solana program dump CpCwrDnyi2kuLa1vdcPboiLUTbFEgb5hVci3WgbDYBau <a folder in RAM>/vector_xmss_program.so -u https://edgenet.solana.com 2026-12-25T15:42:25Z
+Wrote program to <a folder in RAM>/vector_xmss_program.so
+exit 0
+== sha256sum <a folder in RAM>/vector_xmss_program.so
+e49c3362045e821ac80603cb446da9cf5a3e459be1d1080ab1ea971e39adb7cf  <a folder in RAM>/vector_xmss_program.so
+exit 0
+-- vector_xmss_program.so: 13768 bytes read back from Edgenet, SHA-256 equal to the one of the build (e49c3362045e821ac80603cb446da9cf5a3e459be1d1080ab1ea971e39adb7cf)
+== solana program show H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b -u https://edgenet.solana.com 2026-12-25T15:42:25Z
+
+Program Id: H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b
+Owner: BPFLoaderUpgradeab1e11111111111111111111111
+ProgramData Address: 9vKLVnEovJFMwfdmGU2Mvo5VYLUwYPQAeMM2gkqHW8Pc
+Authority: <payer 1>
+Last Deployed In Slot: 2997
+Data Length: 267608 (0x41558) bytes
+Balance: 1.86375576 SOL
+
+exit 0
+== solana program dump H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b <a folder in RAM>/vector_mayo2_program.so -u https://edgenet.solana.com 2026-12-25T15:42:25Z
+Wrote program to <a folder in RAM>/vector_mayo2_program.so
+exit 0
+== sha256sum <a folder in RAM>/vector_mayo2_program.so
+939ef3fd6d739b86559e33a4a7404d4138882b5aa252075733a800100c523384  <a folder in RAM>/vector_mayo2_program.so
+exit 0
+-- vector_mayo2_program.so: 267608 bytes read back from Edgenet, SHA-256 equal to the one of the build (939ef3fd6d739b86559e33a4a7404d4138882b5aa252075733a800100c523384)
+== solana program show AQQAXqyooJ3UCJtPsgKSjqvownXcFFdPKeBj8Uqfj45N -u https://edgenet.solana.com 2026-12-25T15:42:25Z
+
+Program Id: AQQAXqyooJ3UCJtPsgKSjqvownXcFFdPKeBj8Uqfj45N
+Owner: BPFLoaderUpgradeab1e11111111111111111111111
+ProgramData Address: 6c6wcMam478FURyvVczVcsUGyJBRHANhA7uTg9iKqp9L
+Authority: <payer 1>
+Last Deployed In Slot: 441611
+Data Length: 70008 (0x11178) bytes
+Balance: 0.48845976 SOL
+
+exit 0
+== solana program dump AQQAXqyooJ3UCJtPsgKSjqvownXcFFdPKeBj8Uqfj45N <a folder in RAM>/vector_tunneling_verifier.so -u https://edgenet.solana.com 2026-12-25T15:42:26Z
+Wrote program to <a folder in RAM>/vector_tunneling_verifier.so
+exit 0
+== sha256sum <a folder in RAM>/vector_tunneling_verifier.so
+288b6b57c20bb461555571193b2cb60c389340e31b359dd22e17ed18709536f1  <a folder in RAM>/vector_tunneling_verifier.so
+exit 0
+-- vector_tunneling_verifier.so: 70008 bytes read back from Edgenet, SHA-256 equal to the one of the build (288b6b57c20bb461555571193b2cb60c389340e31b359dd22e17ed18709536f1)
+== solana program show 7xm5Qb6CxSv2svYDA9hxmDvg7y8rW1JszMGkXvUvumQK -u https://edgenet.solana.com 2026-12-25T15:42:26Z
+
+Program Id: 7xm5Qb6CxSv2svYDA9hxmDvg7y8rW1JszMGkXvUvumQK
+Owner: BPFLoaderUpgradeab1e11111111111111111111111
+ProgramData Address: APqxLETpxLiQ5vBcQifYh4nJUzx5W2KZtFHkgAwEWv6A
+Authority: <payer 1>
+Last Deployed In Slot: 714738
+Data Length: 10080 (0x2760) bytes
+Balance: 0.07136088 SOL
+
+exit 0
+== solana program dump 7xm5Qb6CxSv2svYDA9hxmDvg7y8rW1JszMGkXvUvumQK <a folder in RAM>/vector_tunneling_program_key.so -u https://edgenet.solana.com 2026-12-25T15:42:26Z
+Wrote program to <a folder in RAM>/vector_tunneling_program_key.so
+exit 0
+== sha256sum <a folder in RAM>/vector_tunneling_program_key.so
+81e8b0677aa09cbe7377fada4f445822b1f5cccbed0ad4266163395334b725ee  <a folder in RAM>/vector_tunneling_program_key.so
+exit 0
+-- vector_tunneling_program_key.so: 10080 bytes read back from Edgenet, SHA-256 equal to the one of the build (81e8b0677aa09cbe7377fada4f445822b1f5cccbed0ad4266163395334b725ee)
+== solana program show HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A -u https://edgenet.solana.com 2026-12-25T15:42:26Z
+
+Program Id: HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A
+Owner: BPFLoaderUpgradeab1e11111111111111111111111
+ProgramData Address: CS6AHRHUS3g5soFyyfWB3DWS8tkJjVxqK81TkWmKLLsS
+Authority: <payer 1>
+Last Deployed In Slot: 831050
+Data Length: 8120 (0x1fb8) bytes
+Balance: 0.05771928 SOL
+
+exit 0
+== solana program dump HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A <a folder in RAM>/vector_tunneling_demo_limit.so -u https://edgenet.solana.com 2026-12-25T15:42:27Z
+Wrote program to <a folder in RAM>/vector_tunneling_demo_limit.so
+exit 0
+== sha256sum <a folder in RAM>/vector_tunneling_demo_limit.so
+1dc5ca23e44cce44f41405072c3f52a0123e0505b538915085a64398f3f2dc8d  <a folder in RAM>/vector_tunneling_demo_limit.so
+exit 0
+-- vector_tunneling_demo_limit.so: 8120 bytes read back from Edgenet, SHA-256 equal to the one of the build (1dc5ca23e44cce44f41405072c3f52a0123e0505b538915085a64398f3f2dc8d)
+-- 8 of 8 programs equal, 2026-12-25T15:42:27Z

@@ -1,0 +1,1615 @@
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:07:17Z
+P2 +0.803 | waiting for the other person on port 7000
+P2 +2.793 | the other person is connected
+P1 +3.997 | round 35127558 does not open the tunnel
+P1 +5.644 | round 35127559 does not open the tunnel
+P1 +8.716 | round 35127560 does not open the tunnel
+P1 +11.778 | round 35127561 does not open the tunnel
+P1 +14.856 | round 35127562 does not open the tunnel
+P1 +18.646 | round 35127563 does not open the tunnel
+P1 +21.728 | round 35127564 does not open the tunnel
+P1 +24.793 | round 35127565 does not open the tunnel
+P1 +27.874 | round 35127566 does not open the tunnel
+P1 +30.966 | round 35127567 does not open the tunnel
+P1 +34.751 | round 35127568 does not open the tunnel
+P1 +37.814 | round 35127569 does not open the tunnel
+P1 +40.877 | round 35127570 does not open the tunnel
+P1 +43.950 | round 35127571 does not open the tunnel
+P1 +47.035 | round 35127572 does not open the tunnel
+P1 +50.842 | round 35127573 does not open the tunnel
+P1 +53.916 | round 35127574 does not open the tunnel
+P1 +57.007 | round 35127575 does not open the tunnel
+P1 +60.073 | round 35127576 does not open the tunnel
+P1 +63.136 | round 35127577 does not open the tunnel
+P1 +66.200 | round 35127578 does not open the tunnel
+P1 +69.999 | round 35127579 does not open the tunnel
+P1 +73.073 | round 35127580 does not open the tunnel
+P1 +76.145 | round 35127581 does not open the tunnel
+P1 +79.223 | round 35127582 does not open the tunnel
+P1 +82.308 | round 35127583 does not open the tunnel
+P1 +86.099 | round 35127584 does not open the tunnel
+P1 +89.189 | round 35127585 does not open the tunnel
+P1 +92.257 | round 35127586 does not open the tunnel
+P1 +95.336 | round 35127587 does not open the tunnel
+P1 +98.414 | round 35127588 does not open the tunnel
+P1 +101.492 | round 35127589 does not open the tunnel
+P1 +105.277 | round 35127590 does not open the tunnel
+P1 +108.369 | round 35127591 does not open the tunnel
+P1 +111.445 | round 35127592 does not open the tunnel
+P1 +114.520 | round 35127593 does not open the tunnel
+P1 +117.597 | round 35127594 does not open the tunnel
+P1 +121.378 | round 35127595 does not open the tunnel
+P1 +124.453 | round 35127596 does not open the tunnel
+P1 +127.518 | round 35127597 opens the tunnel
+P2 +128.889 | round 35127597 opens the tunnel
+P2 +128.944 | person 2 draws account 0 (mldsa44)
+P2 +129.041 | sent 7b594cb71d8e9182ae2af7eea5c8c367b8683291d74ac4c4e551b7f7bd2fbf8f (1620 bytes)
+P1 +129.496 | person 1 draws account 3 (xmss)
+P2 +129.676 | finalized in slot 764952 fee 5000 compute 1115308
+P2 +129.676 | the signers are shown after 0.7 seconds
+P1 +129.759 | sent 76a3faaa8d2ce4ba710bcfc87b2a4b0e575913a94318f5b78e2da94f76139a45 (331 bytes)
+P1 +130.413 | finalized in slot 764956 fee 5000 compute 2168
+P1 +130.414 | the signers are shown after 0.9 seconds
+P1 +131.433 | sent b4332ff098ca22996dba7ba28d47f7a9b0116ca9e3025b02fe147b1b66cb30a9 (4594 bytes)
+P2 +131.649 | from the round to finalized: 3.8 seconds
+P2 +131.662 | exit 0
+P1 +132.085 | finalized in slot 764964 fee 5000 compute 573481
+P1 +132.085 | from the round to finalized: 4.6 seconds
+P1 +132.098 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:09:21Z
+P2 +0.757 | waiting for the other person on port 7000
+P2 +2.675 | the other person is connected
+P1 +3.837 | round 35127599 does not open the tunnel
+P1 +4.767 | round 35127600 does not open the tunnel
+P1 +7.839 | round 35127601 does not open the tunnel
+P1 +10.904 | round 35127602 does not open the tunnel
+P1 +14.703 | round 35127603 does not open the tunnel
+P1 +17.789 | round 35127604 opens the tunnel
+P2 +19.017 | round 35127604 opens the tunnel
+P2 +19.076 | person 2 draws account 0 (mayo2)
+P2 +19.177 | sent 90ae50e83b842c4ebdbed6a84bc66a8d17b075a6266b1d420374f8bf09846c9a (3225 bytes)
+P2 +19.264 | finalized in slot 765062 fee 5000 compute 965315
+P1 +19.377 | person 1 draws account 0 (falcon512)
+P2 +19.435 | sent f8570347dd86137752a92b4932c31abb3c9dc786a570d32e1660e33bb0ff3921 (297 bytes)
+P2 +19.438 | sent 02278302566aef598eeeb601ce3c45e3de672098fb46c65322af597b783df403 (297 bytes)
+P2 +19.447 | sent df1e0759ab0ac764afd71f33f5938899f49083c555379abcead0150743fee5c1 (297 bytes)
+P2 +19.461 | sent c221cd116ec11d52df44297608fa2e851a0c69626bd460fa43345b95e75037b9 (297 bytes)
+P2 +19.488 | sent e35417c4b00b8ffe38fbaee077404e0ba2129ca11b0d51f5ed0d7445ee2b5c9c (297 bytes)
+P1 +19.551 | sent d9f342887daba430fae8ff5b942c135e42f4c35301dbc53f7598b03dc6b3a2db (1310 bytes)
+P1 +19.651 | finalized in slot 765064 fee 5000 compute 2662
+P1 +19.651 | the signers are shown after 0.3 seconds
+P2 +20.079 | finalized in slot 765064 fee 5000 compute 1201253
+P2 +20.091 | finalized in slot 765064 fee 5000 compute 1213362
+P2 +20.105 | finalized in slot 765064 fee 5000 compute 1176938
+P2 +20.106 | finalized in slot 765064 fee 5000 compute 1206464
+P2 +20.140 | finalized in slot 765064 fee 5000 compute 1086091
+P2 +20.140 | the signers are shown after 1.1 seconds
+P1 +21.749 | sent a7e9c2c28adbc52f3ffd5cf7fbcb7d749c792a03e4a428d0922ce92c39e52e2a (2033 bytes)
+P2 +22.097 | from the round to finalized: 4.0 seconds
+P2 +22.110 | exit 0
+P1 +22.398 | finalized in slot 765075 fee 5000 compute 873691
+P1 +22.398 | from the round to finalized: 4.6 seconds
+P1 +22.411 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:09:43Z
+P2 +0.806 | waiting for the other person on port 7000
+P2 +2.930 | the other person is connected
+P1 +4.096 | round 35127606 does not open the tunnel
+P1 +4.313 | round 35127607 does not open the tunnel
+P1 +8.094 | round 35127608 does not open the tunnel
+P1 +11.153 | round 35127609 does not open the tunnel
+P1 +14.213 | round 35127610 does not open the tunnel
+P1 +17.282 | round 35127611 does not open the tunnel
+P1 +20.352 | round 35127612 does not open the tunnel
+P1 +24.159 | round 35127613 does not open the tunnel
+P1 +27.238 | round 35127614 does not open the tunnel
+P1 +30.310 | round 35127615 does not open the tunnel
+P1 +33.381 | round 35127616 does not open the tunnel
+P1 +36.444 | round 35127617 does not open the tunnel
+P1 +40.227 | round 35127618 does not open the tunnel
+P1 +43.297 | round 35127619 does not open the tunnel
+P1 +46.357 | round 35127620 does not open the tunnel
+P1 +49.429 | round 35127621 does not open the tunnel
+P1 +52.511 | round 35127622 does not open the tunnel
+P1 +55.595 | round 35127623 does not open the tunnel
+P1 +59.386 | round 35127624 opens the tunnel
+P2 +60.746 | round 35127624 opens the tunnel
+P2 +60.802 | person 2 draws account 0 (falcon512)
+P2 +60.903 | sent 5e2f88ead2faccbbdb59d130dc4ba1aa16b21ac7208ef00acc1a16568ab4ff55 (1310 bytes)
+P1 +61.265 | person 1 draws account 0 (xmss)
+P1 +61.351 | sent d5e1e7b3eaef7787a2ca73c076448d17307b36f56dbafdf5a48d8fe5885c7ea7 (331 bytes)
+P1 +61.435 | finalized in slot 765381 fee 5000 compute 2168
+P1 +61.435 | the signers are shown after 0.2 seconds
+P2 +61.549 | finalized in slot 765379 fee 5000 compute 2662
+P2 +61.550 | the signers are shown after 0.7 seconds
+P1 +62.812 | sent 1d6213bd09f813d0cf67dd0a5abb3f569b1c978788b16bd2608d31fb58f52f21 (2872 bytes)
+P2 +63.011 | from the round to finalized: 3.3 seconds
+P2 +63.022 | exit 0
+P1 +63.440 | finalized in slot 765389 fee 5000 compute 486930
+P1 +63.440 | from the round to finalized: 4.1 seconds
+P1 +63.449 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:10:43Z
+P2 +0.952 | waiting for the other person on port 7000
+P2 +2.952 | the other person is connected
+P1 +4.136 | round 35127626 does not open the tunnel
+P1 +5.076 | round 35127627 does not open the tunnel
+P1 +8.176 | round 35127628 does not open the tunnel
+P1 +11.270 | round 35127629 does not open the tunnel
+P1 +14.361 | round 35127630 does not open the tunnel
+P1 +18.177 | round 35127631 does not open the tunnel
+P1 +21.280 | round 35127632 does not open the tunnel
+P1 +24.394 | round 35127633 does not open the tunnel
+P1 +27.499 | round 35127634 does not open the tunnel
+P1 +30.594 | round 35127635 does not open the tunnel
+P1 +33.709 | round 35127636 does not open the tunnel
+P1 +36.817 | round 35127637 does not open the tunnel
+P1 +39.947 | round 35127638 does not open the tunnel
+P1 +43.787 | round 35127639 does not open the tunnel
+P1 +46.896 | round 35127640 does not open the tunnel
+P1 +49.988 | round 35127641 does not open the tunnel
+P1 +53.079 | round 35127642 does not open the tunnel
+P1 +56.174 | round 35127643 does not open the tunnel
+P1 +59.275 | round 35127644 does not open the tunnel
+P1 +62.373 | round 35127645 does not open the tunnel
+P1 +66.205 | round 35127646 does not open the tunnel
+P1 +69.335 | round 35127647 does not open the tunnel
+P1 +72.480 | round 35127648 does not open the tunnel
+P1 +75.584 | round 35127649 opens the tunnel
+P2 +77.005 | round 35127649 opens the tunnel
+P2 +77.213 | person 2 draws account 3 (xmss)
+P2 +77.375 | sent 78856e268567aba65456a7542d5360bf45a382a181ad9bcab279362d160b958d (331 bytes)
+P1 +77.517 | person 1 draws account 1 (xmss)
+P1 +77.677 | sent 946fa7c00e36d556af3b89ffe2567f953aa22e5b2550418eb092cfc2247c3fb3 (331 bytes)
+P2 +78.007 | finalized in slot 765774 fee 5000 compute 2168
+P2 +78.008 | the signers are shown after 0.8 seconds
+P1 +78.309 | finalized in slot 765776 fee 5000 compute 2168
+P1 +78.309 | the signers are shown after 0.8 seconds
+P1 +79.248 | sent 90696965fef5e15ab221f31f5b9401871ad5d2087a86a1128d13857bb9716b7f (3156 bytes)
+P2 +79.432 | from the round to finalized: 3.5 seconds
+P2 +79.442 | exit 0
+P1 +79.881 | finalized in slot 765783 fee 5000 compute 350174
+P1 +79.881 | from the round to finalized: 4.3 seconds
+P1 +79.892 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:11:58Z
+P2 +0.880 | waiting for the other person on port 7000
+P2 +2.860 | the other person is connected
+P1 +4.022 | round 35127651 does not open the tunnel
+P1 +4.955 | round 35127652 does not open the tunnel
+P1 +8.016 | round 35127653 does not open the tunnel
+P1 +11.799 | round 35127654 does not open the tunnel
+P1 +14.876 | round 35127655 does not open the tunnel
+P1 +17.942 | round 35127656 does not open the tunnel
+P1 +21.047 | round 35127657 does not open the tunnel
+P1 +24.126 | round 35127658 does not open the tunnel
+P1 +27.214 | round 35127659 does not open the tunnel
+P1 +30.999 | round 35127660 does not open the tunnel
+P1 +34.072 | round 35127661 does not open the tunnel
+P1 +37.162 | round 35127662 does not open the tunnel
+P1 +40.242 | round 35127663 does not open the tunnel
+P1 +43.319 | round 35127664 does not open the tunnel
+P1 +46.396 | round 35127665 does not open the tunnel
+P1 +50.210 | round 35127666 does not open the tunnel
+P1 +53.281 | round 35127667 does not open the tunnel
+P1 +56.363 | round 35127668 does not open the tunnel
+P1 +59.458 | round 35127669 does not open the tunnel
+P1 +62.578 | round 35127670 does not open the tunnel
+P1 +65.660 | round 35127671 does not open the tunnel
+P1 +69.454 | round 35127672 does not open the tunnel
+P1 +72.554 | round 35127673 does not open the tunnel
+P1 +75.659 | round 35127674 does not open the tunnel
+P1 +78.745 | round 35127675 opens the tunnel
+P2 +80.090 | round 35127675 opens the tunnel
+P2 +80.144 | person 2 draws account 2 (mayo2)
+P2 +80.235 | sent 328a88d6084621e2d001bb1c3ee6398ce7a782cf13d6976188cf3f6422fdc9b5 (3225 bytes)
+P1 +80.734 | person 1 draws account 2 (xmss)
+P1 +80.831 | sent 9b09ec6130a2a9cf6cdc8f4d76be3a86a842d5fc59042fc1f59a8fd878b6274f (331 bytes)
+P2 +80.861 | finalized in slot 766183 fee 5000 compute 965315
+P1 +80.923 | finalized in slot 766186 fee 5000 compute 2168
+P1 +80.923 | the signers are shown after 0.2 seconds
+P2 +81.027 | sent a56460cb77102b6515a83597726e2596419469a4b69a559c16b1aead74c766d1 (297 bytes)
+P2 +81.028 | sent ddcea007bcc14ab822c90ec1def170fb9840046b3de00e1d31abce519606f5c9 (297 bytes)
+P2 +81.034 | sent 56fc4c57b793c627d6c6e26a3c5ad5c1b5dc81cae257fe3ce9de6a63758f6ea5 (297 bytes)
+P2 +81.049 | sent 957ce7388e4c03c63f706a5312c278927020b9627e67fd88ccf9798b8ff8d45a (297 bytes)
+P2 +81.076 | sent ac26c148d45dde2c04116c6da4ed1205b309e0c16c93ecc88de1a4e42a3a0fd7 (297 bytes)
+P2 +81.677 | finalized in slot 766187 fee 5000 compute 1201253
+P2 +81.684 | finalized in slot 766187 fee 5000 compute 1206464
+P2 +81.688 | finalized in slot 766187 fee 5000 compute 1176938
+P2 +81.690 | finalized in slot 766187 fee 5000 compute 1213362
+P2 +81.709 | finalized in slot 766188 fee 5000 compute 1086091
+P2 +81.710 | the signers are shown after 1.6 seconds
+P1 +83.236 | sent e75e0bf1e62cfb0f7c86f8d1c8aa82e675ebe936461f9c9c4ba4f43c6b772810 (2381 bytes)
+P2 +83.534 | from the round to finalized: 4.5 seconds
+P2 +83.549 | exit 0
+P1 +83.880 | finalized in slot 766198 fee 5000 compute 744293
+P1 +83.880 | from the round to finalized: 5.1 seconds
+P1 +83.893 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:13:16Z
+P2 +0.777 | waiting for the other person on port 7000
+P2 +2.623 | the other person is connected
+P1 +3.801 | round 35127677 does not open the tunnel
+P1 +4.742 | round 35127678 does not open the tunnel
+P1 +7.828 | round 35127679 does not open the tunnel
+P1 +10.888 | round 35127680 does not open the tunnel
+P1 +13.954 | round 35127681 does not open the tunnel
+P1 +17.029 | round 35127682 does not open the tunnel
+P1 +20.098 | round 35127683 does not open the tunnel
+P1 +23.910 | round 35127684 does not open the tunnel
+P1 +27.013 | round 35127685 does not open the tunnel
+P1 +30.090 | round 35127686 does not open the tunnel
+P1 +33.175 | round 35127687 does not open the tunnel
+P1 +36.265 | round 35127688 does not open the tunnel
+P1 +39.345 | round 35127689 does not open the tunnel
+P1 +43.125 | round 35127690 does not open the tunnel
+P1 +46.199 | round 35127691 does not open the tunnel
+P1 +49.282 | round 35127692 does not open the tunnel
+P1 +52.359 | round 35127693 does not open the tunnel
+P1 +55.441 | round 35127694 does not open the tunnel
+P1 +58.529 | round 35127695 does not open the tunnel
+P1 +62.360 | round 35127696 does not open the tunnel
+P1 +65.456 | round 35127697 does not open the tunnel
+P1 +68.543 | round 35127698 does not open the tunnel
+P1 +71.631 | round 35127699 does not open the tunnel
+P1 +74.716 | round 35127700 does not open the tunnel
+P1 +78.499 | round 35127701 opens the tunnel
+P2 +79.896 | round 35127701 opens the tunnel
+P2 +79.955 | person 2 draws account 1 (mayo2)
+P2 +80.063 | sent b3f1982bc0d395ce73c8ea74c3ea78b72dabb91e9c8caf84d1e24b7b1b7923b6 (3225 bytes)
+P2 +80.161 | finalized in slot 766596 fee 5000 compute 965315
+P2 +80.331 | sent f839e3f7be698c639be98a440244accf72c190ec4d3e6ca2651a36cbcd217b0f (297 bytes)
+P2 +80.334 | sent 8a4f543e959158ca3d3092f291b382e887b0551530305d6e6fbccd612f37a8fb (297 bytes)
+P2 +80.337 | sent a8b13f568ee5233aa2f97efb2e133388393419b699b161d8ab26de35ff944ebf (297 bytes)
+P2 +80.341 | sent 290a0d2b9c02a8ce288c1482342bfa077da6dc67bb0227becf9e80ee7eb6c125 (297 bytes)
+P2 +80.354 | sent bf08dc100787679b8126e3e0f49a3389e3d6ca01f0c3d2f0403945ca8fceafda (297 bytes)
+P1 +80.428 | person 1 draws account 1 (xmss)
+P1 +80.530 | sent 44b9eb101f52f007a6e7936916b04e78a3861c32ea651a86c391fcaecd79fc55 (331 bytes)
+P2 +80.968 | finalized in slot 766598 fee 5000 compute 1176938
+P2 +80.972 | finalized in slot 766598 fee 5000 compute 1213362
+P2 +80.984 | finalized in slot 766598 fee 5000 compute 1086091
+P2 +80.990 | finalized in slot 766598 fee 5000 compute 1206464
+P2 +80.991 | finalized in slot 766598 fee 5000 compute 1201253
+P2 +80.992 | the signers are shown after 1.0 seconds
+P1 +81.177 | finalized in slot 766599 fee 5000 compute 2168
+P1 +81.177 | the signers are shown after 0.7 seconds
+P1 +82.589 | sent 2d09b43d132709c8f0c77274c0f14211b14f0c4d54eef4527fa1dee16fdda87d (2381 bytes)
+P2 +82.917 | from the round to finalized: 4.1 seconds
+P2 +82.932 | exit 0
+P1 +83.236 | finalized in slot 766609 fee 5000 compute 739008
+P1 +83.236 | from the round to finalized: 4.7 seconds
+P1 +83.247 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:14:33Z
+P2 +0.770 | waiting for the other person on port 7000
+P2 +2.526 | the other person is connected
+P1 +3.703 | round 35127703 opens the tunnel
+P2 +4.904 | round 35127703 opens the tunnel
+P2 +5.102 | person 2 draws account 3 (xmss)
+P1 +5.257 | person 1 draws account 1 (mayo2)
+P2 +5.270 | sent 98911159289a22708b0730ed648ddec6edf78d08a59ab01c46ab13ba88e3cd5c (331 bytes)
+P1 +5.352 | sent 3e7fc904653f6e63d5a4516aabee7ec6c79855e742081c193fdb0cb952280d2a (3225 bytes)
+P1 +5.440 | finalized in slot 766639 fee 5000 compute 965315
+P1 +5.594 | sent 3d4ead2276dafde8a758f89e0b150ce2716c0249144235dc20b987dc54da89c3 (297 bytes)
+P1 +5.598 | sent b925898f69c83b35144053894fc5d7c25b8fd504def53123b0697597017fc1d0 (297 bytes)
+P1 +5.615 | sent 353c7e238f4f95116191f7fbc2d3c63f3d486cef44d2579f35eb9ca2596ca0ee (297 bytes)
+P1 +5.622 | sent fa118e86852de80ec7ff47347f1b6dfd1066b97a23f3c1899d0b0643ab6c916f (297 bytes)
+P1 +5.634 | sent 10843494fe44cc3b25c66437d65f68bd6db974801cd3abcc6935a5cb5e17bda3 (297 bytes)
+P2 +5.911 | finalized in slot 766639 fee 5000 compute 2168
+P2 +5.912 | the signers are shown after 0.8 seconds
+P1 +6.225 | finalized in slot 766641 fee 5000 compute 1201253
+P1 +6.233 | finalized in slot 766641 fee 5000 compute 1206464
+P1 +6.245 | finalized in slot 766641 fee 5000 compute 1213362
+P1 +6.260 | finalized in slot 766641 fee 5000 compute 1176938
+P1 +6.264 | finalized in slot 766641 fee 5000 compute 1086091
+P1 +6.264 | the signers are shown after 1.0 seconds
+P1 +7.473 | sent 18e7a297df95c8a30fea5835c260677024fa284c911c71baf0268c1ad038d7ec (2381 bytes)
+P2 +7.929 | from the round to finalized: 3.9 seconds
+P2 +7.939 | exit 0
+P1 +8.103 | finalized in slot 766650 fee 5000 compute 736707
+P1 +8.104 | from the round to finalized: 4.4 seconds
+P1 +8.116 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:14:41Z
+P2 +0.785 | waiting for the other person on port 7000
+P2 +2.630 | the other person is connected
+P1 +3.812 | round 35127706 does not open the tunnel
+P1 +5.471 | round 35127707 does not open the tunnel
+P1 +8.566 | round 35127708 does not open the tunnel
+P1 +12.368 | round 35127709 does not open the tunnel
+P1 +15.458 | round 35127710 does not open the tunnel
+P1 +18.534 | round 35127711 does not open the tunnel
+P1 +21.608 | round 35127712 does not open the tunnel
+P1 +24.697 | round 35127713 does not open the tunnel
+P1 +27.777 | round 35127714 does not open the tunnel
+P1 +31.589 | round 35127715 does not open the tunnel
+P1 +34.691 | round 35127716 does not open the tunnel
+P1 +37.790 | round 35127717 does not open the tunnel
+P1 +40.912 | round 35127718 does not open the tunnel
+P1 +44.001 | round 35127719 opens the tunnel
+P2 +45.342 | round 35127719 opens the tunnel
+P2 +45.400 | person 2 draws account 2 (mayo2)
+P2 +45.591 | sent a240cd8b8e6a29cfe7f47c918f93bea5d19d90cc46a854deea8f03731a51e341 (3225 bytes)
+P1 +45.943 | person 1 draws account 3 (xmss)
+P1 +46.035 | sent 179a0762a938904ac818b09d164a286e44cc88491c7fc378a8a6e7dffaa8a17b (331 bytes)
+P1 +46.122 | finalized in slot 766880 fee 5000 compute 2168
+P1 +46.123 | the signers are shown after 0.2 seconds
+P2 +46.239 | finalized in slot 766878 fee 5000 compute 965315
+P2 +46.401 | sent c620f91afa66658c48088b55775fb5bb558b9a2f7d9612c08f9b3e96e61f85b7 (297 bytes)
+P2 +46.425 | sent 150a7a185e6a10520c80f2e96d109f285c59f21cd1261eaf5bc28d268999cea8 (297 bytes)
+P2 +46.430 | sent 3cce76bcabc44eb041161038b4b5b8133624fac86cd7e4ee6b03eb395854c80f (297 bytes)
+P2 +46.432 | sent f137fc1043cfc794e10a8c99558d1e1a33fcbf9ba3ff0e6a7fc1063f257c9b42 (297 bytes)
+P2 +46.442 | sent f6f2da91253eb62ec20000a99a032a41f9a1a90d98893291f7d1556829d889d8 (297 bytes)
+P2 +47.048 | finalized in slot 766882 fee 5000 compute 1201253
+P2 +47.056 | finalized in slot 766882 fee 5000 compute 1176938
+P2 +47.071 | finalized in slot 766882 fee 5000 compute 1206464
+P2 +47.087 | finalized in slot 766882 fee 5000 compute 1213362
+P2 +47.088 | finalized in slot 766882 fee 5000 compute 1086091
+P2 +47.088 | the signers are shown after 1.7 seconds
+P1 +48.619 | sent 03a13375687f838aa7a48f2cb28dada44bbed26b7eee52f0fc0695ab220b082e (2381 bytes)
+P2 +48.952 | from the round to finalized: 4.6 seconds
+P2 +48.965 | exit 0
+P1 +49.253 | finalized in slot 766893 fee 5000 compute 735761
+P1 +49.254 | from the round to finalized: 5.3 seconds
+P1 +49.265 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:15:29Z
+P2 +0.855 | waiting for the other person on port 7000
+P2 +2.550 | the other person is connected
+P1 +3.739 | round 35127721 does not open the tunnel
+P1 +4.673 | round 35127722 does not open the tunnel
+P1 +7.738 | round 35127723 does not open the tunnel
+P1 +10.807 | round 35127724 does not open the tunnel
+P1 +13.891 | round 35127725 does not open the tunnel
+P1 +16.972 | round 35127726 does not open the tunnel
+P1 +20.060 | round 35127727 opens the tunnel
+P2 +21.316 | round 35127727 opens the tunnel
+P2 +21.445 | person 2 draws account 2 (xmss)
+P2 +21.543 | sent 38ec98a04bb53dc7613346a9d03016fd1e0c7a4bf9c1dc91a8657db1f26f1887 (331 bytes)
+P2 +21.637 | finalized in slot 767003 fee 5000 compute 2168
+P2 +21.638 | the signers are shown after 0.2 seconds
+P1 +21.748 | person 1 draws account 3 (mayo2)
+P1 +21.845 | sent 07fc6343ece932613c699a2d0848afa27291f9c9a68dcace79f95fa78d6769f4 (3225 bytes)
+P1 +22.475 | finalized in slot 767005 fee 5000 compute 965315
+P1 +22.642 | sent 33f967c314882da9780ba38901c8c9000f046c8f57a32a8f474b874b7cecda76 (297 bytes)
+P1 +22.644 | sent 8243bde555629c4762814355d9111f3b780c6b383e882b941096910cef431586 (297 bytes)
+P1 +22.645 | sent 95b80c10d313550cf0d9779ae6533edb6381adeff88d551b843921d7d13816c6 (297 bytes)
+P1 +22.671 | sent d8181d131e60652262e849f3a57fd498a165a6e7853bd8a77b860b8de6b2ebca (297 bytes)
+P1 +22.687 | sent eaab57ce59fbc3ada2b226c647d43617461095e0eb9d82e4e3eae93e8ba83682 (297 bytes)
+P1 +23.276 | finalized in slot 767009 fee 5000 compute 1213362
+P1 +23.282 | finalized in slot 767009 fee 5000 compute 1201253
+P1 +23.282 | finalized in slot 767009 fee 5000 compute 1206464
+P1 +23.310 | finalized in slot 767009 fee 5000 compute 1176938
+P1 +23.317 | finalized in slot 767009 fee 5000 compute 1086091
+P1 +23.318 | the signers are shown after 1.6 seconds
+P1 +24.528 | sent 50e3643cd4bc542f301cac039e008f3bef930781fd9a09a149202b3c2729ce8a (2445 bytes)
+P2 +24.737 | from the round to finalized: 4.4 seconds
+P2 +24.749 | exit 0
+P1 +25.163 | finalized in slot 767018 fee 5000 compute 738943
+P1 +25.164 | from the round to finalized: 5.1 seconds
+P1 +25.179 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:15:52Z
+P2 +0.802 | waiting for the other person on port 7000
+P2 +2.537 | the other person is connected
+P1 +3.712 | round 35127729 does not open the tunnel
+P1 +4.646 | round 35127730 opens the tunnel
+P2 +5.887 | round 35127730 opens the tunnel
+P2 +6.093 | person 2 draws account 3 (xmss)
+P2 +6.190 | sent 2ef4367f5513ffa46a80c6a200782cbbced34df7b45e5652dda2bf92d5dd796e (331 bytes)
+P1 +6.241 | person 1 draws account 2 (mayo2)
+P1 +6.356 | sent 066aeb43d3c653f4b35d44c79386c99a954bab06116291bf469a7b49776dc45a (3225 bytes)
+P1 +6.457 | finalized in slot 767053 fee 5000 compute 965315
+P1 +6.622 | sent ac30a65dd9fe0d982d32c6a20923d8ba971d248a15e1df7356dbf930db8176b4 (297 bytes)
+P1 +6.630 | sent cd5144c560bd6b707e6d9d55f56bcd1c3da9ba6284a55088e5d086da021932f6 (297 bytes)
+P1 +6.640 | sent debd9ab12cda08c76124630208fddbffb41cacaa1f7a51a21a416f802af8a6dd (297 bytes)
+P1 +6.657 | sent c39de3b6b4d5948c41236740b023210e01154ba0501af09c37a76ab24d00a5b6 (297 bytes)
+P1 +6.665 | sent 6d8ffc56c7817f359a1ca9679eccf883edb3e4670d07f5e2d98047c4534f3c47 (297 bytes)
+P2 +6.831 | finalized in slot 767053 fee 5000 compute 2168
+P2 +6.832 | the signers are shown after 0.7 seconds
+P1 +7.263 | finalized in slot 767055 fee 5000 compute 1213362
+P1 +7.263 | finalized in slot 767055 fee 5000 compute 1201253
+P1 +7.276 | finalized in slot 767055 fee 5000 compute 1206464
+P1 +7.305 | finalized in slot 767055 fee 5000 compute 1176938
+P1 +7.306 | finalized in slot 767055 fee 5000 compute 1086091
+P1 +7.306 | the signers are shown after 1.1 seconds
+P1 +8.557 | sent 5f1088a2ee5cf378763fbb7964a57fb632dc0ae673d4cc7b0d7fee815141dd42 (2445 bytes)
+P1 +9.201 | finalized in slot 767066 fee 5000 compute 732649
+P1 +9.201 | from the round to finalized: 4.6 seconds
+P1 +9.214 | exit 0
+P2 +9.295 | from the round to finalized: 4.3 seconds
+P2 +9.302 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:16:01Z
+P2 +0.705 | waiting for the other person on port 7000
+P2 +2.436 | the other person is connected
+P1 +3.606 | round 35127732 does not open the tunnel
+P1 +4.539 | round 35127733 does not open the tunnel
+P1 +7.615 | round 35127734 does not open the tunnel
+P1 +11.395 | round 35127735 does not open the tunnel
+P1 +14.478 | round 35127736 does not open the tunnel
+P1 +17.560 | round 35127737 does not open the tunnel
+P1 +20.638 | round 35127738 does not open the tunnel
+P1 +23.721 | round 35127739 does not open the tunnel
+P1 +27.515 | round 35127740 does not open the tunnel
+P1 +30.596 | round 35127741 does not open the tunnel
+P1 +33.666 | round 35127742 does not open the tunnel
+P1 +36.741 | round 35127743 does not open the tunnel
+P1 +39.826 | round 35127744 opens the tunnel
+P2 +41.203 | round 35127744 opens the tunnel
+P2 +41.264 | person 2 draws account 1 (mayo2)
+P2 +41.370 | sent 1d79acc9faf319f9927d71eacf93875662ba2efdbdb6eb570a473b3873b2735a (3225 bytes)
+P2 +41.469 | finalized in slot 767272 fee 5000 compute 965315
+P2 +41.635 | sent 5b403d7b89d97e51d929a7c3854c76a3750573edc810618bdff60223dbd3ba38 (297 bytes)
+P2 +41.636 | sent 7e033e022e5091d1d03541323be47aeb83bc74aa4e945f5bca8e21d729a596d7 (297 bytes)
+P2 +41.641 | sent 07205195a97c407222ced35d0e44ae49c319153386a2fa91b72f0647c49cc6b3 (297 bytes)
+P2 +41.663 | sent af314c3c5d56d40ba12ad91d1c508ad5db2e3d9f25ce4cd10226d119e1ffb82f (297 bytes)
+P1 +41.665 | person 1 draws account 1 (mayo2)
+P2 +41.678 | sent 8160fb604136c9fd7dbef34ad2e71801b21fd4cd61d86b228ce8408c2be15529 (297 bytes)
+P1 +41.767 | sent a7a987e3991b83f4e5d306cbb5a325ba796fccac1863e2c626ecbb2967865d3d (3225 bytes)
+P2 +42.280 | finalized in slot 767274 fee 5000 compute 1206464
+P2 +42.281 | finalized in slot 767274 fee 5000 compute 1213362
+P2 +42.284 | finalized in slot 767274 fee 5000 compute 1201253
+P2 +42.298 | finalized in slot 767274 fee 5000 compute 1176938
+P2 +42.325 | finalized in slot 767274 fee 5000 compute 1086091
+P2 +42.325 | the signers are shown after 1.1 seconds
+P1 +42.419 | finalized in slot 767274 fee 5000 compute 965315
+P1 +42.603 | sent 5be3eaaf71c0dae4375c4739ea08b707ba3413f34ff79c49e40a7f5981fab78c (297 bytes)
+P1 +42.604 | sent 52f81c6ef59747ad5f53abdec944406ea73212f9b7e6077e1e0db5f230908992 (297 bytes)
+P1 +42.621 | sent 9bf34e2688103e0fb315e05e5b95d994db0ae885dcba03b0f67f981dc7174eda (297 bytes)
+P1 +42.628 | sent 5ca8d721c7022b06fb7d2f4af2afa641a2368bd35ebc8a7059169cbc65f7a7a6 (297 bytes)
+P1 +42.639 | sent ec39acebb145dbe9fa2b64013a65f2cad23f2f39128e2fafaf9b7e39c5465e21 (297 bytes)
+P1 +42.703 | finalized in slot 767278 fee 5000 compute 1206464
+P1 +42.705 | finalized in slot 767278 fee 5000 compute 1201253
+P1 +43.272 | finalized in slot 767279 fee 5000 compute 1213362
+P1 +43.275 | finalized in slot 767279 fee 5000 compute 1176938
+P1 +43.283 | finalized in slot 767279 fee 5000 compute 1086091
+P1 +43.284 | the signers are shown after 1.6 seconds
+P1 +44.915 | sent acc8f1d94805344e7f2ca2d27c53b021bc0346ad645b427caa6651b2278e44ff (1574 bytes)
+P2 +45.153 | from the round to finalized: 5.0 seconds
+P2 +45.168 | exit 0
+P1 +45.559 | finalized in slot 767290 fee 5000 compute 1122243
+P1 +45.559 | from the round to finalized: 5.7 seconds
+P1 +45.570 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:16:43Z
+P2 +0.671 | waiting for the other person on port 7000
+P2 +2.429 | the other person is connected
+P1 +3.616 | round 35127747 does not open the tunnel
+P1 +7.444 | round 35127748 does not open the tunnel
+P1 +10.531 | round 35127749 does not open the tunnel
+P1 +13.609 | round 35127750 does not open the tunnel
+P1 +16.693 | round 35127751 does not open the tunnel
+P1 +19.779 | round 35127752 does not open the tunnel
+P1 +22.862 | round 35127753 does not open the tunnel
+P1 +26.684 | round 35127754 opens the tunnel
+P2 +27.938 | round 35127754 opens the tunnel
+P2 +27.996 | person 2 draws account 0 (mayo2)
+P2 +28.093 | sent 70fb1763e0e9960c40fff9e0b4a49d3bb8ef799fd729e3e833cd8aa048968d5c (3225 bytes)
+P2 +28.183 | finalized in slot 767432 fee 5000 compute 965315
+P2 +28.359 | sent bacf69d506e5c9575feeafa334fefe65f1996b347ce49bcc58ecdb4ea7a04d5f (297 bytes)
+P2 +28.362 | sent 9103899ffadeaad50610074c9a51783f91fd7819f5747296797e4af434a63940 (297 bytes)
+P1 +28.365 | person 1 draws account 3 (falcon512)
+P2 +28.372 | sent d9e0107bbf820c5a35a77ff1471467090b4450a58f49ff24f52d770892c72d44 (297 bytes)
+P2 +28.381 | sent 4db4fa05eb3bfa45c296952ceda67716c593f7b45beb81d7c722e22d94885703 (297 bytes)
+P2 +28.404 | sent 746e7e6feaafa418f763966821984cea7b3dc9ed0abed9ffb0bbedc72a3e4b9e (297 bytes)
+P1 +28.544 | sent 07ceb94e295a24246789a36e0bdfb9338605a690164ddceba3d64dd8a625fde7 (1310 bytes)
+P2 +29.002 | finalized in slot 767434 fee 5000 compute 1206464
+P2 +29.013 | finalized in slot 767434 fee 5000 compute 1176938
+P2 +29.022 | finalized in slot 767434 fee 5000 compute 1201253
+P2 +29.027 | finalized in slot 767434 fee 5000 compute 1213362
+P2 +29.040 | finalized in slot 767434 fee 5000 compute 1086091
+P2 +29.040 | the signers are shown after 1.0 seconds
+P1 +29.199 | finalized in slot 767435 fee 5000 compute 2662
+P1 +29.200 | the signers are shown after 0.8 seconds
+P1 +30.631 | sent 9bce306f7134e4aca4c73645794f2093dd8a8eadcb88673cefb9b0f5202caca0 (2033 bytes)
+P2 +30.937 | from the round to finalized: 3.9 seconds
+P2 +30.949 | exit 0
+P1 +31.288 | finalized in slot 767445 fee 5000 compute 878111
+P1 +31.289 | from the round to finalized: 4.6 seconds
+P1 +31.298 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:17:12Z
+P2 +0.696 | waiting for the other person on port 7000
+P2 +2.454 | the other person is connected
+P1 +3.662 | round 35127756 does not open the tunnel
+P1 +4.607 | round 35127757 does not open the tunnel
+P1 +7.719 | round 35127758 does not open the tunnel
+P1 +10.833 | round 35127759 does not open the tunnel
+P1 +13.948 | round 35127760 does not open the tunnel
+P1 +17.053 | round 35127761 does not open the tunnel
+P1 +20.876 | round 35127762 does not open the tunnel
+P1 +23.988 | round 35127763 does not open the tunnel
+P1 +27.091 | round 35127764 does not open the tunnel
+P1 +30.191 | round 35127765 does not open the tunnel
+P1 +33.297 | round 35127766 does not open the tunnel
+P1 +36.417 | round 35127767 does not open the tunnel
+P1 +39.524 | round 35127768 does not open the tunnel
+P1 +43.358 | round 35127769 does not open the tunnel
+P1 +46.479 | round 35127770 does not open the tunnel
+P1 +49.590 | round 35127771 does not open the tunnel
+P1 +52.685 | round 35127772 does not open the tunnel
+P1 +55.788 | round 35127773 does not open the tunnel
+P1 +58.897 | round 35127774 does not open the tunnel
+P1 +61.993 | round 35127775 does not open the tunnel
+P1 +65.087 | round 35127776 does not open the tunnel
+P1 +68.925 | round 35127777 does not open the tunnel
+P1 +72.043 | round 35127778 does not open the tunnel
+P1 +75.163 | round 35127779 does not open the tunnel
+P1 +78.268 | round 35127780 does not open the tunnel
+P1 +81.377 | round 35127781 does not open the tunnel
+P1 +84.479 | round 35127782 does not open the tunnel
+P1 +87.604 | round 35127783 does not open the tunnel
+P1 +91.444 | round 35127784 does not open the tunnel
+P1 +94.539 | round 35127785 does not open the tunnel
+P1 +97.636 | round 35127786 does not open the tunnel
+P1 +100.768 | round 35127787 does not open the tunnel
+P1 +103.880 | round 35127788 opens the tunnel
+P2 +105.250 | round 35127788 opens the tunnel
+P2 +105.302 | person 2 draws account 1 (mldsa44)
+P2 +105.400 | sent ed1c9d0e8cc3531967f8b66c8fb2bb0ddfe1ab4bc0bfa6bb58ee48303461d5a0 (1620 bytes)
+P1 +105.702 | person 1 draws account 0 (mldsa44)
+P1 +105.873 | sent 39cefd868ed920bfd14b32b5c5ae9961fbb08fb5e9333f5e92cc9426a347101f (1620 bytes)
+P2 +106.039 | finalized in slot 767968 fee 5000 compute 1115285
+P2 +106.039 | the signers are shown after 0.7 seconds
+P1 +106.509 | finalized in slot 767971 fee 5000 compute 1115363
+P1 +106.510 | the signers are shown after 0.8 seconds
+P1 +107.568 | sent b25d8264064d62d273db318e1d31d7261ac762d82dd3f2ac3743d9f3b51018a0 (5936 bytes)
+P2 +107.766 | from the round to finalized: 3.6 seconds
+P2 +107.781 | exit 0
+P1 +108.198 | finalized in slot 767979 fee 5000 compute 793444
+P1 +108.198 | from the round to finalized: 4.3 seconds
+P1 +108.211 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:18:54Z
+P2 +0.689 | waiting for the other person on port 7000
+P2 +2.504 | the other person is connected
+P1 +3.702 | round 35127790 does not open the tunnel
+P1 +5.867 | round 35127791 does not open the tunnel
+P1 +8.270 | round 35127792 does not open the tunnel
+P1 +11.378 | round 35127793 does not open the tunnel
+P1 +14.488 | round 35127794 does not open the tunnel
+P1 +18.316 | round 35127795 does not open the tunnel
+P1 +21.429 | round 35127796 does not open the tunnel
+P1 +24.565 | round 35127797 does not open the tunnel
+P1 +27.677 | round 35127798 does not open the tunnel
+P1 +31.031 | round 35127799 does not open the tunnel
+P1 +34.154 | round 35127800 does not open the tunnel
+P1 +37.275 | round 35127801 does not open the tunnel
+P1 +40.391 | round 35127802 does not open the tunnel
+P1 +43.503 | round 35127803 does not open the tunnel
+P1 +46.613 | round 35127804 does not open the tunnel
+P1 +49.725 | round 35127805 opens the tunnel
+P2 +51.100 | round 35127805 opens the tunnel
+P2 +51.160 | person 2 draws account 1 (mldsa44)
+P2 +51.344 | sent 98de3b3bca8da5ce58e0c926bf6fe45cf5458b7eb26405fdcc356024b960ba56 (1620 bytes)
+P2 +51.444 | finalized in slot 768236 fee 5000 compute 1115292
+P2 +51.445 | the signers are shown after 0.3 seconds
+P1 +51.543 | person 1 draws account 2 (falcon512)
+P1 +51.633 | sent 8e39642c4ad884b520b1b4f5dcf09e828fdd858b3740f2f1d4dd63079e0561e1 (1310 bytes)
+P1 +52.265 | finalized in slot 768238 fee 5000 compute 2662
+P1 +52.265 | the signers are shown after 0.7 seconds
+P1 +53.283 | sent 157627ed745c79845966cc4542e09525d30b7ad481d63740ce83cc53f479e5c6 (4214 bytes)
+P2 +53.545 | from the round to finalized: 3.5 seconds
+P2 +53.557 | exit 0
+P1 +53.916 | finalized in slot 768246 fee 5000 compute 708366
+P1 +53.917 | from the round to finalized: 4.2 seconds
+P1 +53.926 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:19:44Z
+P2 +0.816 | waiting for the other person on port 7000
+P2 +2.683 | the other person is connected
+P1 +3.857 | round 35127807 does not open the tunnel
+P1 +5.519 | round 35127808 does not open the tunnel
+P1 +8.612 | round 35127809 does not open the tunnel
+P1 +11.705 | round 35127810 does not open the tunnel
+P1 +15.507 | round 35127811 does not open the tunnel
+P1 +18.595 | round 35127812 does not open the tunnel
+P1 +21.697 | round 35127813 does not open the tunnel
+P1 +24.772 | round 35127814 does not open the tunnel
+P1 +27.859 | round 35127815 does not open the tunnel
+P1 +30.942 | round 35127816 does not open the tunnel
+P1 +34.751 | round 35127817 does not open the tunnel
+P1 +37.841 | round 35127818 does not open the tunnel
+P1 +40.927 | round 35127819 does not open the tunnel
+P1 +44.011 | round 35127820 does not open the tunnel
+P1 +47.102 | round 35127821 does not open the tunnel
+P1 +50.199 | round 35127822 does not open the tunnel
+P1 +53.997 | round 35127823 does not open the tunnel
+P1 +57.094 | round 35127824 does not open the tunnel
+P1 +60.179 | round 35127825 does not open the tunnel
+P1 +63.251 | round 35127826 does not open the tunnel
+P1 +66.329 | round 35127827 does not open the tunnel
+P1 +69.405 | round 35127828 does not open the tunnel
+P1 +73.206 | round 35127829 does not open the tunnel
+P1 +76.295 | round 35127830 does not open the tunnel
+P1 +79.386 | round 35127831 does not open the tunnel
+P1 +82.470 | round 35127832 does not open the tunnel
+P1 +85.560 | round 35127833 does not open the tunnel
+P1 +88.648 | round 35127834 does not open the tunnel
+P1 +92.439 | round 35127835 does not open the tunnel
+P1 +95.513 | round 35127836 does not open the tunnel
+P1 +98.589 | round 35127837 opens the tunnel
+P2 +99.952 | round 35127837 opens the tunnel
+P2 +100.087 | person 2 draws account 1 (xmss)
+P2 +100.180 | sent a50221a42fb50b63a32f030bb743288b8ca07d15fac774af3d0853057b1aa1c2 (331 bytes)
+P1 +100.402 | person 1 draws account 2 (mldsa44)
+P1 +100.511 | sent 029cc43071de893503210cc1e93dcab0a5837fbf12f818e7adfeffe031a83c01 (1620 bytes)
+P2 +100.816 | finalized in slot 768743 fee 5000 compute 2168
+P2 +100.817 | the signers are shown after 0.7 seconds
+P1 +101.144 | finalized in slot 768745 fee 5000 compute 1115421
+P1 +101.144 | the signers are shown after 0.7 seconds
+P1 +102.159 | sent 0a4cbd722708eff5792d83ca64b262ae0171450b71868407ca055a6726f547ec (4626 bytes)
+P2 +102.358 | from the round to finalized: 3.5 seconds
+P2 +102.373 | exit 0
+P1 +102.790 | finalized in slot 768753 fee 5000 compute 571238
+P1 +102.790 | from the round to finalized: 4.2 seconds
+P1 +102.799 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:21:21Z
+P2 +0.717 | waiting for the other person on port 7000
+P2 +2.643 | the other person is connected
+P1 +3.833 | round 35127839 does not open the tunnel
+P1 +5.497 | round 35127840 opens the tunnel
+P2 +6.819 | round 35127840 opens the tunnel
+P2 +6.951 | person 2 draws account 3 (mldsa44)
+P2 +7.131 | sent 4f4979a696f99b1f7e5c33b9171659fe74e24e56b6c2e8f669f3e4edb5630139 (1620 bytes)
+P1 +7.180 | person 1 draws account 1 (mayo2)
+P1 +7.287 | sent 46b08eb8c969bd53e2de115b505c7aad2d49c614c12ab526d1b2488063c2c2e4 (3225 bytes)
+P2 +7.779 | finalized in slot 768792 fee 5000 compute 1115304
+P2 +7.779 | the signers are shown after 0.8 seconds
+P1 +7.936 | finalized in slot 768793 fee 5000 compute 965315
+P1 +8.111 | sent 8e79d0e593ab3bb50530c921aa5f8c5cf5b2d45948a96e72208f12696d5f4249 (297 bytes)
+P1 +8.116 | sent 2741d0a1a7a602a69ba2a8c6caed5182853430f8e0f210ded4ff42b11dfaef5e (297 bytes)
+P1 +8.121 | sent 973c8f92d2c663b1e669d02630b2c429f01c74932dc2bb305a434d5a28282db5 (297 bytes)
+P1 +8.135 | sent 56351cede4b0e70dcf19f3ca380c0127caa6d9d5372e0b5bd821121ecb6d18be (297 bytes)
+P1 +8.163 | sent a18b8c824cf66f3ca69183690c67f83d2c457170df019dc0d3b3a88a79e2cd08 (297 bytes)
+P1 +8.758 | finalized in slot 768797 fee 5000 compute 1201253
+P1 +8.768 | finalized in slot 768797 fee 5000 compute 1213362
+P1 +8.768 | finalized in slot 768797 fee 5000 compute 1206464
+P1 +8.769 | finalized in slot 768797 fee 5000 compute 1176938
+P1 +8.809 | finalized in slot 768797 fee 5000 compute 1086091
+P1 +8.809 | the signers are shown after 1.6 seconds
+P1 +10.113 | sent 6e9fbe74ff66001237f399e0caa8b97be62cd9c5930a01b2ad4d1ecaccd16801 (3787 bytes)
+P1 +10.212 | finalized in slot 768806 fee 5000 compute 962571
+P1 +10.213 | from the round to finalized: 4.7 seconds
+P1 +10.221 | exit 0
+P2 +10.301 | from the round to finalized: 4.5 seconds
+P2 +10.309 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:21:32Z
+P2 +0.800 | waiting for the other person on port 7000
+P2 +2.659 | the other person is connected
+P1 +3.833 | round 35127842 does not open the tunnel
+P1 +4.059 | round 35127843 does not open the tunnel
+P1 +7.871 | round 35127844 does not open the tunnel
+P1 +10.945 | round 35127845 does not open the tunnel
+P1 +14.035 | round 35127846 does not open the tunnel
+P1 +17.112 | round 35127847 does not open the tunnel
+P1 +20.194 | round 35127848 does not open the tunnel
+P1 +23.282 | round 35127849 opens the tunnel
+P2 +24.528 | round 35127849 opens the tunnel
+P2 +24.588 | person 2 draws account 1 (mayo2)
+P2 +24.770 | sent c2fc0c65a16ecdb105ee11e3148d4520a96168bff8dc96a156238fbbb192d4d5 (3225 bytes)
+P2 +24.869 | finalized in slot 768930 fee 5000 compute 965315
+P1 +25.044 | person 1 draws account 3 (xmss)
+P2 +25.052 | sent 4e51d8c1096110e5feb8d6c3267aedf3bdcc96b7c19f32ff9a2339922561636d (297 bytes)
+P2 +25.054 | sent 68e78f94e521f40b2b15aea5a92bf8d97c51af0419631925099f6023e8157b67 (297 bytes)
+P2 +25.061 | sent 60c3c9ba3f933df0bc34b4f26b046ac869231cfde06e07a3f0f5fe417a9b237c (297 bytes)
+P2 +25.067 | sent efdefea4a1978c6509f708fd8818b11586fbc8b4ba76b81e16f7b4bab0662e11 (297 bytes)
+P2 +25.071 | sent ec001cd36e72134b64f1be6622224cedb7302b8765bdc86cb797c430f106fbb3 (297 bytes)
+P1 +25.224 | sent 66042840d77e76b3dd1cbd4a1c6a75984a49eb203ac0d423e746993c3520933e (331 bytes)
+P2 +25.696 | finalized in slot 768932 fee 5000 compute 1206464
+P2 +25.701 | finalized in slot 768932 fee 5000 compute 1176938
+P2 +25.701 | finalized in slot 768932 fee 5000 compute 1086091
+P2 +25.712 | finalized in slot 768932 fee 5000 compute 1201253
+P2 +25.717 | finalized in slot 768932 fee 5000 compute 1213362
+P2 +25.717 | the signers are shown after 1.1 seconds
+P1 +25.877 | finalized in slot 768933 fee 5000 compute 2168
+P1 +25.877 | the signers are shown after 0.8 seconds
+P1 +27.304 | sent 2f323801e59c8f0af7d644cd2ff6ac6cdae1a3cf2bf242ca9eadf8bdfcbff76c (2381 bytes)
+P2 +27.594 | from the round to finalized: 4.0 seconds
+P2 +27.603 | exit 0
+P1 +27.950 | finalized in slot 768943 fee 5000 compute 736124
+P1 +27.951 | from the round to finalized: 4.7 seconds
+P1 +27.961 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:21:58Z
+P2 +0.847 | waiting for the other person on port 7000
+P2 +2.731 | the other person is connected
+P1 +3.906 | round 35127851 does not open the tunnel
+P1 +4.841 | round 35127852 does not open the tunnel
+P1 +8.630 | round 35127853 does not open the tunnel
+P1 +11.706 | round 35127854 does not open the tunnel
+P1 +14.782 | round 35127855 does not open the tunnel
+P1 +17.852 | round 35127856 does not open the tunnel
+P1 +20.928 | round 35127857 does not open the tunnel
+P1 +23.997 | round 35127858 does not open the tunnel
+P1 +27.790 | round 35127859 does not open the tunnel
+P1 +30.884 | round 35127860 does not open the tunnel
+P1 +33.963 | round 35127861 does not open the tunnel
+P1 +37.046 | round 35127862 does not open the tunnel
+P1 +40.121 | round 35127863 does not open the tunnel
+P1 +43.913 | round 35127864 does not open the tunnel
+P1 +46.987 | round 35127865 does not open the tunnel
+P1 +50.062 | round 35127866 does not open the tunnel
+P1 +53.136 | round 35127867 does not open the tunnel
+P1 +56.220 | round 35127868 does not open the tunnel
+P1 +59.308 | round 35127869 does not open the tunnel
+P1 +63.113 | round 35127870 does not open the tunnel
+P1 +66.208 | round 35127871 does not open the tunnel
+P1 +69.293 | round 35127872 does not open the tunnel
+P1 +72.371 | round 35127873 does not open the tunnel
+P1 +75.441 | round 35127874 does not open the tunnel
+P1 +79.225 | round 35127875 does not open the tunnel
+P1 +82.300 | round 35127876 does not open the tunnel
+P1 +85.384 | round 35127877 does not open the tunnel
+P1 +88.463 | round 35127878 does not open the tunnel
+P1 +91.538 | round 35127879 does not open the tunnel
+P1 +94.632 | round 35127880 does not open the tunnel
+P1 +98.457 | round 35127881 does not open the tunnel
+P1 +101.553 | round 35127882 does not open the tunnel
+P1 +104.632 | round 35127883 does not open the tunnel
+P1 +107.714 | round 35127884 does not open the tunnel
+P1 +110.788 | round 35127885 does not open the tunnel
+P1 +113.856 | round 35127886 does not open the tunnel
+P1 +117.654 | round 35127887 does not open the tunnel
+P1 +120.733 | round 35127888 does not open the tunnel
+P1 +123.814 | round 35127889 does not open the tunnel
+P1 +126.912 | round 35127890 does not open the tunnel
+P1 +130.002 | round 35127891 does not open the tunnel
+P1 +133.092 | round 35127892 does not open the tunnel
+P1 +136.882 | round 35127893 opens the tunnel
+P2 +138.281 | round 35127893 opens the tunnel
+P2 +138.430 | person 2 draws account 1 (xmss)
+P2 +138.543 | sent 1f2666e1666a8c7c0833c4529a8a7fefd473d59b05736dafd4cf146c0c9543a2 (331 bytes)
+P1 +138.758 | person 1 draws account 2 (falcon512)
+P1 +138.857 | sent 5365da8f7babe3bf1bd6cdc662f71c5bf8f388c38d870131d9284b1020b596ce (1310 bytes)
+P1 +138.952 | finalized in slot 769630 fee 5000 compute 2662
+P1 +138.953 | the signers are shown after 0.2 seconds
+P2 +139.208 | finalized in slot 769629 fee 5000 compute 2168
+P2 +139.209 | the signers are shown after 0.8 seconds
+P1 +140.486 | sent 98d4dd46a04cbb05f3354859c5b956fe763dc5f699d2b034a825472f9ca81b8a (2840 bytes)
+P1 +141.132 | finalized in slot 769639 fee 5000 compute 475439
+P1 +141.132 | from the round to finalized: 4.3 seconds
+P1 +141.147 | exit 0
+P2 +141.232 | from the round to finalized: 4.0 seconds
+P2 +141.244 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:24:09Z
+P2 +0.816 | waiting for the other person on port 7000
+P2 +2.778 | the other person is connected
+P1 +3.944 | round 35127895 does not open the tunnel
+P1 +4.872 | round 35127896 does not open the tunnel
+P1 +7.958 | round 35127897 does not open the tunnel
+P1 +11.035 | round 35127898 does not open the tunnel
+P1 +14.176 | round 35127899 does not open the tunnel
+P1 +17.312 | round 35127900 does not open the tunnel
+P1 +21.131 | round 35127901 does not open the tunnel
+P1 +24.227 | round 35127902 does not open the tunnel
+P1 +27.300 | round 35127903 does not open the tunnel
+P1 +30.376 | round 35127904 opens the tunnel
+P2 +31.696 | round 35127904 opens the tunnel
+P2 +31.893 | person 2 draws account 3 (xmss)
+P2 +32.053 | sent f5cddc84fd2cedf654b1b5a17217cc06bf2102ac97771bb3b8dfbacc0a45f12a (331 bytes)
+P1 +32.145 | person 1 draws account 1 (mayo2)
+P1 +32.237 | sent b7972859360c31a9254cc0c9a0bb3b86731945afe5e7e670bffaf4c6ee812b0b (3225 bytes)
+P2 +32.686 | finalized in slot 769801 fee 5000 compute 2168
+P2 +32.687 | the signers are shown after 0.8 seconds
+P1 +32.869 | finalized in slot 769802 fee 5000 compute 965315
+P1 +33.042 | sent ef0a5a469061579c348b3108f5cecc73abbc9aa4da4b6655c8d40cda201fd992 (297 bytes)
+P1 +33.047 | sent d47591f458263b692968f71356a94313c9a9fadc6d55c5d914f3320cbd505f4a (297 bytes)
+P1 +33.048 | sent 478a47c401a4a7ca41f29596d24561c8d9b7aba65af4f9c056296fe4413abc5f (297 bytes)
+P1 +33.071 | sent 6df2e4eef44d51c642598b71bd73e7e78bda113b65f1d5936c43b6bbf28c4559 (297 bytes)
+P1 +33.081 | sent 69faef465e581dee203fcf75ac0061fee151a548deecccfa7643490072b911af (297 bytes)
+P1 +33.684 | finalized in slot 769806 fee 5000 compute 1206464
+P1 +33.684 | finalized in slot 769806 fee 5000 compute 1201253
+P1 +33.691 | finalized in slot 769806 fee 5000 compute 1213362
+P1 +33.719 | finalized in slot 769806 fee 5000 compute 1176938
+P1 +33.720 | finalized in slot 769806 fee 5000 compute 1086091
+P1 +33.720 | the signers are shown after 1.6 seconds
+P1 +34.930 | sent 36b493288a400106b87e6162077599a1a243c4c78758fcf5d9ac572fa56cde33 (2381 bytes)
+P2 +35.113 | from the round to finalized: 4.4 seconds
+P2 +35.130 | exit 0
+P1 +35.558 | finalized in slot 769815 fee 5000 compute 739047
+P1 +35.558 | from the round to finalized: 5.2 seconds
+P1 +35.567 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:24:42Z
+P2 +0.947 | waiting for the other person on port 7000
+P2 +3.069 | the other person is connected
+P1 +4.250 | round 35127907 does not open the tunnel
+P1 +7.360 | round 35127908 does not open the tunnel
+P1 +10.448 | round 35127909 opens the tunnel
+P2 +11.689 | round 35127909 opens the tunnel
+P2 +11.757 | person 2 draws account 1 (falcon512)
+P2 +11.887 | sent 7513d4b08d71bae090f288047552c3527f2aa6a0732b22d48d4ca23b6e995482 (1310 bytes)
+P1 +12.047 | person 1 draws account 2 (mayo2)
+P1 +12.155 | sent 83bb8f93a6305980901276db7d6f7088e5dc7304b9aa45217f558db67bb16ff3 (3225 bytes)
+P2 +12.563 | finalized in slot 769878 fee 5000 compute 2662
+P2 +12.563 | the signers are shown after 0.8 seconds
+P1 +12.805 | finalized in slot 769879 fee 5000 compute 965315
+P1 +12.973 | sent 467a1b6d5a90a18bbaf78f91e020f871eff7c8dcc58d2cf33b150e493b0f9711 (297 bytes)
+P1 +12.974 | sent a54fe9b5969282d138db3ab608a171dc99e6ab24dd5f826c93d212a14913e641 (297 bytes)
+P1 +12.991 | sent db32262c7807f22f867d5d233143814ec28647b005ccce7ba1fa5485533b280d (297 bytes)
+P1 +12.999 | sent 3ccf5a5b892063483bbbbc321e9db9bfed7411c6d9a92c6a4794f402eae890ba (297 bytes)
+P1 +13.001 | sent 5544652453773ea6ce8bc07e9b3971034288afda7db7c7fd9627991163e82827 (297 bytes)
+P1 +13.608 | finalized in slot 769883 fee 5000 compute 1201253
+P1 +13.617 | finalized in slot 769883 fee 5000 compute 1213362
+P1 +13.619 | finalized in slot 769883 fee 5000 compute 1206464
+P1 +13.642 | finalized in slot 769883 fee 5000 compute 1086091
+P1 +13.643 | finalized in slot 769883 fee 5000 compute 1176938
+P1 +13.643 | the signers are shown after 1.6 seconds
+P1 +14.990 | sent 21b777d1187db2fd502053efb25fea9c11ab11b29e28e607dd22890bb2871398 (2001 bytes)
+P2 +15.201 | from the round to finalized: 4.4 seconds
+P2 +15.211 | exit 0
+P1 +15.638 | finalized in slot 769893 fee 5000 compute 865604
+P1 +15.639 | from the round to finalized: 5.2 seconds
+P1 +15.655 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:24:58Z
+P2 +0.843 | waiting for the other person on port 7000
+P2 +2.762 | the other person is connected
+P1 +3.952 | round 35127911 does not open the tunnel
+P1 +4.891 | round 35127912 does not open the tunnel
+P1 +8.029 | round 35127913 does not open the tunnel
+P1 +11.122 | round 35127914 does not open the tunnel
+P1 +14.224 | round 35127915 does not open the tunnel
+P1 +17.331 | round 35127916 does not open the tunnel
+P1 +20.430 | round 35127917 does not open the tunnel
+P1 +23.518 | round 35127918 does not open the tunnel
+P1 +27.342 | round 35127919 does not open the tunnel
+P1 +30.453 | round 35127920 does not open the tunnel
+P1 +33.560 | round 35127921 does not open the tunnel
+P1 +36.663 | round 35127922 does not open the tunnel
+P1 +39.760 | round 35127923 does not open the tunnel
+P1 +42.862 | round 35127924 does not open the tunnel
+P1 +45.956 | round 35127925 does not open the tunnel
+P1 +49.767 | round 35127926 does not open the tunnel
+P1 +52.870 | round 35127927 does not open the tunnel
+P1 +55.981 | round 35127928 does not open the tunnel
+P1 +59.109 | round 35127929 does not open the tunnel
+P1 +62.247 | round 35127930 does not open the tunnel
+P1 +65.386 | round 35127931 does not open the tunnel
+P1 +68.495 | round 35127932 does not open the tunnel
+P1 +72.306 | round 35127933 opens the tunnel
+P2 +73.666 | round 35127933 opens the tunnel
+P2 +73.723 | person 2 draws account 1 (falcon512)
+P2 +73.823 | sent 1335c81c5e22b48d91ccb8c4c67911f49b16b36252ada6e37deb2314332c69b5 (1310 bytes)
+P1 +74.199 | person 1 draws account 0 (xmss)
+P1 +74.292 | sent 3b818a1cd9e8fb99c2a49c392e85fad413bb31e1cdbf692bf8763be99287ab3c (331 bytes)
+P2 +74.465 | finalized in slot 770260 fee 5000 compute 2662
+P2 +74.466 | the signers are shown after 0.7 seconds
+P1 +74.939 | finalized in slot 770262 fee 5000 compute 2168
+P1 +74.940 | the signers are shown after 0.7 seconds
+P1 +75.873 | sent 2bf7415c737db0212523244a27e1999eb17aba28d418e3ee45b8ad75106e27b0 (2872 bytes)
+P2 +76.063 | from the round to finalized: 3.4 seconds
+P2 +76.073 | exit 0
+P1 +76.505 | finalized in slot 770270 fee 5000 compute 482814
+P1 +76.506 | from the round to finalized: 4.2 seconds
+P1 +76.515 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:26:09Z
+P2 +0.833 | waiting for the other person on port 7000
+P2 +2.712 | the other person is connected
+P1 +3.900 | round 35127935 does not open the tunnel
+P1 +4.844 | round 35127936 does not open the tunnel
+P1 +7.941 | round 35127937 does not open the tunnel
+P1 +11.053 | round 35127938 does not open the tunnel
+P1 +14.878 | round 35127939 does not open the tunnel
+P1 +17.977 | round 35127940 opens the tunnel
+P2 +19.234 | round 35127940 opens the tunnel
+P2 +19.300 | person 2 draws account 0 (mayo2)
+P2 +19.409 | sent 712d040762d3a327fb6dfe8f208226098f89811dba70c0eadc05802ef6b7929e (3225 bytes)
+P1 +19.601 | person 1 draws account 2 (mayo2)
+P1 +19.718 | sent f5c4b980c4f2f4335c676d22637f8cda2bd6c6cd8fdd62af0151fc82bbbd98f2 (3225 bytes)
+P2 +20.061 | finalized in slot 770370 fee 5000 compute 965315
+P2 +20.245 | sent 86bff3a73e5874f52e23c4c847fb8497bde1311581c393e32244403e9c3fb893 (297 bytes)
+P2 +20.251 | sent 358a20174522f01f4ec9b7d52c6c0f8b31bed3faf872e045762700132b1bc661 (297 bytes)
+P2 +20.265 | sent 42576ab7eff76b1d35a9ef236da71d3f85a5ceb72f54141ee51c396268538c18 (297 bytes)
+P2 +20.275 | sent 1b4898d630d7c89b6ac657f2ec10ae7e7c9d9d70d9288ac0d35e50958c91a2f3 (297 bytes)
+P2 +20.299 | sent b10be905d3b625f6954f8bfee905500b7803c0c1bed9d6d1de1c03fc8d500f1e (297 bytes)
+P1 +20.384 | finalized in slot 770371 fee 5000 compute 965315
+P1 +20.555 | sent ed9c7eebbe8e8be5af269fb1dc07535d5512c1479f4b6281a908577306b8c0b6 (297 bytes)
+P1 +20.581 | sent 8ebf40cb65a1cf93deab50fcc38c0b521a890122bfd8ba0277dfb63b619c5c57 (297 bytes)
+P1 +20.597 | sent c4587de9fb7d18e2653a0abb465545dc2ce7a34f286cda6e6ad1966cc5803338 (297 bytes)
+P1 +20.602 | sent 31b768267930e81b2e38e480bc1978145d71055c407c706272f737622d896175 (297 bytes)
+P1 +20.603 | sent 05b6a6f76e9bdfcb7e4de6100b51fcba685ddafd54fd8fb60d131f113e84c542 (297 bytes)
+P1 +20.705 | finalized in slot 770375 fee 5000 compute 1176938
+P2 +20.894 | finalized in slot 770374 fee 5000 compute 1206464
+P2 +20.898 | finalized in slot 770374 fee 5000 compute 1201253
+P2 +20.914 | finalized in slot 770374 fee 5000 compute 1213362
+P2 +20.920 | finalized in slot 770374 fee 5000 compute 1176938
+P2 +20.945 | finalized in slot 770374 fee 5000 compute 1086091
+P2 +20.946 | the signers are shown after 1.6 seconds
+P1 +21.209 | finalized in slot 770375 fee 5000 compute 1201253
+P1 +21.241 | finalized in slot 770375 fee 5000 compute 1213362
+P1 +21.241 | finalized in slot 770375 fee 5000 compute 1206464
+P1 +21.268 | finalized in slot 770376 fee 5000 compute 1086091
+P1 +21.269 | the signers are shown after 1.7 seconds
+P1 +22.663 | sent 93c990840a7752fd6c54f670084bb9fe938580b6d75540c2358a7c0b2a7304ec (1542 bytes)
+P2 +22.879 | from the round to finalized: 4.6 seconds
+P2 +22.889 | exit 0
+P1 +23.340 | finalized in slot 770386 fee 5000 compute 1130277
+P1 +23.341 | from the round to finalized: 5.4 seconds
+P1 +23.353 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:26:32Z
+P2 +0.752 | waiting for the other person on port 7000
+P2 +2.553 | the other person is connected
+P1 +3.725 | round 35127943 does not open the tunnel
+P1 +6.796 | round 35127944 does not open the tunnel
+P1 +10.581 | round 35127945 does not open the tunnel
+P1 +13.669 | round 35127946 does not open the tunnel
+P1 +16.750 | round 35127947 does not open the tunnel
+P1 +19.830 | round 35127948 does not open the tunnel
+P1 +22.912 | round 35127949 does not open the tunnel
+P1 +25.992 | round 35127950 does not open the tunnel
+P1 +29.795 | round 35127951 does not open the tunnel
+P1 +32.882 | round 35127952 does not open the tunnel
+P1 +35.974 | round 35127953 does not open the tunnel
+P1 +39.057 | round 35127954 does not open the tunnel
+P1 +42.144 | round 35127955 does not open the tunnel
+P1 +45.939 | round 35127956 does not open the tunnel
+P1 +49.018 | round 35127957 opens the tunnel
+P2 +50.391 | round 35127957 opens the tunnel
+P2 +50.455 | person 2 draws account 0 (mayo2)
+P2 +50.560 | sent a313ec4ebbb07c9210a45a0658a26bd1a7c52e9164610df993f8ea122fe9d675 (3225 bytes)
+P1 +50.861 | person 1 draws account 2 (mayo2)
+P1 +50.967 | sent b37c31aa7e91d058b48b16de44212be0cfd087d5529c4c56632e6b56408b76fb (3225 bytes)
+P2 +51.207 | finalized in slot 770639 fee 5000 compute 965315
+P2 +51.391 | sent 1a1fe0649ce90614966efd1af1e18efa3851ae0937bc78fb03f0e84aaf3e234b (297 bytes)
+P2 +51.393 | sent 20ea1e35da3ffe7e93a465fb47ab206e9dc9a288fb4de100856e6acb8a3b3e3f (297 bytes)
+P2 +51.400 | sent 24a6106514b15f3f1b5c3f436a28f329734261aa5893d0d1d2dedd53dd2d623b (297 bytes)
+P2 +51.401 | sent 000831365fb760c4f9b377ab6aa9ef3348ea217e4888a620c5d20e4b7b120c7f (297 bytes)
+P2 +51.426 | sent 409eadc9368a35e40e724a589b14f0f4cd37d752dfa2a2e2f6f61b34761eda8a (297 bytes)
+P1 +51.618 | finalized in slot 770641 fee 5000 compute 965315
+P1 +51.779 | sent 3874df219599cfa2beeba1f6f22357fbdf8fe675dcc7394630ab9ba05c427aa2 (297 bytes)
+P1 +51.785 | sent 7c31918f038f2a114be3e6ed3dd532092f78f23f0abaf68f85628be11a913504 (297 bytes)
+P1 +51.803 | sent 02d9d003ed3128bf65ab5c05d7c94f358e8d325f510b4df10c76c44e4b3ab5c7 (297 bytes)
+P1 +51.815 | sent b97c5ceb27c79a63fd0109c81fe94e726dcb7c7b90ed10bc25cd857a6c3076a9 (297 bytes)
+P1 +51.825 | sent 7d81025b6c7d8fe75c2a041997063896ae0671a9e981bf5a27c80d1147c1ed97 (297 bytes)
+P2 +52.039 | finalized in slot 770643 fee 5000 compute 1206464
+P2 +52.042 | finalized in slot 770643 fee 5000 compute 1176938
+P2 +52.059 | finalized in slot 770643 fee 5000 compute 1201253
+P2 +52.063 | finalized in slot 770643 fee 5000 compute 1086091
+P2 +52.067 | finalized in slot 770643 fee 5000 compute 1213362
+P2 +52.067 | the signers are shown after 1.6 seconds
+P1 +52.418 | finalized in slot 770645 fee 5000 compute 1206464
+P1 +52.422 | finalized in slot 770645 fee 5000 compute 1201253
+P1 +52.430 | finalized in slot 770645 fee 5000 compute 1213362
+P1 +52.457 | finalized in slot 770645 fee 5000 compute 1176938
+P1 +52.469 | finalized in slot 770645 fee 5000 compute 1086091
+P1 +52.470 | the signers are shown after 1.6 seconds
+P1 +53.865 | sent cf356a4be72176f69487900702add4614ce05bfccbbdd112a9637958bb00ccd0 (1574 bytes)
+P2 +54.071 | from the round to finalized: 4.7 seconds
+P2 +54.082 | exit 0
+P1 +54.510 | finalized in slot 770655 fee 5000 compute 1127739
+P1 +54.511 | from the round to finalized: 5.5 seconds
+P1 +54.520 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:27:22Z
+P2 +0.757 | waiting for the other person on port 7000
+P2 +2.510 | the other person is connected
+P1 +3.695 | round 35127960 does not open the tunnel
+P1 +6.788 | round 35127961 does not open the tunnel
+P1 +9.872 | round 35127962 does not open the tunnel
+P1 +13.657 | round 35127963 opens the tunnel
+P2 +14.882 | round 35127963 opens the tunnel
+P2 +14.941 | person 2 draws account 0 (mldsa44)
+P2 +15.031 | sent 2f608069eba7c61c53a1a8a9e85b2d43026e827c42b5cb99995e8aac6978c46e (1620 bytes)
+P1 +15.242 | person 1 draws account 0 (mayo2)
+P1 +15.329 | sent 59d27d492c38144f0bddf03b677795cd99b6ce174c04c8912e30788d42684b0c (3225 bytes)
+P2 +15.659 | finalized in slot 770733 fee 5000 compute 1115283
+P2 +15.659 | the signers are shown after 0.7 seconds
+P1 +15.965 | finalized in slot 770734 fee 5000 compute 965315
+P1 +16.139 | sent efd57168c5e10d22be5d079762c494d02c2556d5fc213c559c3f3b9d0d64ec05 (297 bytes)
+P1 +16.145 | sent e04389de838ad926e49596fa2e31b0e0eb3b0a917ee41ce56bf3118045bada70 (297 bytes)
+P1 +16.146 | sent ccf0f82b0203f1d7bdf2d577fdfc59a9134bd6b4dd0755c5e0b70b8ebbe99b67 (297 bytes)
+P1 +16.150 | sent a40d861d8d4e0422ed88bc4b59ae92662af8017ffe93587a02ab1a1e9e9dadb8 (297 bytes)
+P1 +16.195 | sent 0554438c6e686be1e9951afa8d8a891bbef0201f72a4e03c5365f9a3a89045ca (297 bytes)
+P1 +16.778 | finalized in slot 770738 fee 5000 compute 1206464
+P1 +16.781 | finalized in slot 770738 fee 5000 compute 1201253
+P1 +16.792 | finalized in slot 770738 fee 5000 compute 1176938
+P1 +16.795 | finalized in slot 770738 fee 5000 compute 1213362
+P1 +16.825 | finalized in slot 770739 fee 5000 compute 1086091
+P1 +16.825 | the signers are shown after 1.6 seconds
+P1 +18.043 | sent 385e5d6266c1f09cbc21919564b72ec8d63317f83eacd41c2680afa6d77b7dbe (3755 bytes)
+P2 +18.224 | from the round to finalized: 4.3 seconds
+P2 +18.234 | exit 0
+P1 +18.668 | finalized in slot 770748 fee 5000 compute 961648
+P1 +18.669 | from the round to finalized: 5.0 seconds
+P1 +18.682 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:27:39Z
+P2 +0.792 | waiting for the other person on port 7000
+P2 +2.589 | the other person is connected
+P1 +3.753 | round 35127965 does not open the tunnel
+P1 +3.971 | round 35127966 does not open the tunnel
+P1 +7.052 | round 35127967 does not open the tunnel
+P1 +10.846 | round 35127968 does not open the tunnel
+P1 +13.937 | round 35127969 does not open the tunnel
+P1 +17.029 | round 35127970 does not open the tunnel
+P1 +20.115 | round 35127971 does not open the tunnel
+P1 +23.195 | round 35127972 does not open the tunnel
+P1 +27.019 | round 35127973 does not open the tunnel
+P1 +30.100 | round 35127974 does not open the tunnel
+P1 +33.176 | round 35127975 does not open the tunnel
+P1 +36.255 | round 35127976 does not open the tunnel
+P1 +39.351 | round 35127977 does not open the tunnel
+P1 +42.457 | round 35127978 does not open the tunnel
+P1 +46.258 | round 35127979 does not open the tunnel
+P1 +49.341 | round 35127980 does not open the tunnel
+P1 +52.456 | round 35127981 does not open the tunnel
+P1 +55.550 | round 35127982 does not open the tunnel
+P1 +58.636 | round 35127983 does not open the tunnel
+P1 +61.709 | round 35127984 does not open the tunnel
+P1 +65.493 | round 35127985 does not open the tunnel
+P1 +68.568 | round 35127986 opens the tunnel
+P2 +69.925 | round 35127986 opens the tunnel
+P2 +69.985 | person 2 draws account 0 (mayo2)
+P2 +70.088 | sent 02b67a7bfcfcc9abc857921047bec8e8bfc0b45c974fcf4809cf70330fccc839 (3225 bytes)
+P1 +70.380 | person 1 draws account 0 (mldsa44)
+P1 +70.474 | sent 0720560c0f9c8ea9b09d4553e0dcbfbd30f291043ce456436e36c2beb94fc9d4 (1620 bytes)
+P2 +70.734 | finalized in slot 771097 fee 5000 compute 965315
+P2 +70.911 | sent 4cbd11b27ae5039d3ed4dd796d822a28fed25e1843d3de61560c3b017b62110e (297 bytes)
+P2 +70.916 | sent 936c87d51ab8e15bae860097f1bdcc4d91b1afc9e0f541b0d9e963b0a0d22437 (297 bytes)
+P2 +70.927 | sent 27e5dc8886ba45d5deae0b57ca695a5693fd1d658edd30eedf87b5cb3a5f566c (297 bytes)
+P2 +70.935 | sent 6e003f913bc5290e9be0ac395b470f89c75aadf3dc1ce38bcf7fc84e9f9ce6d6 (297 bytes)
+P2 +70.959 | sent 0703dadb2c8fded7ad58a3d4e6685759d4315373cf680bcdd7fd0d58defa978e (297 bytes)
+P1 +71.105 | finalized in slot 771099 fee 5000 compute 1115254
+P1 +71.106 | the signers are shown after 0.7 seconds
+P2 +71.554 | finalized in slot 771101 fee 5000 compute 1206464
+P2 +71.558 | finalized in slot 771101 fee 5000 compute 1201253
+P2 +71.568 | finalized in slot 771101 fee 5000 compute 1213362
+P2 +71.581 | finalized in slot 771101 fee 5000 compute 1176938
+P2 +71.609 | finalized in slot 771101 fee 5000 compute 1086091
+P2 +71.609 | the signers are shown after 1.6 seconds
+P1 +73.244 | sent bde0152c7f57cd99376a1fabea4638c24369e92a97f103904c10706cd1e678e7 (3755 bytes)
+P2 +73.542 | from the round to finalized: 4.7 seconds
+P2 +73.552 | exit 0
+P1 +73.871 | finalized in slot 771113 fee 5000 compute 959346
+P1 +73.871 | from the round to finalized: 5.3 seconds
+P1 +73.883 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:28:49Z
+P2 +0.830 | waiting for the other person on port 7000
+P2 +2.586 | the other person is connected
+P1 +3.757 | round 35127989 does not open the tunnel
+P1 +6.842 | round 35127990 does not open the tunnel
+P1 +10.644 | round 35127991 does not open the tunnel
+P1 +13.755 | round 35127992 does not open the tunnel
+P1 +16.837 | round 35127993 does not open the tunnel
+P1 +19.911 | round 35127994 does not open the tunnel
+P1 +22.993 | round 35127995 does not open the tunnel
+P1 +26.065 | round 35127996 does not open the tunnel
+P1 +29.854 | round 35127997 does not open the tunnel
+P1 +32.932 | round 35127998 does not open the tunnel
+P1 +36.020 | round 35127999 does not open the tunnel
+P1 +39.097 | round 35128000 does not open the tunnel
+P1 +42.179 | round 35128001 does not open the tunnel
+P1 +46.004 | round 35128002 does not open the tunnel
+P1 +49.077 | round 35128003 does not open the tunnel
+P1 +52.150 | round 35128004 does not open the tunnel
+P1 +55.241 | round 35128005 opens the tunnel
+P2 +56.642 | round 35128005 opens the tunnel
+P2 +56.692 | person 2 draws account 2 (mldsa44)
+P2 +56.784 | sent d28fc06b414932dde19e42728d3380548f8881cf2088cd5e53b6201ce1afce0a (1620 bytes)
+P1 +57.114 | person 1 draws account 0 (mayo2)
+P1 +57.229 | sent bb445f9e688e8c92bd388bffac582de9272dafbb3e48eaa3730a42d421cc02b3 (3225 bytes)
+P2 +57.412 | finalized in slot 771396 fee 5000 compute 1115219
+P2 +57.412 | the signers are shown after 0.7 seconds
+P1 +57.881 | finalized in slot 771398 fee 5000 compute 965315
+P1 +58.049 | sent 3b478d987120b688d0c885420cc381199da92bc4b6246b2cfc099ea461033b6f (297 bytes)
+P1 +58.063 | sent 3ea95732d91dd99f1b66e41e94a404e3cfba7664269edd9750aa23809d2a4eb0 (297 bytes)
+P1 +58.081 | sent 20ade9412aa35b383627eac969c441a466965375429e03d528deb82944e18834 (297 bytes)
+P1 +58.081 | sent 0636cc25bb7cf9f85fd352dfec57ecee34c922e6522f61af62806253e00104c7 (297 bytes)
+P1 +58.092 | sent 14d877568f57284fc0aeb584099cd76edadd58e792eac0cc4bafe065d70fdf61 (297 bytes)
+P1 +58.200 | finalized in slot 771402 fee 5000 compute 1213362
+P1 +58.702 | finalized in slot 771402 fee 5000 compute 1206464
+P1 +58.717 | finalized in slot 771402 fee 5000 compute 1201253
+P1 +58.725 | finalized in slot 771403 fee 5000 compute 1086091
+P1 +58.729 | finalized in slot 771403 fee 5000 compute 1176938
+P1 +58.730 | the signers are shown after 1.6 seconds
+P1 +60.002 | sent 636281af8d0cf28e4fe397987bed6783133d5ddcac20ef9d6891834e45358b4a (3787 bytes)
+P2 +60.429 | from the round to finalized: 4.9 seconds
+P2 +60.443 | exit 0
+P1 +60.652 | finalized in slot 771412 fee 5000 compute 963472
+P1 +60.653 | from the round to finalized: 5.4 seconds
+P1 +60.670 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:29:46Z
+P2 +0.799 | waiting for the other person on port 7000
+P2 +2.620 | the other person is connected
+P1 +3.826 | round 35128008 does not open the tunnel
+P1 +7.642 | round 35128009 does not open the tunnel
+P1 +10.741 | round 35128010 does not open the tunnel
+P1 +13.842 | round 35128011 does not open the tunnel
+P1 +16.939 | round 35128012 does not open the tunnel
+P1 +20.116 | round 35128013 does not open the tunnel
+P1 +23.214 | round 35128014 opens the tunnel
+P2 +24.430 | round 35128014 opens the tunnel
+P2 +24.490 | person 2 draws account 2 (mayo2)
+P2 +24.620 | sent d170f479c8496f1b4347e30837e934048c15ad50a176b234205c61f5630fd150 (3225 bytes)
+P2 +24.721 | finalized in slot 771536 fee 5000 compute 965315
+P1 +24.790 | person 1 draws account 1 (mayo2)
+P2 +24.890 | sent bac396480f46c91388b65564c7951f875f529f79ede7246bb2ebc59a0794c3e4 (297 bytes)
+P2 +24.897 | sent f041e718e6a5a709e97bee62534d908bdd74f14d0777cea2120f2524972805bc (297 bytes)
+P2 +24.914 | sent 5a286fb825d6a8912b25bad436feecdcbb244ada030a363cfd6dcf72d7c577ee (297 bytes)
+P2 +24.926 | sent 78038cc6d37a8caa33955b5b32f93d4bb63a393076e8171bef5ac2b7465d6446 (297 bytes)
+P2 +24.944 | sent 044e304b29c747e80554e228d4de0bf50cef9cab28e7cd4efb75ba82fc01b635 (297 bytes)
+P1 +24.995 | sent dabdaf05524da2bbf8bc87ae2a95b6aaa0b75855af601877aef520713d6a18f6 (3225 bytes)
+P2 +25.536 | finalized in slot 771538 fee 5000 compute 1201253
+P2 +25.543 | finalized in slot 771538 fee 5000 compute 1206464
+P2 +25.546 | finalized in slot 771538 fee 5000 compute 1213362
+P2 +25.573 | finalized in slot 771538 fee 5000 compute 1176938
+P2 +25.584 | finalized in slot 771538 fee 5000 compute 1086091
+P2 +25.584 | the signers are shown after 1.1 seconds
+P1 +25.649 | finalized in slot 771538 fee 5000 compute 965315
+P1 +25.817 | sent c480c2af3c341a2b22578684c8950865f732a24922431629ec2b34bff57f96b7 (297 bytes)
+P1 +25.829 | sent c3caa10c9b8ea4ca1df14ba2cd5e5db24a04c3c4585e09c6992bc593463a56ba (297 bytes)
+P1 +25.851 | sent 7670cb7b7d85cb0cd7373a2f8c4f2a2ac7fb53e8cf5cb8f006860a4f7d14e739 (297 bytes)
+P1 +25.859 | sent af20e6845d1d2a20168d00ff6d51569f1cd028b3e078e09674218309e4ff7eb6 (297 bytes)
+P1 +25.862 | sent 14d0e516a84126ee976a9892a175d0037bbfa43971e5e190d9326230fb52b46d (297 bytes)
+P1 +27.062 | finalized in slot 771544 fee 5000 compute 1201253
+P1 +27.064 | finalized in slot 771544 fee 5000 compute 1206464
+P1 +28.689 | finalized in slot 771553 fee 5000 compute 1086091
+P1 +28.691 | finalized in slot 771553 fee 5000 compute 1213362
+P1 +28.693 | finalized in slot 771553 fee 5000 compute 1176938
+P1 +28.693 | the signers are shown after 3.9 seconds
+P1 +30.012 | sent 443c50dfc5bcae8b5112346dc6758071f8086c5264d3b19f2c7c53be02333ff2 (1606 bytes)
+P1 +30.665 | finalized in slot 771563 fee 5000 compute 1135795
+P1 +30.666 | from the round to finalized: 7.5 seconds
+P1 +30.674 | exit 0
+P2 +30.796 | from the round to finalized: 7.3 seconds
+P2 +30.804 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:30:15Z
+P2 +0.774 | waiting for the other person on port 7000
+P2 +2.610 | the other person is connected
+P1 +3.789 | round 35128017 does not open the tunnel
+P1 +5.439 | round 35128018 does not open the tunnel
+P1 +8.527 | round 35128019 does not open the tunnel
+P1 +11.617 | round 35128020 does not open the tunnel
+P1 +14.711 | round 35128021 does not open the tunnel
+P1 +18.513 | round 35128022 does not open the tunnel
+P1 +21.602 | round 35128023 does not open the tunnel
+P1 +24.681 | round 35128024 does not open the tunnel
+P1 +27.753 | round 35128025 does not open the tunnel
+P1 +30.828 | round 35128026 does not open the tunnel
+P1 +33.899 | round 35128027 does not open the tunnel
+P1 +37.712 | round 35128028 does not open the tunnel
+P1 +40.824 | round 35128029 does not open the tunnel
+P1 +43.918 | round 35128030 does not open the tunnel
+P1 +47.004 | round 35128031 does not open the tunnel
+P1 +50.091 | round 35128032 does not open the tunnel
+P1 +53.166 | round 35128033 does not open the tunnel
+P1 +56.960 | round 35128034 does not open the tunnel
+P1 +60.031 | round 35128035 does not open the tunnel
+P1 +63.112 | round 35128036 does not open the tunnel
+P1 +66.208 | round 35128037 does not open the tunnel
+P1 +69.289 | round 35128038 does not open the tunnel
+P1 +72.384 | round 35128039 does not open the tunnel
+P1 +76.199 | round 35128040 does not open the tunnel
+P1 +79.293 | round 35128041 does not open the tunnel
+P1 +82.377 | round 35128042 opens the tunnel
+P2 +83.848 | round 35128042 opens the tunnel
+P2 +83.905 | person 2 draws account 1 (mldsa44)
+P2 +84.010 | sent 9c3fa1eca6694b2a5e30fd079343581e52a9f4fbbf79b7f731bfe72dd51ef38c (1620 bytes)
+P1 +84.461 | person 1 draws account 3 (xmss)
+P1 +84.559 | sent 80ef4ca490379f00d08d1caebac6d258506d013c1beedc678eca0aa165e1d702 (331 bytes)
+P1 +84.646 | finalized in slot 771982 fee 5000 compute 2168
+P1 +84.647 | the signers are shown after 0.2 seconds
+P2 +84.656 | finalized in slot 771980 fee 5000 compute 1115450
+P2 +84.657 | the signers are shown after 0.8 seconds
+P1 +86.021 | sent 9c2077280c21efc588bbb16e48da459bd93dce83df9c83dea104b373f7533e87 (4594 bytes)
+P2 +86.251 | from the round to finalized: 3.6 seconds
+P2 +86.259 | exit 0
+P1 +86.652 | finalized in slot 771990 fee 5000 compute 571736
+P1 +86.652 | from the round to finalized: 4.3 seconds
+P1 +86.661 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:31:37Z
+P2 +0.767 | waiting for the other person on port 7000
+P2 +2.644 | the other person is connected
+P1 +3.827 | round 35128044 does not open the tunnel
+P1 +5.489 | round 35128045 does not open the tunnel
+P1 +8.579 | round 35128046 opens the tunnel
+P2 +9.810 | round 35128046 opens the tunnel
+P2 +9.866 | person 2 draws account 2 (falcon512)
+P2 +9.969 | sent 8e72ed5a0e3b7cb3965c145be7696b85b5f35ef785eb4da4d3cc97f7f2062e7a (1310 bytes)
+P1 +10.249 | person 1 draws account 1 (xmss)
+P1 +10.420 | sent fa726c0c95d864afbd360b6bdaaafdd47cb1e92219d74690d271c34e00f1c8ec (331 bytes)
+P2 +10.617 | finalized in slot 772043 fee 5000 compute 2662
+P2 +10.617 | the signers are shown after 0.8 seconds
+P1 +11.064 | finalized in slot 772045 fee 5000 compute 2168
+P1 +11.065 | the signers are shown after 0.8 seconds
+P1 +12.039 | sent 87d85185c64dcd768f808ee7e0f04c86415d8165265e3bd84005f490037770d6 (2840 bytes)
+P2 +12.216 | from the round to finalized: 3.3 seconds
+P2 +12.227 | exit 0
+P1 +12.685 | finalized in slot 772053 fee 5000 compute 473322
+P1 +12.685 | from the round to finalized: 4.1 seconds
+P1 +12.693 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:31:48Z
+P2 +0.743 | waiting for the other person on port 7000
+P2 +2.521 | the other person is connected
+P1 +3.703 | round 35128048 does not open the tunnel
+P1 +5.353 | round 35128049 does not open the tunnel
+P1 +8.454 | round 35128050 does not open the tunnel
+P1 +11.554 | round 35128051 does not open the tunnel
+P1 +14.645 | round 35128052 does not open the tunnel
+P1 +17.727 | round 35128053 does not open the tunnel
+P1 +21.531 | round 35128054 does not open the tunnel
+P1 +24.612 | round 35128055 opens the tunnel
+P2 +25.850 | round 35128055 opens the tunnel
+P2 +25.902 | person 2 draws account 1 (mldsa44)
+P2 +26.075 | sent 38f45f3b8c56948081ca3d217de82f9634b9b4ce402cedb52512a35fb6eb739e (1620 bytes)
+P1 +26.203 | person 1 draws account 2 (mldsa44)
+P1 +26.310 | sent 11e529a2e3e455eb34593ff5a62ef3332767b9691f328b2e8c9e4c23a2998af2 (1620 bytes)
+P2 +26.702 | finalized in slot 772185 fee 5000 compute 1115339
+P2 +26.703 | the signers are shown after 0.8 seconds
+P1 +26.940 | finalized in slot 772187 fee 5000 compute 1115355
+P1 +26.940 | the signers are shown after 0.7 seconds
+P1 +28.042 | sent 6edf97b5a37581043a2fe00816ff284390d6b267727105e8d5799d7fc35e55ea (5968 bytes)
+P2 +28.233 | from the round to finalized: 3.3 seconds
+P2 +28.242 | exit 0
+P1 +28.672 | finalized in slot 772195 fee 5000 compute 792892
+P1 +28.673 | from the round to finalized: 4.1 seconds
+P1 +28.685 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:32:15Z
+P2 +0.871 | waiting for the other person on port 7000
+P2 +2.751 | the other person is connected
+P1 +4.010 | round 35128057 does not open the tunnel
+P1 +4.991 | round 35128058 does not open the tunnel
+P1 +8.192 | round 35128059 does not open the tunnel
+P1 +11.422 | round 35128060 does not open the tunnel
+P1 +14.638 | round 35128061 does not open the tunnel
+P1 +17.871 | round 35128062 opens the tunnel
+P2 +19.218 | round 35128062 opens the tunnel
+P2 +19.281 | person 2 draws account 0 (mayo2)
+P2 +19.389 | sent dc573d4c788177009deb85761c7fcbd11564ca32d97bf5c310f9beb7f77140e5 (3225 bytes)
+P1 +19.592 | person 1 draws account 2 (falcon512)
+P1 +19.723 | sent 7cf989159332b72aead15d6d946c19174300edc576850b7b060ec182b371f3e9 (1310 bytes)
+P1 +19.837 | finalized in slot 772295 fee 5000 compute 2662
+P1 +19.838 | the signers are shown after 0.2 seconds
+P2 +20.038 | finalized in slot 772294 fee 5000 compute 965315
+P2 +20.224 | sent 3528d3c13ff034cfece86ed9e0f066413ee394d88cf4eb256b946ebcb643f922 (297 bytes)
+P2 +20.234 | sent 6918c914f15a7e55daf99e7dc98cd134e962e35405be3eef8c2c367dc20a52db (297 bytes)
+P2 +20.237 | sent 0de5e7e7d9f6eaf31bf4156d2874d225ad520f44c55c45ad9f2c78ad65d5b69b (297 bytes)
+P2 +20.251 | sent 1a81ef34fc71e063483cf70a478d6005c16e5f036e4094be87691c55622eee42 (297 bytes)
+P2 +20.271 | sent 78ea7832a06f8726fd7154ad7ff85fbc6338afed05c937d131322d5aa7552d2d (297 bytes)
+P2 +20.872 | finalized in slot 772298 fee 5000 compute 1201253
+P2 +20.881 | finalized in slot 772298 fee 5000 compute 1213362
+P2 +20.895 | finalized in slot 772298 fee 5000 compute 1176938
+P2 +20.896 | finalized in slot 772298 fee 5000 compute 1206464
+P2 +20.921 | finalized in slot 772298 fee 5000 compute 1086091
+P2 +20.922 | the signers are shown after 1.6 seconds
+P1 +22.603 | sent 10c9de1f8174db233c5453ff0417bb431f73eb955070e3b3f402d580533ef402 (2001 bytes)
+P2 +22.928 | from the round to finalized: 4.8 seconds
+P2 +22.938 | exit 0
+P1 +23.274 | finalized in slot 772310 fee 5000 compute 871755
+P1 +23.275 | from the round to finalized: 5.4 seconds
+P1 +23.285 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:32:38Z
+P2 +0.816 | waiting for the other person on port 7000
+P2 +2.629 | the other person is connected
+P1 +3.885 | round 35128064 does not open the tunnel
+P1 +4.126 | round 35128065 does not open the tunnel
+P1 +7.305 | round 35128066 does not open the tunnel
+P1 +10.520 | round 35128067 does not open the tunnel
+P1 +13.706 | round 35128068 does not open the tunnel
+P1 +16.924 | round 35128069 does not open the tunnel
+P1 +20.117 | round 35128070 does not open the tunnel
+P1 +23.307 | round 35128071 opens the tunnel
+P2 +24.551 | round 35128071 opens the tunnel
+P2 +24.607 | person 2 draws account 0 (mayo2)
+P2 +24.704 | sent c9a72bbf339d860ee6d695ec4295aebeca9d72580e1fe9981a983b970c46317d (3225 bytes)
+P2 +24.794 | finalized in slot 772435 fee 5000 compute 965315
+P1 +24.909 | person 1 draws account 2 (falcon512)
+P2 +24.974 | sent a1136c2a44022be61bef188c563c5d85f65d0290ddd74dd20ee59684f4483e91 (297 bytes)
+P2 +24.976 | sent a38a71b683e0165ca93f9525b2457c577a07ff4cbbc9130a700fab8982097592 (297 bytes)
+P2 +24.977 | sent dd6d752c8cc9f245a8402a2f7070c58c53f3667991d0681d176ce14a7a18d822 (297 bytes)
+P1 +25.007 | sent be4af0b26b17c5cc5e6c53b687a73e00589beb0aadda2f04c204614609b2a9c3 (1310 bytes)
+P2 +25.008 | sent cea328e232e12dbb398de61a3ae14ab69a148ee51b08c0958d34622657dda581 (297 bytes)
+P2 +25.013 | sent 27480b8d4c1b80052265b8f2299bf35d96e4c4deadc249232e64a73ec95ace6e (297 bytes)
+P2 +25.619 | finalized in slot 772437 fee 5000 compute 1213362
+P2 +25.620 | finalized in slot 772437 fee 5000 compute 1201253
+P2 +25.627 | finalized in slot 772437 fee 5000 compute 1206464
+P2 +25.645 | finalized in slot 772437 fee 5000 compute 1086091
+P2 +25.655 | finalized in slot 772437 fee 5000 compute 1176938
+P2 +25.655 | the signers are shown after 1.0 seconds
+P1 +25.660 | finalized in slot 772437 fee 5000 compute 2662
+P1 +25.661 | the signers are shown after 0.8 seconds
+P1 +27.298 | sent 351ca3a255e60636eda590b39ca07187ce37dce003f4d1d54311874ddd0cc972 (2033 bytes)
+P2 +27.643 | from the round to finalized: 4.0 seconds
+P2 +27.658 | exit 0
+P1 +27.949 | finalized in slot 772448 fee 5000 compute 877539
+P1 +27.949 | from the round to finalized: 4.6 seconds
+P1 +27.961 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:33:04Z
+P2 +0.802 | waiting for the other person on port 7000
+P2 +2.582 | the other person is connected
+P1 +3.745 | round 35128073 does not open the tunnel
+P1 +4.678 | round 35128074 does not open the tunnel
+P1 +8.469 | round 35128075 does not open the tunnel
+P1 +11.536 | round 35128076 does not open the tunnel
+P1 +14.611 | round 35128077 opens the tunnel
+P2 +15.836 | round 35128077 opens the tunnel
+P2 +15.888 | person 2 draws account 2 (mayo2)
+P2 +15.990 | sent 6aa43de12612acf4b9f4d7aec551cd7fc6176992dc47c24a8db47b41a1082af8 (3225 bytes)
+P1 +16.271 | person 1 draws account 1 (xmss)
+P1 +16.373 | sent a0b4b48f4a3c2471a84e8240a83a4e1edf9992e471b5c78394374748544f8973 (331 bytes)
+P2 +16.619 | finalized in slot 772531 fee 5000 compute 965315
+P2 +16.784 | sent 34f3126b972fdffba1ec3fcb7c1883624cb2ea9c90a148373445683cc145e2a0 (297 bytes)
+P2 +16.791 | sent f476f8fc51259d64e0c318204ede49e6cd51903d72528108f32fa4a94b369a89 (297 bytes)
+P2 +16.802 | sent c7af2c99e2c5155a1abaf97025d5c6ea58f43a404e7a2a910b64d9e32c9398a1 (297 bytes)
+P2 +16.809 | sent 24bf847ce9622e3a97306ce13b97884e887a6d3dab344832861ed674a0942a0d (297 bytes)
+P2 +16.836 | sent b9e23319f36f825ac3cfa7ca14928c17e86bc4c262413cbf05203e24b5151f73 (297 bytes)
+P1 +17.019 | finalized in slot 772533 fee 5000 compute 2168
+P1 +17.020 | the signers are shown after 0.7 seconds
+P2 +17.432 | finalized in slot 772535 fee 5000 compute 1201253
+P2 +17.435 | finalized in slot 772535 fee 5000 compute 1206464
+P2 +17.436 | finalized in slot 772535 fee 5000 compute 1176938
+P2 +17.436 | finalized in slot 772535 fee 5000 compute 1213362
+P2 +17.479 | finalized in slot 772535 fee 5000 compute 1086091
+P2 +17.479 | the signers are shown after 1.6 seconds
+P1 +19.043 | sent 6574040e686f681c159fadb4595b0072dbcdb37937ffd1d928f81d05255e7a7f (2413 bytes)
+P2 +19.363 | from the round to finalized: 4.4 seconds
+P2 +19.379 | exit 0
+P1 +19.687 | finalized in slot 772546 fee 5000 compute 744988
+P1 +19.688 | from the round to finalized: 5.1 seconds
+P1 +19.699 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:33:22Z
+P2 +0.909 | waiting for the other person on port 7000
+P2 +2.682 | the other person is connected
+P1 +3.876 | round 35128079 opens the tunnel
+P2 +5.139 | round 35128079 opens the tunnel
+P2 +5.206 | person 2 draws account 0 (mldsa44)
+P2 +5.310 | sent 322af51b4f763024cf9909b9de0fadce43354b07e211d667c3ef6eb05fbde310 (1620 bytes)
+P1 +5.500 | person 1 draws account 2 (mldsa44)
+P1 +5.606 | sent ec36a14157eb531a70eb9e55eb91d934ffe82f7f5095889fb8d26d18fbc4ba3c (1620 bytes)
+P2 +5.963 | finalized in slot 772576 fee 5000 compute 1115313
+P2 +5.963 | the signers are shown after 0.8 seconds
+P1 +6.254 | finalized in slot 772578 fee 5000 compute 1115518
+P1 +6.254 | the signers are shown after 0.8 seconds
+P1 +7.377 | sent 75f2f9b7f8617204d17685d18e61c0b82ecee9695855e4287661ff73952f1e21 (5936 bytes)
+P2 +7.582 | from the round to finalized: 3.4 seconds
+P2 +7.590 | exit 0
+P1 +8.023 | finalized in slot 772586 fee 5000 compute 792467
+P1 +8.023 | from the round to finalized: 4.2 seconds
+P1 +8.032 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:33:30Z
+P2 +0.874 | waiting for the other person on port 7000
+P2 +2.551 | the other person is connected
+P1 +3.768 | round 35128082 does not open the tunnel
+P1 +6.134 | round 35128083 does not open the tunnel
+P1 +9.200 | round 35128084 does not open the tunnel
+P1 +12.276 | round 35128085 does not open the tunnel
+P1 +15.358 | round 35128086 does not open the tunnel
+P1 +18.442 | round 35128087 opens the tunnel
+P2 +19.691 | round 35128087 opens the tunnel
+P2 +19.826 | person 2 draws account 1 (xmss)
+P2 +19.996 | sent 4a831c792929f3638194875b0656a15ffaab8d35247d19be8640694d9778d754 (331 bytes)
+P1 +20.050 | person 1 draws account 2 (mayo2)
+P1 +20.156 | sent 438111df145277e02148dd6216df6ab5a6626bafe84faac317405e4e4e231edf (3225 bytes)
+P2 +20.640 | finalized in slot 772689 fee 5000 compute 2168
+P2 +20.641 | the signers are shown after 0.8 seconds
+P1 +20.802 | finalized in slot 772690 fee 5000 compute 965315
+P1 +20.978 | sent ae1f3db4066e3c737443d700833e332bf746ed32c1c04bc661b08602a22578ad (297 bytes)
+P1 +20.985 | sent a1ed4a6078831c752b1825772fd03ee59f409f6e6ed0c6950992b2b0addc8700 (297 bytes)
+P1 +20.999 | sent 42942acef7a523fae6be0e12b8c5047aa829b7bf184d7a00fb09d3ebcda5927f (297 bytes)
+P1 +21.006 | sent a1b9862f9d024fc3f151c9d547da0c224e44cd7686b861673ffa9e76a642ca57 (297 bytes)
+P1 +21.011 | sent ccd1dee7cb1d25c2a99e55ec0dcbda00dfab5c4ba2804f5052d271a45eb4e4a6 (297 bytes)
+P1 +21.611 | finalized in slot 772694 fee 5000 compute 1201253
+P1 +21.624 | finalized in slot 772694 fee 5000 compute 1206464
+P1 +21.643 | finalized in slot 772694 fee 5000 compute 1213362
+P1 +21.643 | finalized in slot 772694 fee 5000 compute 1086091
+P1 +21.646 | finalized in slot 772694 fee 5000 compute 1176938
+P1 +21.647 | the signers are shown after 1.6 seconds
+P1 +23.143 | sent 7a61881eb57786087e0b50bcbd92eb9847151687247cab9623132152d4a327d3 (2413 bytes)
+P1 +23.242 | finalized in slot 772704 fee 5000 compute 735160
+P1 +23.243 | from the round to finalized: 4.8 seconds
+P1 +23.256 | exit 0
+P2 +23.332 | from the round to finalized: 4.6 seconds
+P2 +23.344 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:33:51Z
+P2 +0.867 | waiting for the other person on port 7000
+P2 +2.607 | the other person is connected
+P1 +3.873 | round 35128089 does not open the tunnel
+P1 +4.850 | round 35128090 does not open the tunnel
+P1 +8.040 | round 35128091 opens the tunnel
+P2 +9.299 | round 35128091 opens the tunnel
+P2 +9.532 | person 2 draws account 3 (xmss)
+P2 +9.632 | sent 72c59ae6cdb46d261503fd14a0691c5fc7924f2e8419eda13e3bcf6873a3cbaf (331 bytes)
+P1 +9.659 | person 1 draws account 1 (mayo2)
+P1 +9.764 | sent 67f3ca774bff24d3a865ef05c474ce4367e2cdb7f23b72759158743bd1ad4090 (3225 bytes)
+P2 +10.280 | finalized in slot 772753 fee 5000 compute 2168
+P2 +10.281 | the signers are shown after 0.7 seconds
+P1 +10.414 | finalized in slot 772754 fee 5000 compute 965315
+P1 +10.604 | sent 2bf489446489d99195eb70ea9f3997645ffca7844b0b5322247d1ddf52a811de (297 bytes)
+P1 +10.606 | sent f771e17599c46a49efdd92421015b895f842d540100fb7f6996fa3e9264fb536 (297 bytes)
+P1 +10.612 | sent d7a173d5204df95ec4e0b7ae0ff3eda822deeeebf8cd8ec09cc1102c7461513c (297 bytes)
+P1 +10.633 | sent 3645b0e54f96d6a145db02e630eecbffb8f66dad907c234b86d9d3dc345a4132 (297 bytes)
+P1 +10.645 | sent 6cb11ce403f5a0a9ba21f8d8dda2e691b55476a62ff3bb1bf260f02d44da3453 (297 bytes)
+P1 +11.256 | finalized in slot 772758 fee 5000 compute 1213362
+P1 +11.257 | finalized in slot 772758 fee 5000 compute 1201253
+P1 +11.257 | finalized in slot 772758 fee 5000 compute 1206464
+P1 +11.293 | finalized in slot 772758 fee 5000 compute 1176938
+P1 +11.298 | finalized in slot 772758 fee 5000 compute 1086091
+P1 +11.298 | the signers are shown after 1.6 seconds
+P1 +12.580 | sent 78ad96ec8fa2355a0f75cf6816d6e76a0630dab039e581255de8a434f7a96358 (2413 bytes)
+P1 +13.254 | finalized in slot 772768 fee 5000 compute 741244
+P1 +13.254 | from the round to finalized: 5.2 seconds
+P1 +13.263 | exit 0
+P2 +13.309 | from the round to finalized: 5.0 seconds
+P2 +13.318 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:34:05Z
+P2 +0.811 | waiting for the other person on port 7000
+P2 +2.607 | the other person is connected
+P1 +3.779 | round 35128093 does not open the tunnel
+P1 +3.994 | round 35128094 does not open the tunnel
+P1 +7.060 | round 35128095 does not open the tunnel
+P1 +10.841 | round 35128096 does not open the tunnel
+P1 +13.913 | round 35128097 opens the tunnel
+P2 +15.143 | round 35128097 opens the tunnel
+P2 +15.276 | person 2 draws account 1 (xmss)
+P2 +15.385 | sent 82f243dfda07550a7d568fae8b8cd545a92ede2bc25a5d8b428d0f8d6bca19dc (331 bytes)
+P1 +15.580 | person 1 draws account 3 (falcon512)
+P1 +15.695 | sent 19046db50ca5e75624a13140865d0e50c8345231595bfc48f54f9277f8fc9b7e (1310 bytes)
+P2 +16.047 | finalized in slot 772848 fee 5000 compute 2168
+P2 +16.048 | the signers are shown after 0.8 seconds
+P1 +16.361 | finalized in slot 772850 fee 5000 compute 2662
+P1 +16.361 | the signers are shown after 0.8 seconds
+P1 +17.359 | sent 99043ed66536453c279d8dfe51126c58a7be4ac90dbca7859f8af668bc34f08d (2872 bytes)
+P2 +17.554 | from the round to finalized: 3.3 seconds
+P2 +17.566 | exit 0
+P1 +18.025 | finalized in slot 772858 fee 5000 compute 477009
+P1 +18.026 | from the round to finalized: 4.1 seconds
+P1 +18.035 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:34:21Z
+P2 +0.676 | waiting for the other person on port 7000
+P2 +2.394 | the other person is connected
+P1 +3.659 | round 35128099 does not open the tunnel
+P1 +5.379 | round 35128100 does not open the tunnel
+P1 +8.578 | round 35128101 does not open the tunnel
+P1 +11.776 | round 35128102 does not open the tunnel
+P1 +14.968 | round 35128103 does not open the tunnel
+P1 +18.161 | round 35128104 does not open the tunnel
+P1 +21.353 | round 35128105 does not open the tunnel
+P1 +24.547 | round 35128106 opens the tunnel
+P2 +25.810 | round 35128106 opens the tunnel
+P2 +25.940 | person 2 draws account 3 (mldsa44)
+P2 +26.035 | sent 15ab5839ce3c4864eb5eb9aacc6029387f9a60cb999d16a1541fe9b77cb8d10f (1620 bytes)
+P1 +26.253 | person 1 draws account 3 (mayo2)
+P1 +26.363 | sent 02c3263c4b753c2459085c9823ea1dcd3eb56d1b062fbb6abf72ca6552425da1 (3225 bytes)
+P2 +26.665 | finalized in slot 772990 fee 5000 compute 1115369
+P2 +26.666 | the signers are shown after 0.7 seconds
+P1 +27.008 | finalized in slot 772991 fee 5000 compute 965315
+P1 +27.204 | sent b7629f6820894ca4cf87a8c4bd85a8747b5884d04a2a30a162231d9ef99a67a7 (297 bytes)
+P1 +27.210 | sent b7cafc1f921d1b65d2ffde69d8dcaee432ab8933afcb07153c88b5885b4f7de8 (297 bytes)
+P1 +27.212 | sent 3a4ff825a01f601d7ae521f33a39097f21729a7276d0e0921fc62d3a8bfe44bf (297 bytes)
+P1 +27.220 | sent 6ba6b3fe8f2baae9c00f933c02946a18b1015e43a1b1b518cedde0a2c75e772b (297 bytes)
+P1 +27.248 | sent df8fdd890200a6af1f0608581a33517d291ed3703f9889b3c5dc23fccc5142bc (297 bytes)
+P1 +27.845 | finalized in slot 772995 fee 5000 compute 1206464
+P1 +27.847 | finalized in slot 772995 fee 5000 compute 1201253
+P1 +27.856 | finalized in slot 772995 fee 5000 compute 1176938
+P1 +27.858 | finalized in slot 772995 fee 5000 compute 1213362
+P1 +27.891 | finalized in slot 772996 fee 5000 compute 1086091
+P1 +27.891 | the signers are shown after 1.6 seconds
+P1 +29.159 | sent df7fa044a60cb927fd721c6edff333c010e3ae203d193eaf84412b2d66d59706 (3787 bytes)
+P2 +29.324 | from the round to finalized: 4.5 seconds
+P2 +29.335 | exit 0
+P1 +29.801 | finalized in slot 773005 fee 5000 compute 960550
+P1 +29.802 | from the round to finalized: 5.3 seconds
+P1 +29.813 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:34:49Z
+P2 +0.769 | waiting for the other person on port 7000
+P2 +2.567 | the other person is connected
+P1 +3.733 | round 35128108 does not open the tunnel
+P1 +3.954 | round 35128109 does not open the tunnel
+P1 +7.035 | round 35128110 does not open the tunnel
+P1 +10.839 | round 35128111 opens the tunnel
+P2 +12.090 | round 35128111 opens the tunnel
+P2 +12.157 | person 2 draws account 2 (falcon512)
+P2 +12.348 | sent c6273afeba48cc7ce678722fc844cef8c3c3f62fee4afb72aed074b9654f00cb (1310 bytes)
+P1 +12.469 | person 1 draws account 0 (falcon512)
+P1 +12.593 | sent b538db1a2976d1c900758b18465480ef588053953c2ef810614f4e2a2ef3e653 (1310 bytes)
+P2 +13.019 | finalized in slot 773070 fee 5000 compute 2662
+P2 +13.019 | the signers are shown after 0.9 seconds
+P1 +13.275 | finalized in slot 773071 fee 5000 compute 2662
+P1 +13.276 | the signers are shown after 0.8 seconds
+P1 +14.390 | sent 23c7047453f846e697c25eff41a1dcd5285c91213e292f80e1f705fe4273072c (2460 bytes)
+P2 +14.575 | from the round to finalized: 3.4 seconds
+P2 +14.590 | exit 0
+P1 +15.073 | finalized in slot 773080 fee 5000 compute 612565
+P1 +15.073 | from the round to finalized: 4.2 seconds
+P1 +15.082 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:35:04Z
+P2 +0.781 | waiting for the other person on port 7000
+P2 +2.497 | the other person is connected
+P1 +3.666 | round 35128113 does not open the tunnel
+P1 +5.313 | round 35128114 does not open the tunnel
+P1 +8.383 | round 35128115 does not open the tunnel
+P1 +11.448 | round 35128116 does not open the tunnel
+P1 +14.579 | round 35128117 does not open the tunnel
+P1 +17.685 | round 35128118 does not open the tunnel
+P1 +20.774 | round 35128119 does not open the tunnel
+P1 +24.578 | round 35128120 does not open the tunnel
+P1 +27.671 | round 35128121 opens the tunnel
+P2 +28.903 | round 35128121 opens the tunnel
+P2 +28.962 | person 2 draws account 1 (mldsa44)
+P2 +29.084 | sent f94f48bb2ec31e7cf8318e159d75a900c4014574020ce64a7f4052928e72bb6c (1620 bytes)
+P1 +29.270 | person 1 draws account 2 (mldsa44)
+P1 +29.379 | sent a338ed626717ff34be00c103b07b4a1669918c266ad89bfccbe7e15f4b481417 (1620 bytes)
+P2 +29.739 | finalized in slot 773227 fee 5000 compute 1115248
+P2 +29.739 | the signers are shown after 0.8 seconds
+P1 +30.032 | finalized in slot 773228 fee 5000 compute 1115374
+P1 +30.033 | the signers are shown after 0.8 seconds
+P1 +31.161 | sent 96b84d1e38e205fcb3c253708f49a8bc2cbc860f394063151acb6db7c8ae2807 (5968 bytes)
+P2 +31.352 | from the round to finalized: 3.4 seconds
+P2 +31.364 | exit 0
+P1 +31.822 | finalized in slot 773237 fee 5000 compute 793943
+P1 +31.822 | from the round to finalized: 4.2 seconds
+P1 +31.836 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:35:34Z
+P2 +0.773 | waiting for the other person on port 7000
+P2 +2.424 | the other person is connected
+P1 +3.597 | round 35128123 does not open the tunnel
+P1 +5.257 | round 35128124 does not open the tunnel
+P1 +8.354 | round 35128125 does not open the tunnel
+P1 +11.437 | round 35128126 does not open the tunnel
+P1 +14.538 | round 35128127 does not open the tunnel
+P1 +17.624 | round 35128128 does not open the tunnel
+P1 +21.438 | round 35128129 does not open the tunnel
+P1 +24.536 | round 35128130 does not open the tunnel
+P1 +27.652 | round 35128131 does not open the tunnel
+P1 +30.755 | round 35128132 does not open the tunnel
+P1 +33.866 | round 35128133 does not open the tunnel
+P1 +36.967 | round 35128134 opens the tunnel
+P2 +38.379 | round 35128134 opens the tunnel
+P2 +38.434 | person 2 draws account 1 (falcon512)
+P2 +38.546 | sent a28cb98cee3309cf589ea630947b77844e1366a76d60b1a21a2bf293e64fca6f (1310 bytes)
+P2 +38.646 | finalized in slot 773430 fee 5000 compute 2662
+P2 +38.646 | the signers are shown after 0.2 seconds
+P1 +38.825 | person 1 draws account 2 (mayo2)
+P1 +38.921 | sent 78dcc5d8710c41c8bcf6dfbc69fcfc0fde7328e1a861bb3a70af88ad22776e96 (3225 bytes)
+P1 +39.554 | finalized in slot 773432 fee 5000 compute 965315
+P1 +39.719 | sent fdcdf1830410b8d47e222ba196e5a500a0f2169623d66aef9830499cf5138056 (297 bytes)
+P1 +39.732 | sent 78d023707c02665fba41393c3c2b6bc76d91102dcc9b1c5df426605cbc326aff (297 bytes)
+P1 +39.734 | sent 54f7a467347fd2bd7d63d40b9a6e8839ed71832b54a0e8f339003cebf5611672 (297 bytes)
+P1 +39.738 | sent 57d476cb6e11c3cf1958ddc6f3c6af226a7e4c9909578255f886950c5378c230 (297 bytes)
+P1 +39.746 | sent 9183d7c4c84427e8b4e28a7366ad328fb17f0c468e4c94ee197777b5eb00feca (297 bytes)
+P1 +40.356 | finalized in slot 773436 fee 5000 compute 1201253
+P1 +40.364 | finalized in slot 773436 fee 5000 compute 1176938
+P1 +40.366 | finalized in slot 773436 fee 5000 compute 1206464
+P1 +40.376 | finalized in slot 773436 fee 5000 compute 1213362
+P1 +40.388 | finalized in slot 773436 fee 5000 compute 1086091
+P1 +40.388 | the signers are shown after 1.6 seconds
+P1 +41.949 | sent b9417260918cb3d234b68f0f2752a7af1c6b783ac7289e590cd7d27c6ee203ad (2033 bytes)
+P2 +42.141 | from the round to finalized: 4.9 seconds
+P2 +42.153 | exit 0
+P1 +42.598 | finalized in slot 773447 fee 5000 compute 868557
+P1 +42.598 | from the round to finalized: 5.6 seconds
+P1 +42.610 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:36:12Z
+P2 +0.770 | waiting for the other person on port 7000
+P2 +2.503 | the other person is connected
+P1 +3.768 | round 35128136 does not open the tunnel
+P1 +4.012 | round 35128137 does not open the tunnel
+P1 +7.199 | round 35128138 does not open the tunnel
+P1 +10.388 | round 35128139 does not open the tunnel
+P1 +13.585 | round 35128140 does not open the tunnel
+P1 +16.787 | round 35128141 does not open the tunnel
+P1 +19.992 | round 35128142 opens the tunnel
+P2 +21.222 | round 35128142 opens the tunnel
+P2 +21.355 | person 2 draws account 3 (mldsa44)
+P2 +21.468 | sent b48454f516255a25f0d51985baf2a03acad84045bf1988388a2fa95d6dc93bef (1620 bytes)
+P1 +21.654 | person 1 draws account 3 (falcon512)
+P1 +21.756 | sent 5a87cabb64cd942f80b08cb594f5546d2a12abc4ea89469e8ef2129653bffc7b (1310 bytes)
+P2 +22.114 | finalized in slot 773557 fee 5000 compute 1116056
+P2 +22.115 | the signers are shown after 0.8 seconds
+P1 +22.406 | finalized in slot 773558 fee 5000 compute 2662
+P1 +22.407 | the signers are shown after 0.8 seconds
+P1 +23.525 | sent f7d26436b3a16632def7b8ef0a4993c8681e1ec8565dccce4bc6cfa6afb67015 (4214 bytes)
+P2 +23.755 | from the round to finalized: 3.5 seconds
+P2 +23.765 | exit 0
+P1 +24.178 | finalized in slot 773567 fee 5000 compute 697798
+P1 +24.178 | from the round to finalized: 4.2 seconds
+P1 +24.189 | exit 0
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.3:7000 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T08:36:37Z
+P2 +0.799 | waiting for the other person on port 7000
+P2 +2.516 | the other person is connected
+P1 +3.694 | round 35128144 does not open the tunnel
+P1 +5.347 | round 35128145 does not open the tunnel
+P1 +8.431 | round 35128146 does not open the tunnel
+P1 +12.243 | round 35128147 does not open the tunnel
+P1 +15.325 | round 35128148 does not open the tunnel
+P1 +18.418 | round 35128149 opens the tunnel
+P2 +19.672 | round 35128149 opens the tunnel
+P2 +19.730 | person 2 draws account 1 (falcon512)
+P2 +19.841 | sent 0d819a80579b6bb8eb4ba878f298b3bc2a8c8bbbd3c2005dc7893b1c0d8a8568 (1310 bytes)
+P1 +20.032 | person 1 draws account 2 (mldsa44)
+P1 +20.152 | sent 5c75896b47a945ab3efe0e44e72a8893b6586d2c6c1336043456f4ee41d34ffe (1620 bytes)
+P2 +20.490 | finalized in slot 773668 fee 5000 compute 2662
+P2 +20.490 | the signers are shown after 0.8 seconds
+P1 +20.803 | finalized in slot 773670 fee 5000 compute 1115345
+P1 +20.804 | the signers are shown after 0.8 seconds
+P1 +21.905 | sent f021a3c7c1686170ca5b3c834ca7a58462bfc4a1a91ebc278b1c0ff3aa2d690e (4182 bytes)
+P2 +22.098 | from the round to finalized: 3.4 seconds
+P2 +22.110 | exit 0
+P1 +22.556 | finalized in slot 773678 fee 5000 compute 707168
+P1 +22.556 | from the round to finalized: 4.1 seconds
+P1 +22.569 | exit 0

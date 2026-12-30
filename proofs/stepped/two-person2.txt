@@ -1,0 +1,18 @@
+== vt tunnel moment 1000000 --people 2 --as 2 --to <payer 2> 2026-12-27T06:20:07Z
+round 35183014 does not open the tunnel
+round 35183015 does not open the tunnel
+round 35183016 does not open the tunnel
+round 35183017 does not open the tunnel
+round 35183018 does not open the tunnel
+round 35183019 does not open the tunnel
+round 35183020 opens for person 2
+person 2 draws account 0 (mldsa44)
+sent 55daf71c8c7e870d06342563b24a5d06e173b6810e601f682429d93f02d20173 (1620 bytes)
+finalized in slot 1639828 fee 5000 compute 1115323
+the signers are shown after 0.7 seconds
+sent 9602903b665794fe84bf11d6c8d0f2505d951c62b2fe35bcfef5db00f217fc21 (3419 bytes)
+finalized in slot 1639833 fee 5000 compute 530073
+step 1 of 3 landed
+step 2 of 3 landed
+step 3 of 3 landed
+exit 0 2026-12-27T06:20:40Z

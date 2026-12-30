@@ -1,0 +1,126 @@
+== vt tunnel manual 1500000 --people 2 --person1 xmss 2026-12-25T16:48:55Z
++1.413 | sent 282c75ea27d68224798f5564a7f46659403c719f7bc96eda45820c761528c9c1 (331 bytes)
++1.441 | sent 90abac97c85a733d1ba916b1bb9ad45065a3875764f36c78b91f82c8c7c072f0 (3225 bytes)
++1.500 | finalized in slot 928989 fee 5000 compute 2168
++2.080 | finalized in slot 928990 fee 5000 compute 965315
++2.182 | sent 75fe04fa069f7b0d5a6e1bf1c5167a05166f3b5f95ce58e476a64488c84cd9c3 (297 bytes)
++2.188 | sent bb3e66d5110a521062dd314de3b4e902983576f6d613e8000c9ee351ee32d485 (297 bytes)
++2.189 | sent 4124d5afaa0c0cfb1436e8089f53d57a592c5b7e12fd975ce927cd15883eaed0 (297 bytes)
++2.217 | sent 4c82d04ffa08beb5eb05ec128e98c5a4d7b55923a29bca6b66bea9365509b6d6 (297 bytes)
++2.237 | sent 5753a91d8576dd4b6d608b4ecbfe9a5bdb26c3037638f47c38b697f771250de8 (297 bytes)
++2.334 | finalized in slot 928993 fee 5000 compute 1086091
++2.837 | finalized in slot 928993 fee 5000 compute 1201253
++2.841 | finalized in slot 928993 fee 5000 compute 1206464
++2.851 | finalized in slot 928993 fee 5000 compute 1213362
++2.859 | finalized in slot 928993 fee 5000 compute 1176938
++2.860 | the signers are shown after 1.7 seconds
++2.955 | the transaction did not land: An account's data contents was invalid
++3.479 | sent 523aef7286f24578f2d3d7f4ff6c6dba19d924929dcb1f47e1ba0b6c14b48ff8 (1462 bytes)
++4.131 | finalized in slot 928999 fee 5000 compute 40981
++4.132 | 46mGbgk7oP9gC77AGeW6maztAn31L8BN2Kfz9kWUKLCm moved to a new key, the key that was shown signs for nothing more
++4.577 | sent 06f6fe51c9e2ddcdca9aa4d5293d1c20c69e41f2294c5f37551bf05d20d35b5b (655 bytes)
++5.227 | finalized in slot 929005 fee 5000 compute 430521
++5.228 | 6MmcqELtSCUMTc8Ug4QWSsq7R3HUMLwKuW7LXGuxaXkY moved to a new key, the key that was shown signs for nothing more
++5.228 | error: An account's data contents was invalid
+exit 1
+== vt tunnel manual 1500000 --people 2 --person1 xmss 2026-12-25T16:49:00Z
++1.390 | sent 2826943414e79c5f582423ab783b6246bfd76940bee4f32c84f6fb61b4f35a58 (331 bytes)
++1.423 | sent 4dc88e3f07dfc717fba161adf295486326ab79259e65b8f4b63753e4771a7a24 (3225 bytes)
++2.038 | finalized in slot 929014 fee 5000 compute 2168
++2.081 | finalized in slot 929015 fee 5000 compute 965315
++2.190 | sent 0df920b540a36498cd815980d40b60c0a8480783004bd1ff2d4cc9b8d7653cd2 (297 bytes)
++2.191 | sent 65ebf23ba1e3e1649a4abc4b9f78ff8adf54fc9b68aa32caf1b54209bb7a64e7 (297 bytes)
++2.192 | sent 97548d8bc81375e841427edee23435a7009b6e9e552b195d59876855f4a15846 (297 bytes)
++2.223 | sent 495019636d467eb37de432f2925390a1d07e6038bcaaa48296fe0247ca763f34 (297 bytes)
++2.257 | sent b940021a13ef183541e0a1428fad94a38bbf79e2021c15c18017ab2bc0e8a9ad (297 bytes)
++2.359 | finalized in slot 929018 fee 5000 compute 1086091
++2.863 | finalized in slot 929018 fee 5000 compute 1213362
++2.864 | finalized in slot 929018 fee 5000 compute 1176938
++2.864 | finalized in slot 929018 fee 5000 compute 1206464
++2.865 | finalized in slot 929018 fee 5000 compute 1201253
++2.866 | the signers are shown after 1.6 seconds
++2.970 | the transaction did not land: An account's data contents was invalid
++3.324 | sent 1c235611af3799eed2b3db7e5370c38aa6751a6321947e762ca13f33076512ec (1494 bytes)
++3.986 | finalized in slot 929024 fee 5000 compute 40981
++3.987 | 46mGbgk7oP9gC77AGeW6maztAn31L8BN2Kfz9kWUKLCm moved to a new key, the key that was shown signs for nothing more
++4.473 | sent 97e30b6b3c01815e07d6ec9f8a59b25ae1381ebc801fc0812cabedeaf45104f2 (687 bytes)
++5.129 | finalized in slot 929029 fee 5000 compute 427836
++5.130 | 6MmcqELtSCUMTc8Ug4QWSsq7R3HUMLwKuW7LXGuxaXkY moved to a new key, the key that was shown signs for nothing more
++5.130 | error: An account's data contents was invalid
+exit 1
+== vt tunnel manual 1500000 --people 2 --person1 mldsa44 2026-12-25T16:49:05Z
++1.212 | sent 21a5b6d23ff756b8c6dfe1b69b98d7109c93f4534b8ef83125fb377912032945 (1620 bytes)
++1.226 | sent 381a0af1d9dbbfe1e98a7a60629aed0b273616cd64c0072276a4e44f533abf4e (1620 bytes)
++1.857 | finalized in slot 929038 fee 5000 compute 1115317
++1.861 | finalized in slot 929038 fee 5000 compute 1115254
++1.862 | the signers are shown after 0.8 seconds
++1.993 | the transaction did not land: An account's data contents was invalid
++2.220 | sent 41b4992434f8e20cc0bc332019a0a354846659d4b219e0048b078a629a14979a (2868 bytes)
++2.853 | finalized in slot 929043 fee 5000 compute 263231
++2.853 | 46mGbgk7oP9gC77AGeW6maztAn31L8BN2Kfz9kWUKLCm moved to a new key, the key that was shown signs for nothing more
++3.118 | sent 3b6b46d7b98de7f44a473a12d667bd9627155ea662fc89e231f6469796581364 (2836 bytes)
++3.750 | finalized in slot 929047 fee 5000 compute 263003
++3.750 | 6MmcqELtSCUMTc8Ug4QWSsq7R3HUMLwKuW7LXGuxaXkY moved to a new key, the key that was shown signs for nothing more
++3.751 | error: An account's data contents was invalid
+exit 1
+== vt tunnel manual 1500000 --people 2 --person1 mayo2 2026-12-25T16:49:09Z
++1.139 | sent c1bd34175ec617f19a34e769bc7c3f04009a2fbd9c36b1aa4270f9892c56c273 (3225 bytes)
++1.146 | sent 42d8ebb073e54fd81c5655a79de27c118ea9f6a8915e7ac6dfced05df2564616 (1620 bytes)
++1.773 | finalized in slot 929056 fee 5000 compute 965315
++1.780 | finalized in slot 929056 fee 5000 compute 1115258
++1.878 | sent f8ff2dae1dde02edb5e5f729d19c76489ef276c3f5b25eed364ebcfa7202ff59 (297 bytes)
++1.914 | sent 1bb2702a3fd9a3b110748ada7f76c40c8ad88e8e5e8bd79429de25b0d54cefdd (297 bytes)
++1.923 | sent d22b180b2cbae3f14e72aa8c7630529aa58e06a472378d0f63ca9a420b98267d (297 bytes)
++1.932 | sent 5dd219081d4ade9a6dce0000e5bec2a73d233f03ac18170eaaca0b7d9fa1fa12 (297 bytes)
++1.932 | sent 5060a8f7456f8e1746ffab445d848e13da646ff30b33d15bddf8eb100b240ad2 (297 bytes)
++2.000 | finalized in slot 929059 fee 5000 compute 1201253
++2.557 | finalized in slot 929060 fee 5000 compute 1206464
++2.572 | finalized in slot 929060 fee 5000 compute 1213362
++2.575 | finalized in slot 929060 fee 5000 compute 1176938
++2.576 | finalized in slot 929060 fee 5000 compute 1086091
++2.576 | the signers are shown after 1.6 seconds
++2.819 | the transaction did not land: An account's data contents was invalid
++3.119 | sent d8fac6cfd71c72f47a4c9a825122e6de50747440f732f59a229e78eb4ef85923 (655 bytes)
++3.215 | finalized in slot 929065 fee 5000 compute 433060
++3.216 | 46mGbgk7oP9gC77AGeW6maztAn31L8BN2Kfz9kWUKLCm moved to a new key, the key that was shown signs for nothing more
++3.462 | sent ce1cc55101829fb00566424ac8f8e01591cdbad81ff687fb3c8f9a0ae3cc9e02 (2836 bytes)
++4.110 | finalized in slot 929067 fee 5000 compute 263167
++4.111 | 6MmcqELtSCUMTc8Ug4QWSsq7R3HUMLwKuW7LXGuxaXkY moved to a new key, the key that was shown signs for nothing more
++4.111 | error: An account's data contents was invalid
+exit 1
+== vt tunnel manual 1500000 --people 2 --person1 mayo2 2026-12-25T16:49:10Z
++1.369 | sent 675db0639cbd862516657bf9cd055820f210902e1bd2b5034ec1cd7393265401 (3225 bytes)
++1.399 | sent 128c2bb591c58c90cd964d32715de5a2c5c77281315f804bceebecf9de9e26fb (1620 bytes)
++2.025 | finalized in slot 929077 fee 5000 compute 965315
++2.044 | finalized in slot 929077 fee 5000 compute 1115326
++2.146 | sent 12fcc15bdbd78cb90c7c963b1dfac433e0f86c3f878962bb8a32fb46f3c5a76f (297 bytes)
++2.182 | sent fcc5f9a57e93463309d96aad8d61cdf8f29940e0b872e448c3d8de55c2f7e80b (297 bytes)
++2.198 | sent 7f071c2f0e9611135045bf730f705563d4fac46973a3460832f97df0a6ec68e6 (297 bytes)
++2.203 | sent 9b0119a17349d4f101ab7334f5dfe2f7b594f6858dc8ce3606b55b358dcab021 (297 bytes)
++2.210 | sent a750f43e9858ed90d2b98585e3f8a08da082df2255f3eb2b84cd601628a2ed97 (297 bytes)
++2.806 | finalized in slot 929081 fee 5000 compute 1201253
++2.846 | finalized in slot 929081 fee 5000 compute 1086091
++2.847 | finalized in slot 929081 fee 5000 compute 1213362
++2.849 | finalized in slot 929081 fee 5000 compute 1206464
++2.866 | finalized in slot 929081 fee 5000 compute 1176938
++2.867 | the signers are shown after 1.7 seconds
++3.118 | the transaction did not land: An account's data contents was invalid
++3.425 | sent 01978f932ba9b0d2a99837fb60f2df366b2cc4a90312e1dc7426e4cda5eff06b (687 bytes)
++4.076 | finalized in slot 929087 fee 5000 compute 433958
++4.076 | 46mGbgk7oP9gC77AGeW6maztAn31L8BN2Kfz9kWUKLCm moved to a new key, the key that was shown signs for nothing more
++4.332 | sent 04804b7ae73c1c9e70e37a31f104b292b1aa38c553c6be2b1c815bdec94e7001 (2836 bytes)
++4.984 | finalized in slot 929091 fee 5000 compute 263068
++4.985 | 6MmcqELtSCUMTc8Ug4QWSsq7R3HUMLwKuW7LXGuxaXkY moved to a new key, the key that was shown signs for nothing more
++4.985 | error: An account's data contents was invalid
+exit 1
+== vt tunnel manual 1500000 --people 2 --person1 falcon512 2026-12-25T16:49:15Z
++1.351 | sent a49e655a1d549c21d9f35d4f5c74ba3b796433828ea8e67e12607c29eaba5239 (1310 bytes)
++1.361 | sent d3a533eda754294cac52319c99fec67ddad527efa8a34c46cab679938e2099f4 (319 bytes)
++1.373 | sent 219773bb6eceb5d84b248154694d8e9da4af1267a5cc43303de88e7dcd5c6028 (1620 bytes)
++1.994 | finalized in slot 929101 fee 5000 compute 2662
++2.017 | finalized in slot 929101 fee 5000 compute 1115366
++2.020 | finalized in slot 929101 fee 5000 compute 2158
++2.020 | the signers are shown after 1.0 seconds
++2.453 | sent 13b69039c7823e9acf7b9a8f6c51f9847882a9ab0c3ac332964d164ad6788e2e (3942 bytes)
++3.114 | finalized in slot 929106 fee 5000 compute 451235
+exit 0

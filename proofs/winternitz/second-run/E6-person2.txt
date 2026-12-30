@@ -1,0 +1,5 @@
+== vt tunnel manual 4000000 --people 2 --person2 falcon512 --as 2 --listen 47011 --to <payer 2> 2026-12-27T04:07:22Z
+waiting for the other person on port 47011
+the other person is connected
+the signers are shown after 0.0 seconds
+exit 0 2026-12-27T04:07:25Z

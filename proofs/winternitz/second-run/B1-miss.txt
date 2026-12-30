@@ -1,0 +1,14 @@
+== vt tunnel recover --people 2 --person1 mldsa44 --person2 mldsa44 2026-12-27T04:04:59Z
+the new key 4 is 2phEfj3NzhEjsBwZZPcztgnh3hbw6mG2Vv8satnB3GTF
+-- the driver typed the first 8 characters of the new key 4 2026-12-27T04:04:59Z
+type its first 8 characters to go on:
+sent 197c3df95478cf36a491ba2edbfee33a41de80cab423327c2234e1f2b95a6e41 (318 bytes)
+sent 122435c6a53a17331e24e89502191c5202beb1b8e3a6cf65133f29412bc5ef53 (1620 bytes)
+sent 225eab5b18261d78cc02e6a72a3b8369bfaa182b8f647e536fbb0ff08529c17b (1620 bytes)
+finalized in slot 1597090 fee 5000 compute 1126218
+finalized in slot 1597090 fee 5000 compute 1123274
+finalized in slot 1597090 fee 5000 compute 7988
+the signers are shown after 1.3 seconds
+the transaction did not land: a Winternitz key signs only once, so run the same command again to send the same signed transaction
+error: RPC response error -32002: held back by the local test tool, not sent; 
+exit 1 2026-12-27T04:05:06Z

@@ -1,0 +1,9 @@
+== vt tunnel recover --people 2 --person1 mldsa44 --person2 mldsa44 2026-12-27T04:05:06Z
+the new key 4 is 2phEfj3NzhEjsBwZZPcztgnh3hbw6mG2Vv8satnB3GTF
+-- the driver typed the first 8 characters of the new key 4 2026-12-27T04:05:07Z
+type its first 8 characters to go on:
+the signers are shown after 0.0 seconds
+sent fe12976f0971042391b115c38478dc4a6fdd94dac9d26d827d073646ee22fc69 (6530 bytes)
+finalized in slot 1597110 fee 5000 compute 568312
+key 4 is now 2phEfj3NzhEjsBwZZPcztgnh3hbw6mG2Vv8satnB3GTF
+exit 0 2026-12-27T04:05:09Z

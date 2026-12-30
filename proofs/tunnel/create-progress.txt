@@ -1,0 +1,10 @@
+2026-12-25T17:05:46Z phase fresh starts
+2026-12-25T17:05:47Z tunnel of 2 created: Gd1cs5c5uSXrVKfUZPyp3M5dyUFRNqjPhzjMxBPooG3g
+2026-12-25T17:05:48Z tunnel of 2 funded with 5000000 lamports
+2026-12-25T17:05:50Z tunnel of 2, first manual transaction with xmss+xmss: exit 0
+2026-12-25T17:08:48Z tunnel of 2, first moment drew mldsa44+mldsa44: exit 0
+2026-12-25T17:08:50Z tunnel of 1 created: 7Gpp9iqVzCh91uzgtyVMKMSSy3UkwPrqxaMkXYrGZBf2
+2026-12-25T17:08:50Z tunnel of 1 funded with 5000000 lamports
+2026-12-25T17:08:53Z tunnel of 1, first manual transaction with xmss: exit 0
+2026-12-25T17:12:00Z tunnel of 1, first moment drew falcon512: exit 0
+2026-12-25T17:12:00Z phase fresh done

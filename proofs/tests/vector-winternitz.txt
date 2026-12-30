@@ -1,0 +1,40 @@
+== the test suite of vendor/blueshift/vector-winternitz: cargo test --release --offline -p vector-winternitz-program -j 2, start 2026-12-27T05:48:11Z
+== the program files the tests load, with their SHA-256:
+c0e49f3ba65698254f622e3bfb5dcf23af2a1f44ff5f8d2d5c887685af9113f7  vendor/blueshift/vector-winternitz/target/deploy/vector_winternitz_program.so
+ce010de91ede3485e05ce00bbbff18b37431837f2e1cc1859aa6c053bc87d36d  vendor/blueshift/vector/crates/testing/vector.so
+== the run, without the lines of the compiler:
+     Running unittests src/lib.rs (<target>/release/deps/vector_winternitz_program-e1793e54de07e34f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/verify.rs (<target>/release/deps/verify-be79ca5194307558)
+
+running 17 tests
+test a_copied_verify_hands_nothing_over ... ok
+test initialize ... ok
+test a_key_signs_once ... ok
+test advance_empty ... ok
+test the_idl_is_the_verify_the_sdk_builds ... ok
+test refusals ... ok
+test close_via_advance ... ok
+test advance_round_trips_spl_mint_authority ... ok
+test rotating_back_to_an_old_key_is_accepted_and_the_signer_must_prevent_it ... ok
+test the_typescript_sdk_builds_what_this_one_does ... ok
+test verify_refuses_a_key_the_identity_does_not_commit_to ... ok
+test signature_binds_withdrawal ... ok
+test the_sdk_signers_spend_one_after_the_other ... ok
+test verify_refuses_updates_past_the_state ... ok
+test wrong_length_key_or_signature_is_refused ... ok
+test withdraw_via_advance ... ok
+test the_next_key_may_come_in_pieces ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+   Doc-tests vector_winternitz_program
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+== exit 0 end 2026-12-27T05:48:12Z

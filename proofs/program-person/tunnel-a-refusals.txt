@@ -1,0 +1,76 @@
+== vt tunnel moment 2000001 --people 2 2026-12-25T16:44:57Z
++2.469 | round 35137911 does not open the tunnel
++5.589 | round 35137912 does not open the tunnel
++8.696 | round 35137913 does not open the tunnel
++11.809 | round 35137914 does not open the tunnel
++15.657 | round 35137915 opens the tunnel
++15.815 | person 1 draws account 0 (xmss)
++15.863 | person 2 draws account 0 (program)
++15.971 | sent 778de350c7e3aa88b261fa51f25dd0b15251b1cd58c17074031c64679d9b5879 (331 bytes)
++16.066 | finalized in slot 927808 fee 5000 compute 2168
++16.067 | the signers are shown after 0.2 seconds
++16.314 | the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 log messages:
++16.314 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A invoke [1]
++16.314 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A consumed 1049 of 1400000 compute units
++16.314 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A failed: custom program error: 0x1
++16.314 | 
++16.626 | sent ed90a0ad9c63d4e4f8616c2285dea379808e4ba8334ceb138b55891db57b9eaf (1494 bytes)
++16.722 | finalized in slot 927811 fee 5000 compute 40982
++16.722 | 46mGbgk7oP9gC77AGeW6maztAn31L8BN2Kfz9kWUKLCm moved to a new key, the key that was shown signs for nothing more
++16.722 | error: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 log messages:
++16.723 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A invoke [1]
++16.723 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A consumed 1049 of 1400000 compute units
++16.723 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A failed: custom program error: 0x1
++16.723 | 
+exit 1
+== vt tunnel manual 2000001 --people 2 --person1 mldsa44 2026-12-25T16:45:44Z
++1.461 | sent 92fed4d146bacd271890bf375b11e7272ccfe56c51734cce4dc2fd24a0119566 (1620 bytes)
++1.478 | sent 7c6b6a7a1324ffcaccf26c6da3f754fd81e02ede88f791cba69aac4b2e5fcc49 (319 bytes)
++1.501 | sent 2be49c9bb8b070417276fb990a4cd60692b22558fec4ebf3b0d2d8a9b27ade3e (331 bytes)
++2.125 | finalized in slot 927978 fee 5000 compute 2158
++2.135 | finalized in slot 927978 fee 5000 compute 1115286
++2.155 | finalized in slot 927978 fee 5000 compute 2168
++2.155 | the signers are shown after 1.0 seconds
++2.484 | the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 log messages:
++2.485 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A invoke [1]
++2.485 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A consumed 1232 of 1400000 compute units
++2.485 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A failed: custom program error: 0x1
++2.485 | 
++2.916 | sent 8371e0001699a749998d873189ab805b25a21dc0ab1e279a0d17007985e5ec9e (2868 bytes)
++3.553 | finalized in slot 927985 fee 5000 compute 263436
++3.554 | 46mGbgk7oP9gC77AGeW6maztAn31L8BN2Kfz9kWUKLCm moved to a new key, the key that was shown signs for nothing more
++3.891 | sent 97e3e85cc28ba56ea843abd1e9b407bbf066378112ebc0ca070491d25aa281e6 (1494 bytes)
++4.527 | finalized in slot 927990 fee 5000 compute 40982
++4.527 | 6MmcqELtSCUMTc8Ug4QWSsq7R3HUMLwKuW7LXGuxaXkY moved to a new key, the key that was shown signs for nothing more
++4.527 | error: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 log messages:
++4.528 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A invoke [1]
++4.528 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A consumed 1232 of 1400000 compute units
++4.528 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A failed: custom program error: 0x1
++4.528 | 
+exit 1
+== vt tunnel recover --people 2 --person1 xmss 2026-12-25T16:45:46Z
++0.237 | the new key 4 is 95ZsGpNgNnrKVCr7YbHMPGH3d4jqCyjKMwkSBJvon9AT
++0.238 | type its first 8 characters to go on:
+-- typed by the driver: 95ZsGpNg
++1.855 | sent da17b45838409996277416c6ba9cd9b330dd7930384dc76f46f7e3be9a768a0a (331 bytes)
++1.857 | sent 3e394ccdefcf4efd0cbeb689bcb9997f7f1b76e16201f45ca54e1612c821c562 (331 bytes)
++2.507 | finalized in slot 928002 fee 5000 compute 2168
++2.511 | finalized in slot 928002 fee 5000 compute 2168
++2.511 | the signers are shown after 1.0 seconds
++2.846 | the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 log messages:
++2.846 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A invoke [1]
++2.846 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A consumed 614 of 1400000 compute units
++2.847 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A failed: custom program error: 0x1
++2.847 | 
++3.387 | sent 443a47b80d834347c1162515c4a4346ed7823c3990c841dd1e49c226f9f58ea1 (1462 bytes)
++4.046 | finalized in slot 928009 fee 5000 compute 40974
++4.046 | 46mGbgk7oP9gC77AGeW6maztAn31L8BN2Kfz9kWUKLCm moved to a new key, the key that was shown signs for nothing more
++4.348 | sent 56f05c1702cf844c42a8872f9dd32d68bf888e4c0a87199d519d7a4e771351ee (1494 bytes)
++5.007 | finalized in slot 928014 fee 5000 compute 40974
++5.008 | 6VY21eGUMqJcaGJYbj5E1gmVhZzmKzHR5ZZ7o7HgeY6y moved to a new key, the key that was shown signs for nothing more
++5.008 | error: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 log messages:
++5.009 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A invoke [1]
++5.009 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A consumed 614 of 1400000 compute units
++5.009 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A failed: custom program error: 0x1
++5.009 | 
+exit 1

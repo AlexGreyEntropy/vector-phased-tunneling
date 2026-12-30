@@ -1,0 +1,6 @@
+2026-12-29T14:54:12Z three new key folders made (mode 700); person 1's policy.json: version 1, maxLamports 1000000, the only receiver <payer 2> (mode 600)
+2026-12-29T14:54:12Z payer 2 holds 45399515600 lamports at the start (finalized)
+2026-12-29T14:54:16Z create: exit 0
+2026-12-29T14:54:16Z fund: exit 0
+2026-12-29T14:54:55Z moment: exit 0
+2026-12-29T14:55:17Z read back 10 transactions, failing any check 0; payer 2 45399515600 -> 44540309280 (859206320 less), the transactions' changes add up to -859206320

@@ -1,0 +1,54 @@
+== the test suite of vendor/blueshift/vector-xmss: cargo test --release --locked --workspace --no-fail-fast -j 2, start 2026-12-25T20:18:20Z
+== the program files the tests load, with their SHA-256:
+e49c3362045e821ac80603cb446da9cf5a3e459be1d1080ab1ea971e39adb7cf  vendor/blueshift/vector-xmss/target/deploy/vector_xmss_program.so
+ce010de91ede3485e05ce00bbbff18b37431837f2e1cc1859aa6c053bc87d36d  vendor/blueshift/vector/crates/testing/vector.so
+== the run, without the lines of the compiler:
+     Running unittests src/lib.rs (<target>/release/deps/vector_xmss-a384005a53d68a68)
+
+running 1 test
+test test_id ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<target>/release/deps/vector_xmss_program-e4288de9db5d7266)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/verify.rs (<target>/release/deps/verify-c05655bddb211897)
+
+running 18 tests
+test a_copied_verify_uses_up_no_leaf ... ok
+test a_signature_at_another_leaf_is_refused_as_it_comes ... ok
+test close_via_advance ... ok
+test advance_empty ... ok
+test advance_round_trips_spl_mint_authority ... ok
+test refusals ... ok
+test initialize ... ok
+test the_typescript_sdk_builds_what_this_one_does ... ok
+test after_the_last_leaf_nothing_signs ... ok
+test skipped_leaves_may_sign_but_never_a_lower_one ... ok
+test signature_binds_withdrawal ... ok
+test the_idl_is_the_verify_the_sdk_builds ... ok
+test the_next_leaf_may_come_in_pieces ... ok
+test tampered_signature_fields_are_rejected_and_leave_the_accounts_unchanged ... ok
+test the_sdk_signers_spend_one_after_the_other ... ok
+test verify_refuses_updates_past_the_state ... ok
+test withdraw_via_advance ... ok
+test verify_refuses_another_key_another_next_or_length ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.47s
+
+   Doc-tests vector_xmss
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests vector_xmss_program
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+== exit 0 end 2026-12-25T20:18:21Z

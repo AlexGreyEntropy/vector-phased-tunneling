@@ -1,0 +1,56 @@
+== vt tunnel moment 1000000 --people 2 2026-12-28T00:30:51Z
+<keys>/stepped-2026-12-26/key4/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/key4/<file> is not encrypted
+round 35204830 does not open the tunnel
+round 35204831 opens for person 1
+person 1 draws account 2 (mldsa44)
+sent 00e554a87787951946c6b06ac25ca600c8ea6440c87d81e646b5db9e67a29bc8 (1620 bytes)
+finalized in slot 1984079 fee 5000 compute 1115377
+the signers are shown after 0.8 seconds
+sent 806008f296bbea08db2804f475846292951ecc739813cd472a9f676657b63a05 (3419 bytes)
+finalized in slot 1984084 fee 5000 compute 528309
+step 1 of 3 landed
+person 2 draws account 2 (falcon512)
+sent 732b28ebf7ccb30e2a8fad0cb54c2cdacd142948de8509cc5e9825ccf919e72d (1310 bytes)
+finalized in slot 1984089 fee 5000 compute 2662
+sent 29a15f8c7bdd9b44fde2fcc30601f77a0d34f8e532f8aab246145176f58ecd71 (1621 bytes)
+finalized in slot 1984105 fee 5000 compute 442258
+step 2 of 3 landed in slot 1984105, 1 slots after its window opened
+-- killed by the driver 2026-12-28T00:31:03Z
+exit -9 2026-12-28T00:31:03Z
+== vt tunnel finish 1000000 --people 2 2026-12-28T00:31:04Z
+the tunnel pays 1000000 lamports to <payer 2>
+type its first 8 characters to go on:
+-- the driver typed the first 8 characters back 2026-12-28T00:31:05Z
+<keys>/stepped-2026-12-26/key4/<file> is not encrypted
+<keys>/stepped-2026-12-26/key4/<file> is not encrypted
+sent 688b9531eae489232a13e168d77b0822abeac2644af69adfd8be7dff70e96b57 (3225 bytes)
+finalized in slot 1984118 fee 5000 compute 965315
+sent 17804e16e98b3816a9d1b56df471921df2a6045844b7d82b886004323458643c (297 bytes)
+sent 3b9c75b9b6e548383a753d20fb0c6b8c2a9b88afe710679e16888e8cb8fd314c (297 bytes)
+sent f42c462a418116affaba4b9d6cc8584e7a319b02c53903c8d43caedc5be49609 (297 bytes)
+sent edd6dabacabdac595b570c7c181ed19276abb54ba2de9299718b34a879de2298 (297 bytes)
+sent 0950af901f873bc16508f528b6c4c41f509822b0513ddc7c52ad0003bb68b875 (297 bytes)
+finalized in slot 1984122 fee 5000 compute 1176938
+finalized in slot 1984122 fee 5000 compute 1213362
+finalized in slot 1984122 fee 5000 compute 1201253
+finalized in slot 1984122 fee 5000 compute 1206464
+finalized in slot 1984122 fee 5000 compute 1086091
+the signers are shown after 1.8 seconds
+sent fc7f35c300fd3df0505a6a3321443bbebb2af1b1babadcf989ab5295fdfcedca (816 bytes)
+finalized in slot 1984127 fee 5000 compute 440558
+exit 0 2026-12-28T00:31:08Z

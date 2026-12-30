@@ -1,0 +1,17 @@
+start 2026-12-25T17:33:57Z
+live-program-account.txt eb3ccebaac5b409dfa96c71bd4e769985bd7fb72ac5f11a5dd987118dce2ecb2 slot 932866 version 2 no error fee 5000 bytes 319 compute 2158, shows 1 key(s)
+live-program-account.txt: 1 transactions
+live-tunnel-b.txt 938eed2e2234a9b3b2b2f3508ead97aed1beab4aad02f9a16cb46e373d7ab1f0 slot 932884 version 2 no error fee 5000 bytes 319 compute 2158, shows 1 key(s)
+live-tunnel-b.txt 12f7974698424b99759e0cb6f9beafc9cf2c8f88202991afeca7ed99af9d68a7 slot 932885 version 2 no error fee 5000 bytes 319 compute 2158, shows 1 key(s)
+live-tunnel-b.txt f57215a2fba3a569350040ff541eea0542e1d5a25fe9957e12c4141039554a5e slot 933270 version 2 no error fee 5000 bytes 1620 compute 1115325, shows 1 key(s)
+live-tunnel-b.txt 807dd513f1da58c4e0c68a66b4aaf27f54fd49b5a47958ded6d2ea1aa2a04c3b slot 933280 version 2 no error fee 5000 bytes 2868 compute 262842, one account moves
+live-tunnel-b.txt: 4 transactions
+live-tunnel-a.txt 45f96104a761a6032949a8697b152da92892f89fd15689754e30405328035737 slot 933807 version 2 no error fee 5000 bytes 1620 compute 1115383, shows 1 key(s)
+live-tunnel-a.txt a83775adb5af0d44995391908a0a62078907c59454fecdb9019ca28cfdb61ca8 slot 933813 version 2 no error fee 5000 bytes 2868 compute 263238, one account moves
+live-tunnel-a.txt 2d9421b7845e806a7ea568c14d74e21cf8e7ff81c2fff5db625a8eb5dbabeb2e slot 933817 version 2 no error fee 5000 bytes 331 compute 2168, shows 1 key(s)
+live-tunnel-a.txt a5ec111ba79ddc651a0b22c448b92d98ec5980d0ebe262144fab33b5145a75a8 slot 933821 version 2 no error fee 5000 bytes 331 compute 2168, shows 1 key(s)
+live-tunnel-a.txt 7634763810a8226b865c51acba43b851d84d45b2c1d8c10f2030dcd769748bb8 slot 933830 version 2 no error fee 5000 bytes 1462 compute 40980, one account moves
+live-tunnel-a.txt 2ef271724c50ca6674ee26311db1c1a91ae91adbd7a2ac6b192b148f82acf92d slot 933834 version 2 no error fee 5000 bytes 1494 compute 40982, one account moves
+live-tunnel-a.txt: 6 transactions
+transactions 11, failing any check 0; 7 show keys, 4 move one account; largest 2868 bytes (807dd513f1da58c4e0c68a66b4aaf27f54fd49b5a47958ded6d2ea1aa2a04c3b), costliest 1115383 compute units (45f96104a761a6032949a8697b152da92892f89fd15689754e30405328035737)
+exit 0 end 2026-12-25T17:34:01Z

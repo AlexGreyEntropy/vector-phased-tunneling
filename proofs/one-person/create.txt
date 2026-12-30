@@ -1,0 +1,9 @@
+== vt tunnel create --people 1 2026-12-29T14:54:12Z
+<keys>/person1: folder.keys now lists the 0 key files in it that are not encrypted
+<keys>/key4: folder.keys now lists the 0 key files in it that are not encrypted
+<keys>/recovery: folder.keys now lists the 0 key files in it that are not encrypted
+tunnel account 6hqAfqih4agw9xE3VQuAKXf5H6FurDi9zj87Z1NY5Cdu
+sent a7285a2b89b8ec59823393e774630c2953b83da23d9233a89a9f3145862f309f (608 bytes)
+finalized in slot 2711397 fee 5000 compute 10020
+created, odds 1 in 16, window 3 rounds
+== exit 0 end 2026-12-29T14:54:16Z

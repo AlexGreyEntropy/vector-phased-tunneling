@@ -1,0 +1,8 @@
+== the block time Edgenet gives for each slot (getBlockTime, https://edgenet.solana.com), start 2026-12-27T15:06:29Z
+slot 1595334 (first step of C2): block time 1798343969 = 2026-12-27T03:59:29Z
+slot 1595391 (last step of C2): block time 1798343980 = 2026-12-27T03:59:40Z
+slot 1596974 (first step of C4): block time 1798344281 = 2026-12-27T04:04:41Z
+slot 1597035 (last step of C4): block time 1798344293 = 2026-12-27T04:04:53Z
+1595334 to 1595391: 11 seconds, 57 slots
+1596974 to 1597035: 12 seconds, 61 slots
+end 2026-12-27T15:06:29Z

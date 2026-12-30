@@ -1,0 +1,17 @@
+{
+  "name": "Vector secp256k1",
+  "logo": "",
+  "description": "secp256k1 ECDSA verifier for Vector accounts",
+  "project_url": "https://github.com/blueshift-gg/vector-secp256k1",
+  "contacts": [],
+  "policy": "",
+  "preferred_languages": [
+    "en"
+  ],
+  "source_code": "https://github.com/blueshift-gg/vector-secp256k1",
+  "source_release": "v0.1.0-rc.2",
+  "source_revision": "a3111f13c2c4dbe227480ae55ea5753d42e73388",
+  "auditors": [],
+  "sdk": "https://github.com/blueshift-gg/vector-secp256k1/tree/master/sdk",
+  "version": "0.1.0-rc.2"
+}

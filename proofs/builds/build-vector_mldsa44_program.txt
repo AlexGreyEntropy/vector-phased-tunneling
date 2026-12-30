@@ -1,0 +1,33 @@
+== vector_mldsa44_program start 2026-12-24T02:08:15Z
+$ solana-verify build <repo> --workspace-path <repo>/vendor/blueshift/vector-mldsa44 --library-name vector_mldsa44_program --arch v3
+Mounting path: <repo>
+Workspace path: <repo>/vendor/blueshift/vector-mldsa44
+Found docker image for Solana version 4.3.0
+Workdir: /build
+Building program at /build//vendor/blueshift/vector-mldsa44/program/
+Building manifest path: /build//vendor/blueshift/vector-mldsa44/program/Cargo.toml
+No Docker resource limits are set.
+You can set the SVB_DOCKER_MEMORY_LIMIT and SVB_DOCKER_CPU_LIMIT environment variables to limit Docker resources.
+For example: SVB_DOCKER_MEMORY_LIMIT=2g SVB_DOCKER_CPU_LIMIT=2.
+Using container Rust toolchain: 1.97.1-x86_64-unknown-linux-gnu
+   Compiling five8_core v1.0.0
+   Compiling solana-program-error v3.0.1
+   Compiling solana-define-syscall v5.4.0
+   Compiling solana-shake v0.1.1
+   Compiling five8 v1.0.0
+   Compiling five8_const v1.0.0
+   Compiling solana-ml-dsa v0.2.0 (https://github.com/blueshift-gg/solana-ml-dsa?rev=ffbadd4c42d4f22def26374c0854a7f72a514dc1#ffbadd4c)
+   Compiling solana-address v2.9.1
+   Compiling solana-account-view v3.0.0
+   Compiling solana-instruction-view v3.0.0
+   Compiling pinocchio v0.12.0
+   Compiling vector-interface v0.2.0-rc.2 (/build/vendor/blueshift/vector/crates/verifier)
+   Compiling vector-mldsa44 v0.1.0-rc.2 (/build/vendor/blueshift/vector-mldsa44/sdk)
+   Compiling vector-mldsa44-program v0.1.0-rc.2 (/build/vendor/blueshift/vector-mldsa44/program)
+    Finished `release` profile [optimized] target(s) in 10.58s
+Finished building program
+Program Solana version: v4.3.0
+Docker image Solana version: v4.3.0
+eb691ccb9d0ceccd18d72919989f96c0d7016f7ef952d4510f6424e21a487662
+== vector_mldsa44_program exit 0 end 2026-12-24T02:08:38Z
+== vector_mldsa44_program sha256 4c16fa05105e28950309a2196e0a742950c9810687dea3c5d63fd31c4444d7c2 bytes 281240 verify_hash eb691ccb9d0ceccd18d72919989f96c0d7016f7ef952d4510f6424e21a487662

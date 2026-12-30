@@ -1,0 +1,77 @@
+{
+  "address": "DRGxzza3AGdZ5hLY13V1npXxFu62yeJk5JmiLLQ94AD7",
+  "digest": "252d3e8d3d89b10065368ace10881d939a8ef94db04052f985876615ea80d751",
+  "feePayer": "CktRuQ2mttgRGkXJtyksdKHjUdc2C4TgDzyB98oEzy8",
+  "identity": "7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+  "identityLength": 20,
+  "initialize": [
+    {
+      "data": "0200007e5f4552091a69125d5dfcb7b8c2659029395bdf",
+      "keys": [
+        {
+          "isSigner": true,
+          "isWritable": true,
+          "pubkey": "CktRuQ2mttgRGkXJtyksdKHjUdc2C4TgDzyB98oEzy8"
+        },
+        {
+          "isSigner": false,
+          "isWritable": true,
+          "pubkey": "DRGxzza3AGdZ5hLY13V1npXxFu62yeJk5JmiLLQ94AD7"
+        },
+        {
+          "isSigner": false,
+          "isWritable": false,
+          "pubkey": "11111111111111111111111111111111"
+        },
+        {
+          "isSigner": false,
+          "isWritable": false,
+          "pubkey": "Cu6cqvst95jiop85QVLzvjRVog6mWCjP9XNFsQkNAUjL"
+        }
+      ],
+      "programId": "4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi"
+    }
+  ],
+  "instructions": [
+    {
+      "data": "31b68c52ce577c504dfcfb25e890a9a36423aa552618d2b09df0b3dcb6fe3c087198d519e925195f4634d1acc58d4de84d1b594f0f9ef53398ae796aaee0e43f00",
+      "keys": [
+        {
+          "isSigner": false,
+          "isWritable": false,
+          "pubkey": "DRGxzza3AGdZ5hLY13V1npXxFu62yeJk5JmiLLQ94AD7"
+        },
+        {
+          "isSigner": false,
+          "isWritable": false,
+          "pubkey": "3W86kX2KaiyVBkhBckzqQzv2JAjubk9cNQFM9WjHEZKv"
+        }
+      ],
+      "programId": "Cu6cqvst95jiop85QVLzvjRVog6mWCjP9XNFsQkNAUjL"
+    },
+    {
+      "data": "00ffffffffffffffff",
+      "keys": [
+        {
+          "isSigner": false,
+          "isWritable": true,
+          "pubkey": "DRGxzza3AGdZ5hLY13V1npXxFu62yeJk5JmiLLQ94AD7"
+        },
+        {
+          "isSigner": false,
+          "isWritable": false,
+          "pubkey": "Sysvar1nstructions1111111111111111111111111"
+        }
+      ],
+      "programId": "4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi"
+    }
+  ],
+  "message": "766563746f723a252d3e8d3d89b10065368ace10881d939a8ef94db04052f985876615ea80d751",
+  "nonce": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "publicKey": "7e5f4552091a69125d5dfcb7b8c2659029395bdf",
+  "signature": "31b68c52ce577c504dfcfb25e890a9a36423aa552618d2b09df0b3dcb6fe3c087198d519e925195f4634d1acc58d4de84d1b594f0f9ef53398ae796aaee0e43f00",
+  "signatureLength": 65,
+  "stateLength": 0,
+  "update": null,
+  "verifier": "Cu6cqvst95jiop85QVLzvjRVog6mWCjP9XNFsQkNAUjL"
+}

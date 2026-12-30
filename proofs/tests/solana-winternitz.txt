@@ -1,0 +1,35 @@
+== Blueshift's own tests of vendor/blueshift/solana-winternitz, run in that folder: cargo test --locked --lib --features sign -j 2, then cargo test --locked --doc --features sign -j 2, start 2026-12-28T01:05:55Z
+== the run, without the lines of the compiler:
+     Running unittests src/lib.rs (<target>/debug/build/solana-winternitz/c44adc62418bbb77/out/solana_winternitz-c44adc62418bbb77)
+
+running 16 tests
+test tests::hold_key_file ... ok
+test tests::regenerate_sampled_vectors ... ignored
+test tests::regenerate_verify_vectors ... ignored
+test tests::hash_is_keccak_256 ... ok
+test tests::raw_keys_require_all_chain_starts ... ok
+test tests::sdk_encoding_contract ... ok
+test tests::syscall_ids_match_published_values ... ok
+test tests::parameters_satisfy_dkkw25_requirements ... ok
+test signer::tests::inconsistent_retry_records_and_legacy_files_are_rejected ... ok
+test tests::lock_dies_with_its_holder ... ok
+test tests::verify_vectors ... ok
+test tests::sampled_vectors_are_reproduced ... ok
+test tests::hash_domains_are_disjoint ... ok
+test tests::signer_owns_leaf_allocation ... ok
+test tests::tampering_is_rejected ... ok
+test signer::tests::failed_grinding_and_persistence_never_release_a_signature ... ok
+
+test result: ok. 14 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 17.69s
+
+== lib exit 0 2026-12-28T01:06:13Z
+   Doc-tests solana_winternitz
+
+running 2 tests
+test src/../README.md - (line 45) - compile ... ok
+test src/../README.md - (line 29) ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+all doctests ran in 1.12s; merged doctests compilation took 1.11s
+== doc exit 0 2026-12-28T01:06:15Z

@@ -1,0 +1,56 @@
+[package]
+name = "vector-tunneling-client"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[[bin]]
+name = "vt"
+path = "src/main.rs"
+
+[dependencies]
+aes = { version = "=0.8.4", default-features = false, features = ["zeroize"] }
+aes-gcm = { version = "=0.10.3", default-features = false, features = ["aes"] }
+base64 = "0.22"
+ed25519-dalek = "=2.1.1"
+fips204 = "0.5.2"
+hkdf = "=0.12.4"
+hmac = "0.12"
+libc = "0.2"
+mayo2 = "0.0.1"
+pinocchio = { version = "0.12.0", default-features = false, features = ["cpi"] }
+pqcrypto-falcon = "0.4"
+pqcrypto-traits = "0.3"
+reqwest = { version = "0.12.28", default-features = false, features = ["rustls-tls", "json"] }
+scrypt = { version = "=0.11.0", default-features = false }
+serde_json = "1"
+sha2 = "0.10"
+solana-address = { version = "2.9.1", features = ["curve25519", "decode"] }
+solana-instruction = "3.4.0"
+solana-instructions-sysvar = "4.0.0"
+solana-rpc-client = { version = "=4.3.0", default-features = false }
+solana-rpc-client-api = "=4.3.0"
+solana-quicknet = { path = "../quicknet", features = ["client"] }
+solana-system-interface = { version = "3.3", features = ["bincode"] }
+solana-xmss = { version = "0.1.0", features = ["sign"] }
+solana-winternitz = { version = "0.3.0", features = ["sign"] }
+tokio = { version = "1", features = ["rt", "macros"] }
+vector-interface = { path = "../vendor/blueshift/vector/crates/verifier" }
+vector-falcon512 = { path = "../vendor/blueshift/vector-falcon512/sdk" }
+vector-mayo2 = { path = "../vendor/blueshift/vector-mayo2/sdk" }
+vector-mldsa44 = { path = "../vendor/blueshift/vector-mldsa44/sdk" }
+vector-tunneling-sdk = { path = "../sdk" }
+vector-signer = { path = "../vendor/blueshift/vector/sdk/rust", features = ["rpc"] }
+vector-winternitz = { path = "../vendor/blueshift/vector-winternitz/sdk" }
+vector-xmss = { path = "../vendor/blueshift/vector-xmss/sdk" }
+zeroize = "1"
+
+[dev-dependencies]
+mollusk-svm = "0.16.0"
+solana-account = "4.3.1"
+tempfile = "3"
+vector-testing = { path = "../vendor/blueshift/vector/crates/testing" }
+
+[lints]
+workspace = true

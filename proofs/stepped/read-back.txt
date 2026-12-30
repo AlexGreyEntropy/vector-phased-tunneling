@@ -1,0 +1,17 @@
+0e11bc14a1e422dcba6a6c5995ba3cde2fc412a8a4102bba4051491ce4d2c8ed show at two-person1.txt:10: slot 1639837, 331 bytes, compute 2168, fee 5000 | Vector | payer -5000 | all checks hold
+bd359dca3e5251b1887b717a858286aeada3e3c1372374db6c1cbdd65aef680a step 2 at two-person1.txt:12: slot 1639866, 2001 bytes, compute 307745, fee 5000 | xmss tunnel Vector Vector | payer -5000 | person 1 account 2 (xmss) as the log says | all checks hold
+27b248ca4a9b62aafa224b482eaa397a61c7299feacc1c3ab26504a5f0f9be7c step 3 at two-person1.txt:15: slot 1639897, 787 bytes, compute 269358, fee 5000 | tunnel Vector Vector | payer +995000, stepped -1000000 | all checks hold
+55daf71c8c7e870d06342563b24a5d06e173b6810e601f682429d93f02d20173 show at two-person2.txt:10: slot 1639828, 1620 bytes, compute 1115323, fee 5000 | Vector Vector Vector | payer -5000 | all checks hold
+9602903b665794fe84bf11d6c8d0f2505d951c62b2fe35bcfef5db00f217fc21 step 1 at two-person2.txt:13: slot 1639833, 3419 bytes, compute 530073, fee 5000 | mldsa44 tunnel Vector Vector | payer -5000 | person 2 account 0 (mldsa44) as the log says | all checks hold
+63136272ea4dcbe7a35b0735ee4ddcffdff705f6209a1714c098ad25510b9e3c show at finish.txt:23: slot 1640207, 1620 bytes, compute 1118950, fee 5000 | Vector Vector Vector | payer -144995720, person 2 account 3 of stepped +144990720 | all checks hold
+10c6be9aae063d8ebec0a8e337663ebf66405d7fadfb9dd46de1e8f5013274f1 step 1 at finish.txt:26: slot 1640211, 3387 bytes, compute 528391, fee 5000 | mldsa44 tunnel Vector Vector | payer -5000 | person 2 account 3 (mldsa44) as the log says | all checks hold
+318f326a75ae42828064d25cea7615a1e83542260113187c2898b80dee529e13 show at finish.txt:30: slot 1640215, 331 bytes, compute 2168, fee 5000 | Vector | payer -5000 | all checks hold
+c6acf2db9a2c8e70e9c12c26024bb1829e4793b927180bcc8e7ef5e8fdc50536 step 2 at finish.txt:32: slot 1640245, 2001 bytes, compute 305967, fee 5000 | xmss tunnel Vector Vector | payer -5000 | person 1 account 3 (xmss) as the log says | all checks hold
+c30a9071e9f3739234be2c03f16f532598d44987422e39682e26a0aeea5e7f4b show at finish.txt:38: slot 1640250, 1620 bytes, compute 1115391, fee 5000 | Vector Vector Vector | payer -5000 | all checks hold
+cb7ca87257709c3ba1efa7972774f5dc09d09752a6a04b47a87505479bb43c52 finish at finish.txt:41: slot 1640255, 2997 bytes, compute 269729, fee 5000 | mldsa44 tunnel Vector Vector | payer +995000, stepped -1000000 | all checks hold
+transactions 11, failing any check 0
+  finish: 1, failing 0
+  show: 5, failing 0
+  step 1: 2, failing 0
+  step 2: 2, failing 0
+  step 3: 1, failing 0

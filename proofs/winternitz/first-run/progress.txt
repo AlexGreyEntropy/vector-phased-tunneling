@@ -1,0 +1,24 @@
+2026-12-27T03:59:02Z phase N starts
+2026-12-27T03:59:04Z N-create: exit 0, payer 2 change -4807400, group N spent 4807400
+2026-12-27T03:59:05Z N-fund: exit 0, payer 2 change -1005000, group N spent 5812400
+2026-12-27T03:59:05Z N done: a new tunnel like D2, funded with 1,000,000
+2026-12-27T03:59:05Z phase N done
+2026-12-27T03:59:05Z phase A starts
+2026-12-27T03:59:06Z A: p1-0 never created mldsa44 lamports 0; p1-1 never created falcon512 lamports 0; p1-2 never created mayo2 lamports 0; p1-3 never created xmss lamports 0; person 1 -> falcon512 (place 1, about 8797440 lamports to show); p2-0 never created mldsa44 lamports 0; p2-1 never created falcon512 lamports 0; p2-2 never created mayo2 lamports 0; p2-3 never created xmss lamports 0; person 2 -> falcon512 (place 1, about 8797440 lamports to show)
+2026-12-27T03:59:08Z A1-miss: exit 1, payer 2 change -19503000, group ACD spent 19503000
+2026-12-27T03:59:11Z A2-wait: exit 1, payer 2 change 0, group ACD spent 19503000
+2026-12-27T03:59:13Z A3-fund: exit 0, payer 2 change -3005000, group ACD spent 22508000
+2026-12-27T03:59:16Z A4-again: exit 0, payer 2 change 1995000, group ACD spent 20513000
+2026-12-27T03:59:16Z A done: miss, wait, fund and the same command again landed
+2026-12-27T03:59:16Z phase A done
+2026-12-27T03:59:16Z phase R starts
+2026-12-27T03:59:17Z R1-manual: exit 1, payer 2 change 0, group R spent 0
+2026-12-27T03:59:17Z R2-recover: exit 1, payer 2 change 0, group R spent 0
+2026-12-27T03:59:18Z R done: R1 and R2 refused an XMSS account beside the Winternitz keys, nothing paid, nothing changed
+2026-12-27T03:59:18Z phase R done
+2026-12-27T03:59:18Z phase C starts
+2026-12-27T03:59:18Z C: p1-0 never created mldsa44 lamports 0; p1-1 data 144 B xmss lamports 8797440; p1-2 never created mayo2 lamports 0; p1-3 never created xmss lamports 0; person 1 -> mldsa44 (place 0, about 153788160 lamports to show); p2-0 never created mldsa44 lamports 0; p2-1 data 144 B xmss lamports 8797440; p2-2 never created mayo2 lamports 0; p2-3 never created xmss lamports 0; person 2 -> mldsa44 (place 0, about 153788160 lamports to show)
+2026-12-27T03:59:22Z C1-miss: exit 1, payer 2 change -307591320, group ACD spent 328104320
+2026-12-27T03:59:41Z C2-moment: exit 0, payer 2 change -856278400, group ACD spent 1184382720
+2026-12-27T03:59:46Z C3-spent: exit 1, payer 2 change -10000, group ACD spent 1184392720
+2026-12-27T03:59:46Z STOPPED: C3-spent did not print: error: the signed transaction can no longer land, since the tunnel or the account has moved on. This Winternitz key is spent and signs nothing more.

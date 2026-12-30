@@ -1,0 +1,61 @@
+== live tests 1 and 2 of client/tests/live_tunnel.rs (<commit> build live_tunnel-122d8818d9b1e820) 2026-12-27T06:23:04Z
+
+running 2 tests
+test live_the_moment_path_refuses_the_other_order_a_signer_that_stays_and_a_closed_window ... round 35183082 draws account 2 of person 2, who steps first
+landed a0d5684532bd0128c0c0d4bea3613c2fb2f7cc69e574f21b53cca06bf2a4d704 (331 bytes)
+HzNHQFdjAwXJo7MQhnk2Z6hPkByn2XMoSZkA3VjKz5eE shows its key 2 (xmss)
+landed 1764c2373588af6692bb4aa7df41b5d5acb168330578e360aaebf86f6787a84e (1310 bytes)
+8HneMSYC9ELXNTV9sYXPubdjqm7Cr7MiQuxXS8BtxdGH shows its key 7 (falcon512)
+simulated: {"InstructionError":[1,{"Custom":273}]}
+simulated: {"InstructionError":[1,{"Custom":270}]}
+simulated: {"InstructionError":[1,{"Custom":269}]}
+simulated: null
+simulated: {"InstructionError":[1,{"Custom":260}]}
+landed 6f78a0350afc19fda3ec327670c17ce4755db67b5c805604d871fd4f9e85e772 (1494 bytes)
+HzNHQFdjAwXJo7MQhnk2Z6hPkByn2XMoSZkA3VjKz5eE moved to its next key
+landed 1c05a3dc120a3eba262323e391a37e306d1c05029809103472d7e08b92f37c79 (1114 bytes)
+8HneMSYC9ELXNTV9sYXPubdjqm7Cr7MiQuxXS8BtxdGH moved to its next key
+ok
+test live_without_a_round_the_tunnel_refuses_a_missing_key_a_signer_that_stays_and_a_recovery_that_acts ... landed 9e950cedf2cd290b1f95d61cbfab38bdfbe2bf28fd2f9182120d603d874a33de (3225 bytes)
+landed 5f9378221a48bf1d1692824bf2f88fb048b893c618e101b1e1049c55ba011b49 (297 bytes)
+landed ff96e4b7203fa5d4f6fdecbb2a2c2de0433ad7ccb491f5f443f69beebd2ca14b (297 bytes)
+landed 3089abd03bf4f70a8b83dd3e6757ec553260b89fb8bd7068d0151b3be561f712 (297 bytes)
+landed 2508a337e278968ff930d00349c5a924a4c36b5988aa54aa3a54e4c39ae05968 (297 bytes)
+landed 0e6db0faf39d807770d0da7044de4acad06b08a2cbac8aa9440f271713892d18 (297 bytes)
+8HneMSYC9ELXNTV9sYXPubdjqm7Cr7MiQuxXS8BtxdGH shows its key 8 (mayo2)
+landed cecf5d329825b94b536b690047b17dec38b9f89080547e20c97a3f27fafb20c7 (3225 bytes)
+landed f16880ab57db73c32e1b49f74888bc8b5c32b815566141ca797a792a5bda0bdc (297 bytes)
+landed f80c0ab96f12dacc8a34e16c7798232fd7cff6401fbf72eb5a7c5d06c0ce7199 (297 bytes)
+landed 23a4c2a20b724f0d9013399f90b615c841dc6ac0b26dc3fb3149e9137613b3c2 (297 bytes)
+landed d2f3289d33f2b781693a9df91c363721cf158edc7a0a4eb127ff36820c9333fb (297 bytes)
+landed 8fd1ca510b48639fadbc089fcc06370ed086d2a546dde90301921392caba1ad3 (297 bytes)
+9GTgNSbKBW376yY4R5j3HL1R52YE4CTq9qaw5T3CEZ3p shows its key 5 (mayo2)
+landed 7ebf2e5e3bfdc09ea5223786abfea378183d0845cd65f30ebbae2efa9f54e28c (3225 bytes)
+landed dc0bb96459f7f5a54d3922d3a254d0ae8de8d0c45b134a71433f68bf3ab2eec8 (297 bytes)
+landed 2e6067abeb9c74dddbcf75f2c5a14c0586355c6aef3be905ab0f3c1f1ab4ca38 (297 bytes)
+landed c28bf017f748fe0808b0ed72816a498aa7c3c8473181bf53d5410ed6c1cadef5 (297 bytes)
+landed eaff96db37ee9cfd95f0198d1a3be5b4257ea9297a66492e1986525681b8af5c (297 bytes)
+landed a812ef9cf5bfcdcbd67d09cc69c188bd0e51eef9c5b27cffb5f8b55b57ecfb04 (297 bytes)
+5S6R2qbtfHj6XbhdTFWtvBSV4a8U274LP7vyqV9aXPek shows its key 3 (mayo2)
+landed 17bc41330f255f2601faab98448523eca52bf42ab67c4dfc0c4e15799b4ab187 (1620 bytes)
+dh5ZyHrJkDu5Vo7qYfUDiG5rTLpsCwAJL7iWqSpBQdu shows its key 1 (mldsa44)
+simulated: {"InstructionError":[2,{"Custom":267}]}
+simulated: {"InstructionError":[3,{"Custom":270}]}
+simulated: null
+simulated: {"InstructionError":[2,{"Custom":271}]}
+simulated: {"InstructionError":[3,{"Custom":272}]}
+simulated: {"InstructionError":[3,{"Custom":256}]}
+simulated: null
+landed 3418f733c4c280bb4f2a46da063b1e24c5a5e0a57cee8ac2bae86c68f5fb4c67 (687 bytes)
+8HneMSYC9ELXNTV9sYXPubdjqm7Cr7MiQuxXS8BtxdGH moved to its next key
+landed a9c510ac8eac86f65fc268feb68a9d4c30618ce73871879a35dce1ae55f5a355 (687 bytes)
+9GTgNSbKBW376yY4R5j3HL1R52YE4CTq9qaw5T3CEZ3p moved to its next key
+landed 0b5a37e82595a9bcf4e9c23adec7e76d3f81ec7eb8b35fdc759a0c4550f54661 (655 bytes)
+5S6R2qbtfHj6XbhdTFWtvBSV4a8U274LP7vyqV9aXPek moved to its next key
+landed 109fec21f586852fe1cdeb3f0eb88bbbec9a9eaaa42a53a38bdf082cf952cf0e (2836 bytes)
+dh5ZyHrJkDu5Vo7qYfUDiG5rTLpsCwAJL7iWqSpBQdu moved to its next key
+ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 73.93s
+
+exit 0 2026-12-27T06:24:14Z

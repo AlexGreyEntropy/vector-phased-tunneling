@@ -1,0 +1,64 @@
+{
+  "kind": "rootNode",
+  "standard": "codama",
+  "version": "1.8.0",
+  "program": {
+    "kind": "programNode",
+    "name": "vectorMayo2",
+    "publicKey": "H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b",
+    "version": "0.1.0-rc.2",
+    "instructions": [
+      {
+        "kind": "instructionNode",
+        "name": "verify",
+        "accounts": [
+          {
+            "kind": "instructionAccountNode",
+            "name": "vector",
+            "isWritable": false,
+            "isSigner": false,
+            "docs": [
+              "The vector account, which stores the key"
+            ]
+          },
+          {
+            "kind": "instructionAccountNode",
+            "name": "digest",
+            "isWritable": false,
+            "isSigner": false,
+            "docs": [
+              "The digest, as an address: no account is there"
+            ],
+            "display": {
+              "kind": "instructionAccountDisplayNode",
+              "skip": "always"
+            }
+          }
+        ],
+        "arguments": [
+          {
+            "kind": "instructionArgumentNode",
+            "name": "signature",
+            "type": {
+              "kind": "arrayTypeNode",
+              "item": {
+                "kind": "numberTypeNode",
+                "format": "u8",
+                "endian": "le"
+              },
+              "count": {
+                "kind": "fixedCountNode",
+                "value": 239
+              }
+            }
+          }
+        ],
+        "display": {
+          "kind": "instructionDisplayNode",
+          "intent": "Verify MAYO-2 signature",
+          "interpolatedIntent": "Verify MAYO-2 signature by vector ${accounts.vector}"
+        }
+      }
+    ]
+  }
+}

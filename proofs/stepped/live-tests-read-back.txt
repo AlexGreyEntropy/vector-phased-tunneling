@@ -1,0 +1,30 @@
+a0d5684532bd0128c0c0d4bea3613c2fb2f7cc69e574f21b53cca06bf2a4d704 show at live-tests.txt:5: slot 1640808, 331 bytes, compute 2168, fee 5000 | Vector | payer -5000 | all checks hold
+1764c2373588af6692bb4aa7df41b5d5acb168330578e360aaebf86f6787a84e show at live-tests.txt:7: slot 1640808, 1310 bytes, compute 2662, fee 5000 | Vector | payer -5000 | all checks hold
+6f78a0350afc19fda3ec327670c17ce4755db67b5c805604d871fd4f9e85e772 move at live-tests.txt:14: slot 1640919, 1494 bytes, compute 40976, fee 5000 | xmss Vector Vector | payer -5000 | all checks hold
+1c05a3dc120a3eba262323e391a37e306d1c05029809103472d7e08b92f37c79 move at live-tests.txt:16: slot 1640923, 1114 bytes, compute 167453, fee 5000 | falcon512 Vector Vector | payer -5000 | all checks hold
+9e950cedf2cd290b1f95d61cbfab38bdfbe2bf28fd2f9182120d603d874a33de show at live-tests.txt:19: slot 1640928, 3225 bytes, compute 965315, fee 5000 | Vector Vector | payer -5000 | all checks hold
+5f9378221a48bf1d1692824bf2f88fb048b893c618e101b1e1049c55ba011b49 show at live-tests.txt:20: slot 1640931, 297 bytes, compute 1201253, fee 5000 | Vector Vector | payer -5000 | all checks hold
+ff96e4b7203fa5d4f6fdecbb2a2c2de0433ad7ccb491f5f443f69beebd2ca14b show at live-tests.txt:21: slot 1640935, 297 bytes, compute 1206464, fee 5000 | Vector Vector | payer -5000 | all checks hold
+3089abd03bf4f70a8b83dd3e6757ec553260b89fb8bd7068d0151b3be561f712 show at live-tests.txt:22: slot 1640938, 297 bytes, compute 1213362, fee 5000 | Vector Vector | payer -5000 | all checks hold
+2508a337e278968ff930d00349c5a924a4c36b5988aa54aa3a54e4c39ae05968 show at live-tests.txt:23: slot 1640942, 297 bytes, compute 1176938, fee 5000 | Vector Vector | payer -5000 | all checks hold
+0e6db0faf39d807770d0da7044de4acad06b08a2cbac8aa9440f271713892d18 show at live-tests.txt:24: slot 1640945, 297 bytes, compute 1086091, fee 5000 | Vector Vector | payer -5000 | all checks hold
+cecf5d329825b94b536b690047b17dec38b9f89080547e20c97a3f27fafb20c7 show at live-tests.txt:26: slot 1640949, 3225 bytes, compute 965315, fee 5000 | Vector Vector | payer -5000 | all checks hold
+f16880ab57db73c32e1b49f74888bc8b5c32b815566141ca797a792a5bda0bdc show at live-tests.txt:27: slot 1640953, 297 bytes, compute 1201253, fee 5000 | Vector Vector | payer -5000 | all checks hold
+f80c0ab96f12dacc8a34e16c7798232fd7cff6401fbf72eb5a7c5d06c0ce7199 show at live-tests.txt:28: slot 1640956, 297 bytes, compute 1206464, fee 5000 | Vector Vector | payer -5000 | all checks hold
+23a4c2a20b724f0d9013399f90b615c841dc6ac0b26dc3fb3149e9137613b3c2 show at live-tests.txt:29: slot 1640959, 297 bytes, compute 1213362, fee 5000 | Vector Vector | payer -5000 | all checks hold
+d2f3289d33f2b781693a9df91c363721cf158edc7a0a4eb127ff36820c9333fb show at live-tests.txt:30: slot 1640960, 297 bytes, compute 1176938, fee 5000 | Vector Vector | payer -5000 | all checks hold
+8fd1ca510b48639fadbc089fcc06370ed086d2a546dde90301921392caba1ad3 show at live-tests.txt:31: slot 1640961, 297 bytes, compute 1086091, fee 5000 | Vector Vector | payer -5000 | all checks hold
+7ebf2e5e3bfdc09ea5223786abfea378183d0845cd65f30ebbae2efa9f54e28c show at live-tests.txt:33: slot 1640965, 3225 bytes, compute 965315, fee 5000 | Vector Vector | payer -5000 | all checks hold
+dc0bb96459f7f5a54d3922d3a254d0ae8de8d0c45b134a71433f68bf3ab2eec8 show at live-tests.txt:34: slot 1640968, 297 bytes, compute 1203864, fee 5000 | Vector Vector | payer -131966600, key 4 of stepped +131961600 | all checks hold
+2e6067abeb9c74dddbcf75f2c5a14c0586355c6aef3be905ab0f3c1f1ab4ca38 show at live-tests.txt:35: slot 1640969, 297 bytes, compute 1209239, fee 5000 | Vector Vector | payer -142545800, key 4 of stepped +142540800 | all checks hold
+c28bf017f748fe0808b0ed72816a498aa7c3c8473181bf53d5410ed6c1cadef5 show at live-tests.txt:36: slot 1640973, 297 bytes, compute 1216301, fee 5000 | Vector Vector | payer -142545800, key 4 of stepped +142540800 | all checks hold
+eaff96db37ee9cfd95f0198d1a3be5b4257ea9297a66492e1986525681b8af5c show at live-tests.txt:37: slot 1640976, 297 bytes, compute 1180041, fee 5000 | Vector Vector | payer -142545800, key 4 of stepped +142540800 | all checks hold
+a812ef9cf5bfcdcbd67d09cc69c188bd0e51eef9c5b27cffb5f8b55b57ecfb04 show at live-tests.txt:38: slot 1640990, 297 bytes, compute 1089356, fee 5000 | Vector Vector | payer -141877640, key 4 of stepped +141872640 | all checks hold
+17bc41330f255f2601faab98448523eca52bf42ab67c4dfc0c4e15799b4ab187 show at live-tests.txt:40: slot 1640992, 1620 bytes, compute 1115264, fee 5000 | Vector Vector Vector | payer -5000 | all checks hold
+3418f733c4c280bb4f2a46da063b1e24c5a5e0a57cee8ac2bae86c68f5fb4c67 move at live-tests.txt:49: slot 1641013, 687 bytes, compute 432651, fee 5000 | mayo2 Vector Vector | payer -5000 | all checks hold
+a9c510ac8eac86f65fc268feb68a9d4c30618ce73871879a35dce1ae55f5a355 move at live-tests.txt:51: slot 1641015, 687 bytes, compute 431710, fee 5000 | mayo2 Vector Vector | payer -5000 | all checks hold
+0b5a37e82595a9bcf4e9c23adec7e76d3f81ec7eb8b35fdc759a0c4550f54661 move at live-tests.txt:53: slot 1641019, 655 bytes, compute 437056, fee 5000 | mayo2 Vector Vector | payer -5000 | all checks hold
+109fec21f586852fe1cdeb3f0eb88bbbec9a9eaaa42a53a38bdf082cf952cf0e move at live-tests.txt:55: slot 1641023, 2836 bytes, compute 263200, fee 5000 | mldsa44 Vector Vector | payer -5000 | all checks hold
+transactions 27, failing any check 0
+  move: 6, failing 0
+  show: 21, failing 0

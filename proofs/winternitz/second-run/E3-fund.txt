@@ -1,0 +1,4 @@
+== vt tunnel fund 3000000 --people 2 2026-12-27T04:05:16Z
+sent 70ed97bf83637f2b6e4e2f2656ef797aabba64b88f2149ede9947bde552840f9 (229 bytes)
+finalized in slot 1597153 fee 5000 compute 150
+exit 0 2026-12-27T04:05:16Z

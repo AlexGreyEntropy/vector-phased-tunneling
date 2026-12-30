@@ -1,0 +1,7 @@
+== docker run --rm solanafoundation/solana-verifiable-build@sha256:12fd4c0a0790f0fc41ef74b0cdb6bccc167ba6137eb1adb749bac649481c86bd bash -c 'pwd; cargo build-sbf --version; rustup show active-toolchain' 2026-12-24T03:30:08Z
+/build
+cargo-build-sbf 4.3.0
+platform-tools v1.57
+rustc 1.95.0
+1.97.1-x86_64-unknown-linux-gnu (default)
+exit 0

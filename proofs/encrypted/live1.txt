@@ -1,0 +1,25 @@
+== live test live_the_moment_path_refuses_the_other_order_a_signer_that_stays_and_a_closed_window of client/tests/live_tunnel.rs (live_tunnel-k12) 2026-12-28T00:31:22Z
+
+running 1 test
+test live_the_moment_path_refuses_the_other_order_a_signer_that_stays_and_a_closed_window ... <keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+round 35204845 draws account 2 of person 1, who steps first
+landed 6f3a08d68bb351baf1df89fba62dbf909b8bf45d9a7df72c3bea82f127dea21b (1310 bytes)
+GvRDu1SGb799CK76RPjP9geMDyWPvBp3PQx1H74qerYr shows its key 7 (falcon512)
+landed b7110016371094c7fb3e4a28362a5452ecd396cbeb16ff7008348d40e3b3388c (1620 bytes)
+ANtvokbdd9tsmSVHsUvmWmJG3tyBJTxEs6YL5ZFdQKCr shows its key 6 (mldsa44)
+simulated: {"InstructionError":[1,{"Custom":273}]}
+simulated: {"InstructionError":[1,{"Custom":270}]}
+simulated: {"InstructionError":[1,{"Custom":269}]}
+simulated: null
+simulated: {"InstructionError":[1,{"Custom":260}]}
+landed 6c6c0c86483324b3854c3affff60e41dd40ddfa51da473d9d84422daa9c4d9ad (1082 bytes)
+GvRDu1SGb799CK76RPjP9geMDyWPvBp3PQx1H74qerYr moved to its next key
+landed 2d88e11db9e817c1b875fbe7c523118b4f92c5bd82a1b5025504ab65ba67c792 (2836 bytes)
+ANtvokbdd9tsmSVHsUvmWmJG3tyBJTxEs6YL5ZFdQKCr moved to its next key
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 41.61s
+
+exit 0 2026-12-28T00:32:03Z

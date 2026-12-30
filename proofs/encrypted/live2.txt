@@ -1,0 +1,37 @@
+== live test live_without_a_round_the_tunnel_refuses_a_missing_key_a_signer_that_stays_and_a_recovery_that_acts of client/tests/live_tunnel.rs (live_tunnel-k12) 2026-12-28T00:32:03Z
+
+running 1 test
+test live_without_a_round_the_tunnel_refuses_a_missing_key_a_signer_that_stays_and_a_recovery_that_acts ... landed dc6041fdcee47162ffdcb7d33432b7148165c6fd5c06d18c4bdc63cf6a1114cd (1620 bytes)
+8HneMSYC9ELXNTV9sYXPubdjqm7Cr7MiQuxXS8BtxdGH shows its key 12 (mldsa44)
+landed 00d39cfd6ff61322c4e342d0ca4428a8e266f11b231315edd0de120b5e521141 (3225 bytes)
+landed d18b221dd662aa91b78291f78a17c5db4963151bff67610f536705238621e367 (297 bytes)
+landed a984ec2c2378f66f3d55209bc25cc7edcccd2614a484f5bba3692092dfdbdae4 (297 bytes)
+landed 0552c7cd19b45d30d03ff648fbd27132ca0cbfb4f7aec6b326261ec9a651a38b (297 bytes)
+landed 13e28e5259737271dcece4d9a99bacc5d5b65ab4bed0379b135bb7ca13f27c00 (297 bytes)
+landed 832a3de0d90a652c1177abe6377fe9361e99cc5f08123fe1b39d309d646cdb55 (297 bytes)
+9GTgNSbKBW376yY4R5j3HL1R52YE4CTq9qaw5T3CEZ3p shows its key 8 (mayo2)
+<keys>/stepped-2026-12-26/key4/<file> is not encrypted
+landed 4dcd7e8ef26fac6e41fe38ffc39dea041c797019a97a38dcea2afa02e19bb149 (1620 bytes)
+EQhWHDugtESEn2GWV3Rcq9y8LBcjnUgENSdRhb1HLRue shows its key 0 (mldsa44)
+landed 563a649628f34613a3a3f7c756f1f296d60ce10345144be263abbde417b36026 (1620 bytes)
+dh5ZyHrJkDu5Vo7qYfUDiG5rTLpsCwAJL7iWqSpBQdu shows its key 3 (mldsa44)
+simulated: {"InstructionError":[2,{"Custom":267}]}
+simulated: {"InstructionError":[3,{"Custom":270}]}
+simulated: null
+simulated: {"InstructionError":[2,{"Custom":271}]}
+simulated: {"InstructionError":[3,{"Custom":272}]}
+simulated: {"InstructionError":[3,{"Custom":256}]}
+simulated: null
+landed b64da84103e1afbe729ee7293807b9fb237b1f097bd2c43fbab8ad90bbc38ee7 (2868 bytes)
+8HneMSYC9ELXNTV9sYXPubdjqm7Cr7MiQuxXS8BtxdGH moved to its next key
+landed 8be61423b77b78c700bc8c6768354fa8db2575817b41a4293229265e5f9033a0 (687 bytes)
+9GTgNSbKBW376yY4R5j3HL1R52YE4CTq9qaw5T3CEZ3p moved to its next key
+landed 53af67f571a5ec8e41beca530fd058d59b9db1f1ef2aa6483370c544a2138935 (2868 bytes)
+EQhWHDugtESEn2GWV3Rcq9y8LBcjnUgENSdRhb1HLRue moved to its next key
+landed bc3e08336586e3fb01f0177cc83d4d996caa5c9d34ffb640587b14670c446750 (2868 bytes)
+dh5ZyHrJkDu5Vo7qYfUDiG5rTLpsCwAJL7iWqSpBQdu moved to its next key
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 16.09s
+
+exit 0 2026-12-28T00:32:19Z

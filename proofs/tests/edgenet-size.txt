@@ -1,0 +1,5 @@
+== python3 -I size_probe.py <payer 2 file>: two whole V2 transactions in the layout of client/src/v2.rs, simulated by Edgenet (https://edgenet.solana.com) with sigVerify off and replaceRecentBlockhash on, start 2026-12-29T09:49:00Z
+-- each: fee payer <payer 2>, one instruction to the System program with no account and only zero bytes as data, compute 1400000, loaded data 67108864, a signature of 64 zero bytes
+8192 bytes, first byte 130, data 8009 bytes -> {"err": {"InstructionError": [0, "MissingAccount"]}, "logs": ["Program 11111111111111111111111111111111 invoke [1]", "Program 11111111111111111111111111111111 failed: An account required by the instruction is missing"], "unitsConsumed": 150}
+8193 bytes, first byte 130, data 8010 bytes -> {"error": {"code": -32602, "message": "decoded data too large: 8193 bytes (max: 8192 bytes)"}}
+== end 2026-12-29T09:49:00Z

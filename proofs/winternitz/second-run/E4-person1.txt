@@ -1,0 +1,31 @@
+== vt tunnel manual 4000000 --people 2 --person1 falcon512 --as 1 --connect 127.0.0.1:47011 2026-12-27T04:05:23Z
+sent fc9547f20e6a3edae7bfb2e8d1b2e24132b144d601ae088cec8bdf10cd8662ab (1310 bytes)
+sent 1e6731f156cb20b686d5abc0d41dd56721c6c9de0b85a8d02cd1bf92f6ba9bc3 (318 bytes)
+finalized in slot 1597205 fee 5000 compute 7988
+finalized in slot 1597205 fee 5000 compute 6988
+the signers are shown after 1.7 seconds
+the transaction did not land: a Winternitz key signs only once, so run the same command again to send the same signed transaction
+error: RPC response error -32002: Transaction simulation failed: Error processing Instruction 5: insufficient funds for instruction; 21 log messages:
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg invoke [1]
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg consumed 173630 of 1400000 compute units
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg success
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg invoke [1]
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg consumed 173037 of 1226370 compute units
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg success
+  Program Gn4tCVvjL8iCXU7dF8xVeTnxqis6LbSZdFEF7rHKXY6V invoke [1]
+  Program Gn4tCVvjL8iCXU7dF8xVeTnxqis6LbSZdFEF7rHKXY6V consumed 35381 of 1053333 compute units
+  Program Gn4tCVvjL8iCXU7dF8xVeTnxqis6LbSZdFEF7rHKXY6V success
+  Program BEqgJeKzDWFYsSXPAr1sfbvdLbxDGrx2o5SUyC3R5C5o invoke [1]
+  Program BEqgJeKzDWFYsSXPAr1sfbvdLbxDGrx2o5SUyC3R5C5o consumed 3365 of 1017952 compute units
+  Program BEqgJeKzDWFYsSXPAr1sfbvdLbxDGrx2o5SUyC3R5C5o success
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi invoke [1]
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi consumed 4139 of 1014587 compute units
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi success
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi invoke [1]
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi invoke [2]
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi consumed 225 of 1007989 compute units
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi failed: insufficient funds for instruction
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi consumed 2684 of 1010448 compute units
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi failed: insufficient funds for instruction
+
+exit 1 2026-12-27T04:05:26Z

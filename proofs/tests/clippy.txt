@@ -1,0 +1,258 @@
+== cargo clippy --workspace --all-targets --locked --offline --no-deps -j 2, start 2026-12-29T22:59:04Z
+== the run, without the lines of the compiler:
+warning: this expression creates a reference which is immediately dereferenced by the compiler
+   --> verifier/src/lib.rs:122:25
+    |
+122 |             moment.step(&proof)
+    |                         ^^^^^^ help: change this to: `proof`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_borrow
+    = note: `#[warn(clippy::needless_borrow)]` on by default
+
+warning: `vector-tunneling-verifier` (lib) generated 1 warning (run `cargo clippy --fix --lib -p vector-tunneling-verifier -- --no-deps` to apply 1 suggestion)
+warning: unnecessary use of `clone` to create a slice from a reference
+   --> program-key/tests/approved.rs:249:34
+    |
+249 |     assert!(signed(&[passthrough(&[right.clone()])]));
+    |                                  ^^^^^^^^^^^^^^^^ help: try: `std::slice::from_ref(&right)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#cloned_ref_to_slice_refs
+    = note: `#[warn(clippy::cloned_ref_to_slice_refs)]` on by default
+
+warning: unnecessary use of `clone` to create a slice from a reference
+   --> program-key/tests/approved.rs:252:21
+    |
+252 |         passthrough(&[right.clone()]),
+    |                     ^^^^^^^^^^^^^^^^ help: try: `std::slice::from_ref(&right)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#cloned_ref_to_slice_refs
+
+warning: unnecessary use of `clone` to create a slice from a reference
+   --> program-key/tests/approved.rs:282:39
+    |
+282 |         assert!(!signed(&[passthrough(&[moved.clone()])]), "{moved:?}");
+    |                                       ^^^^^^^^^^^^^^^^ help: try: `std::slice::from_ref(moved)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#cloned_ref_to_slice_refs
+
+warning: unnecessary use of `clone` to create a slice from a reference
+   --> program-key/tests/approved.rs:304:20
+    |
+304 |     assert!(signed(&[good.clone()]));
+    |                    ^^^^^^^^^^^^^^^ help: try: `std::slice::from_ref(&good)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#cloned_ref_to_slice_refs
+
+warning: unnecessary use of `clone` to create a slice from a reference
+   --> program-key/tests/approved.rs:325:21
+    |
+325 |         passthrough(&[right.clone()]),
+    |                     ^^^^^^^^^^^^^^^^ help: try: `std::slice::from_ref(&right)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#cloned_ref_to_slice_refs
+
+warning: `vector-tunneling-program-key` (test "approved") generated 5 warnings (run `cargo clippy --fix --test "approved" -p vector-tunneling-program-key -- --no-deps` to apply 5 suggestions)
+warning: very complex type used. Consider factoring parts into `type` definitions
+   --> sdk/tests/steps.rs:125:32
+    |
+125 | fn hash(tunnel: &Address, run: &[([u8; 32], Vec<[u8; 32]>, Vec<u8>)]) -> [u8; 32] {
+    |                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#type_complexity
+    = note: `#[warn(clippy::type_complexity)]` on by default
+
+warning: unnecessary use of `clone` to create a slice from a reference
+   --> sdk/tests/steps.rs:141:30
+    |
+141 |     let base = hash(&tunnel, &[one.clone()]);
+    |                              ^^^^^^^^^^^^^^ help: try: `std::slice::from_ref(&one)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#cloned_ref_to_slice_refs
+    = note: `#[warn(clippy::cloned_ref_to_slice_refs)]` on by default
+
+warning: unnecessary use of `clone` to create a slice from a reference
+   --> sdk/tests/steps.rs:142:36
+    |
+142 |     assert_eq!(base, hash(&tunnel, &[one.clone()]));
+    |                                    ^^^^^^^^^^^^^^ help: try: `std::slice::from_ref(&one)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#cloned_ref_to_slice_refs
+
+warning: unnecessary use of `clone` to create a slice from a reference
+   --> sdk/tests/steps.rs:144:49
+    |
+144 |         hash(&Address::new_from_array([6; 32]), &[one.clone()]),
+    |                                                 ^^^^^^^^^^^^^^ help: try: `std::slice::from_ref(&one)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#cloned_ref_to_slice_refs
+
+warning: `vector-tunneling-sdk` (test "steps") generated 4 warnings (run `cargo clippy --fix --test "steps" -p vector-tunneling-sdk -- --no-deps` to apply 3 suggestions)
+warning: enclosing `Ok` and `?` operator are unneeded
+   --> client/src/main.rs:173:5
+    |
+173 |     Ok(party(at, &key_path(at, home, ""), creating)?)
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_question_mark
+    = note: `#[warn(clippy::needless_question_mark)]` on by default
+help: remove the enclosing `Ok` and `?` operator
+    |
+173 -     Ok(party(at, &key_path(at, home, ""), creating)?)
+173 +     party(at, &key_path(at, home, ""), creating)
+    |
+
+warning: enclosing `Ok` and `?` operator are unneeded
+    --> client/src/main.rs:2423:5
+     |
+2423 |     Ok(Slot::unused(home, homes.people).first(at)?)
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_question_mark
+help: remove the enclosing `Ok` and `?` operator
+     |
+2423 -     Ok(Slot::unused(home, homes.people).first(at)?)
+2423 +     Slot::unused(home, homes.people).first(at)
+     |
+
+warning: `vector-tunneling-client` (bin "vt") generated 2 warnings (run `cargo clippy --fix --bin "vt" -p vector-tunneling-client -- --no-deps` to apply 2 suggestions)
+warning: this function has too many arguments (9/7)
+   --> client/tests/peer.rs:872:1
+    |
+872 | / fn signs(
+873 | |     world: &World,
+874 | |     tunnel: &Vector<Tunnel>,
+875 | |     way: Way,
+...   |
+881 | |     valid_until: u64,
+882 | | ) -> ([u8; 32], Vec<u8>) {
+    | |________________________^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#too_many_arguments
+    = note: `#[warn(clippy::too_many_arguments)]` on by default
+
+warning: useless use of `vec!`
+    --> client/tests/peer.rs:1069:24
+     |
+1069 |       let mut signs_of = vec![
+     |  ________________________^
+1070 | |         (Role::Person(1), Some(own_one.key.sign)),
+1071 | |         (Role::Last, Some(own_last.key.sign)),
+1072 | |     ];
+     | |_____^
+     |
+     = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#useless_vec
+     = note: `#[warn(clippy::useless_vec)]` on by default
+help: you can use an array directly
+     |
+1069 ~     let mut signs_of = [(Role::Person(1), Some(own_one.key.sign)),
+1070 ~         (Role::Last, Some(own_last.key.sign))];
+     |
+
+warning: `vector-tunneling-client` (test "peer") generated 2 warnings (run `cargo clippy --fix --test "peer" -p vector-tunneling-client -- --no-deps` to apply 1 suggestion)
+warning: unnecessary use of `clone` to create a slice from a reference
+   --> reader/tests/pays.rs:209:45
+    |
+209 |     let with_word = scene.transaction(&run, &[word.clone()]);
+    |                                             ^^^^^^^^^^^^^^^ help: try: `std::slice::from_ref(&word)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#cloned_ref_to_slice_refs
+    = note: `#[warn(clippy::cloned_ref_to_slice_refs)]` on by default
+
+warning: unnecessary use of `clone` to create a slice from a reference
+   --> reader/tests/pays.rs:266:27
+    |
+266 |     assert!(matches!(read(&[one.clone()]), Some(Pays::Once { .. })));
+    |                           ^^^^^^^^^^^^^^ help: try: `std::slice::from_ref(&one)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#cloned_ref_to_slice_refs
+
+warning: unnecessary use of `clone` to create a slice from a reference
+   --> reader/tests/pays.rs:267:27
+    |
+267 |     assert!(matches!(read(&[other.clone()]), Some(Pays::Once { .. })));
+    |                           ^^^^^^^^^^^^^^^^ help: try: `std::slice::from_ref(&other)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#cloned_ref_to_slice_refs
+
+warning: unnecessary use of `clone` to create a slice from a reference
+   --> reader/tests/pays.rs:423:27
+    |
+423 |     assert!(matches!(read(&[good.clone()]), Some(Pays::Once { .. })));
+    |                           ^^^^^^^^^^^^^^^ help: try: `std::slice::from_ref(&good)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#cloned_ref_to_slice_refs
+
+warning: unnecessary use of `clone` to create a slice from a reference
+   --> reader/tests/pays.rs:456:23
+    |
+456 |     let data = sysvar(&[good.clone()]);
+    |                       ^^^^^^^^^^^^^^^ help: try: `std::slice::from_ref(&good)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#cloned_ref_to_slice_refs
+
+warning: unnecessary use of `clone` to create a slice from a reference
+   --> reader/tests/pays.rs:612:33
+    |
+612 |     assert_eq!(keeps(&scene, 0, &[good.clone()]), Some(true));
+    |                                 ^^^^^^^^^^^^^^^ help: try: `std::slice::from_ref(&good)`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#cloned_ref_to_slice_refs
+
+warning: `vector-tunneling-reader` (test "pays") generated 6 warnings (run `cargo clippy --fix --test "pays" -p vector-tunneling-reader -- --no-deps` to apply 6 suggestions)
+warning: very complex type used. Consider factoring parts into `type` definitions
+  --> client/tests/moves.rs:45:11
+   |
+45 |     show: Box<dyn Fn(&Address, &Address) -> Vec<Instruction>>,
+   |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#type_complexity
+   = note: `#[warn(clippy::type_complexity)]` on by default
+
+warning: very complex type used. Consider factoring parts into `type` definitions
+  --> client/tests/moves.rs:46:14
+   |
+46 |     approve: Box<dyn Fn(&Address, [u8; 32]) -> prepare::Approval>,
+   |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#type_complexity
+
+warning: very complex type used. Consider factoring parts into `type` definitions
+  --> client/tests/moves.rs:47:12
+   |
+47 |     moves: Box<dyn Fn(&Address, &Address) -> Instruction>,
+   |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#type_complexity
+
+warning: `vector-tunneling-client` (test "moves") generated 3 warnings
+warning: `vector-tunneling-client` (bin "vt" test) generated 2 warnings (2 duplicates)
+warning: `vector-tunneling-verifier` (lib test) generated 1 warning (1 duplicate)
+warning: the loop variable `one` is used to index `SCHEMES`
+   --> client/tests/stepped.rs:234:16
+    |
+234 |     for one in 0..4 {
+    |                ^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+    = note: `#[warn(clippy::needless_range_loop)]` on by default
+help: consider using an iterator and enumerate()
+    |
+234 -     for one in 0..4 {
+234 +     for (one, <item>) in SCHEMES.iter().enumerate() {
+    |
+
+warning: the loop variable `two` is used to index `SCHEMES`
+   --> client/tests/stepped.rs:235:20
+    |
+235 |         for two in 0..4 {
+    |                    ^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.98.0/index.html#needless_range_loop
+help: consider using an iterator and enumerate()
+    |
+235 -         for two in 0..4 {
+235 +         for (two, <item>) in SCHEMES.iter().enumerate() {
+    |
+
+warning: `vector-tunneling-client` (test "stepped") generated 2 warnings
+== exit 0 end 2026-12-29T23:03:13Z

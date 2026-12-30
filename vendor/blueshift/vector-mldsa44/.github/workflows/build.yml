@@ -1,0 +1,13 @@
+# The build anyone can reproduce, run by hand. CI runs the same build before
+# its tests.
+name: Verifiable build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    uses: blueshift-gg/vector/.github/workflows/build.yml@a4b38f550c9d491dad9927ad96decc146879ed53

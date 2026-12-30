@@ -1,0 +1,179 @@
+2026-12-27T12:12:19Z files that differ from the commit:  M client/src/main.rs  M client/tests/stepped.rs  M client/tests/winternitz.rs  M sdk/tests/steps.rs  M verifier/tests/steps.rs 
+2026-12-27T12:12:22Z F5 start on HEAD <commit>; <a folder in RAM> free 1162887168; C: free 1286983680
+2026-12-27T12:12:22Z group verifier starts
+2026-12-27T12:12:22Z group verifier: verifier/src/lib.rs, 46 faults, tests: --test steps --test tunnel --test stepped --test winternitz; program file at the start 63d6bc800cdcbb3f
+2026-12-27T12:22:56Z baseline exit 0 ok: test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.28s test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.61s test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s test result: ok. 39 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.32s test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.78s
+2026-12-27T12:25:47Z V01 the action lives one round longer: CAUGHT by 3 test(s): key_4_finishes_an_action_both_persons_approved_while_it_is_alive, the_last_step_is_the_proof_alone_and_comes_after_the_second, the_second_step_after_the_life_of_the_action_is_refused
+2026-12-27T12:28:05Z V02 an action never ends: CAUGHT by 4 test(s): a_first_step_waits_while_an_action_is_alive_and_lands_once_it_is_dead, key_4_finishes_an_action_both_persons_approved_while_it_is_alive, the_last_step_is_the_proof_alone_and_comes_after_the_second
+2026-12-27T12:28:35Z V03 an account beside the drawn one signs too: CAUGHT by 1 test(s): a_second_account_of_the_first_person_is_refused
+2026-12-27T12:29:04Z V04 the manual path without key 4: CAUGHT by 2 test(s): without_a_round_and_without_key_4_it_is_refused, the_recovery_account_and_the_people_name_a_new_key_4
+2026-12-27T12:29:35Z V05 a recovery may write the whole state: CAUGHT by 2 test(s): a_recovery_cannot_write_the_stage_beside_the_new_key_4, recovery_cannot_write_after_or_a_chain_end
+2026-12-27T12:30:05Z V06 a recovery may change the stage: CAUGHT by 1 test(s): a_recovery_cannot_write_the_stage_beside_the_new_key_4
+2026-12-27T12:30:35Z V07 a recovery may run an action: CAUGHT by 1 test(s): recovery_cannot_act_for_the_tunnel
+2026-12-27T12:31:04Z V08 key 4 finishes at the first step: CAUGHT by 1 test(s): key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T12:31:37Z V09 key 4 finishes after the life: CAUGHT by 1 test(s): key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T12:32:16Z V10 the finish without key 4: CAUGHT by 1 test(s): key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T12:32:53Z V11 the finish runs any action: CAUGHT by 1 test(s): key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T12:33:29Z V12 the last step and the finish keep the action: CAUGHT by 1 test(s): the_last_step_cannot_keep_the_action_it_runs
+2026-12-27T12:34:02Z V13 the last step and the finish keep the stage: CAUGHT by 1 test(s): key_4_cannot_finish_and_keep_the_stage
+2026-12-27T12:34:34Z V14 the action run is not looked at: CAUGHT by 4 test(s): key_4_finishes_an_action_both_persons_approved_while_it_is_alive, the_last_step_hashes_what_every_passthrough_runs, the_last_step_with_another_action_or_outside_its_slot_is_refused
+2026-12-27T12:35:02Z V15 a step may name a new key 4: CAUGHT by 1 test(s): a_step_cannot_write_key_4
+2026-12-27T12:35:16Z V16 the stored round starts an action again: CAUGHT by 21 test(s): a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window, one_person_lands_a_moment_in_two_steps, key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T12:35:49Z V17 the last step at the first stage: CAUGHT by 1 test(s): the_last_step_is_the_proof_alone_and_comes_after_the_second
+2026-12-27T12:36:29Z V18 the second step at any stage: CAUGHT by 1 test(s): the_second_step_cannot_come_again_once_the_tunnel_waits_for_the_last
+2026-12-27T12:36:57Z V19 the proof is not checked: CAUGHT by 1 test(s): the_first_step_keeps_the_rules_of_a_round
+2026-12-27T12:37:26Z V20 a first step while an action lives: CAUGHT by 1 test(s): a_first_step_waits_while_an_action_is_alive_and_lands_once_it_is_dead
+2026-12-27T12:37:55Z V21 the stored round is not the round: CAUGHT by 1 test(s): the_first_step_must_store_its_round_as_after
+2026-12-27T12:38:26Z V22 a round three ahead: CAUGHT by 1 test(s): the_first_step_keeps_the_rules_of_a_round
+2026-12-27T12:38:56Z V23 a first step one round after its window: CAUGHT by 1 test(s): the_first_step_keeps_the_rules_of_a_round
+2026-12-27T12:39:22Z V24 the other person may sign the first step: CAUGHT by 1 test(s): the_second_person_cannot_take_the_first_step
+2026-12-27T12:39:39Z V25 person 1 always goes first: CAUGHT by 5 test(s): the_second_person_steps_only_for_the_action_its_own_command_names, key_4_finishes_an_action_both_persons_approved_while_it_is_alive, a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window
+2026-12-27T12:39:54Z V26 the first value one step too far: CAUGHT by 33 test(s): a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window, one_person_lands_a_moment_in_two_steps, key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T12:40:22Z V27 the other chain end may change at the first step: CAUGHT by 1 test(s): the_first_step_cannot_write_the_chain_end_of_the_other_person
+2026-12-27T12:40:52Z V28 any stage at the first step: CAUGHT by 1 test(s): the_first_step_must_write_the_stage_of_the_first_step
+2026-12-27T12:41:22Z V29 the first step may run an action: CAUGHT by 1 test(s): the_first_and_second_steps_cannot_act_for_the_tunnel
+2026-12-27T12:41:46Z V30 a round that does not open the tunnel: CAUGHT by 1 test(s): the_first_step_keeps_the_rules_of_a_round
+2026-12-27T12:42:09Z V31 one person at step 1: CAUGHT by 2 test(s): one_person_lands_a_moment_in_two_steps, one_person_steps_once_and_then_the_round_runs_the_action
+2026-12-27T12:42:39Z V32 the second step after the life: CAUGHT by 1 test(s): the_second_step_after_the_life_of_the_action_is_refused
+2026-12-27T12:43:13Z V33 the first person may sign the second step: CAUGHT by 1 test(s): the_second_step_needs_the_drawn_account_of_the_second_person
+2026-12-27T12:43:43Z V34 the second step may change the first chain end: CAUGHT by 1 test(s): the_second_step_cannot_write_the_chain_end_of_the_first_person
+2026-12-27T12:44:15Z V35 the second step may change the action: CAUGHT by 1 test(s): the_second_step_cannot_change_the_action_the_first_person_stored
+2026-12-27T12:44:44Z V36 the second step in any slot: CAUGHT by 2 test(s): a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window, the_second_step_lands_only_in_its_drawn_slot_window
+2026-12-27T12:44:59Z V37 the second step in the slot of the last: CAUGHT by 15 test(s): two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes, key_4_finishes_an_action_both_persons_approved_while_it_is_alive, a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window
+2026-12-27T12:45:30Z V38 the second step may run an action: CAUGHT by 1 test(s): the_second_step_cannot_act_for_the_tunnel
+2026-12-27T12:46:05Z V39 the last step after the life: CAUGHT by 1 test(s): the_last_step_is_the_proof_alone_and_comes_after_the_second
+2026-12-27T12:46:37Z V40 the last step with other signers: CAUGHT by 1 test(s): the_last_step_is_the_proof_alone_and_comes_after_the_second
+2026-12-27T12:47:12Z V41 the last step keeps the state: CAUGHT by 1 test(s): the_last_step_cannot_keep_the_action_it_runs
+2026-12-27T12:47:48Z V42 the last step in any slot: CAUGHT by 2 test(s): a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window, the_last_step_with_another_action_or_outside_its_slot_is_refused
+2026-12-27T12:48:26Z V43 the last step runs any action: CAUGHT by 3 test(s): the_last_step_hashes_what_every_passthrough_runs, the_last_step_with_another_action_or_outside_its_slot_is_refused, the_tunnels_own_move_stays_in_the_hash_of_the_last_step
+2026-12-27T12:48:43Z V44 the revealed values one step too far: CAUGHT by 17 test(s): one_person_lands_a_moment_in_two_steps, two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes, a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window
+2026-12-27T12:49:15Z V45 any write is a finish: CAUGHT by 2 test(s): key_4_cannot_finish_and_keep_the_stage, key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T12:49:53Z V46 a tunnel made with a moment under way: CAUGHT by 1 test(s): a_tunnel_that_could_never_sign_is_never_created
+2026-12-27T12:49:54Z 46 of 46 faults caught; file restored and the same as before: True; program file the same as at the start: True
+2026-12-27T12:49:54Z group verifier ended with exit 0; repository status lines 5
+2026-12-27T12:49:54Z group signers starts
+2026-12-27T12:49:54Z group signers: verifier/src/signers.rs, 7 faults, tests: --test steps --test tunnel --test stepped --test winternitz; program file at the start 63d6bc800cdcbb3f
+2026-12-27T12:50:23Z baseline exit 0 ok: test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.60s test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.58s test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s test result: ok. 39 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.93s test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.30s
+2026-12-27T12:50:54Z S01 one signer that is not the tunnel signs alone: SURVIVED
+2026-12-27T12:51:23Z S02 the tunnel among others signs alone: CAUGHT by 1 test(s): the_last_step_is_the_proof_alone_and_comes_after_the_second
+2026-12-27T12:51:53Z S03 the move of a signer goes into the action: CAUGHT by 2 test(s): key_4_finishes_an_action_both_persons_approved_while_it_is_alive, key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T12:52:30Z S04 a move of the tunnel is left out of the action: CAUGHT by 1 test(s): the_tunnels_own_move_stays_in_the_hash_of_the_last_step
+2026-12-27T12:52:49Z S05 the action leaves out the data: CAUGHT by 8 test(s): two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes, a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window, one_person_lands_a_moment_in_two_steps
+2026-12-27T12:53:04Z S06 the action leaves out the accounts: CAUGHT by 8 test(s): one_person_lands_a_moment_in_two_steps, key_4_finishes_an_action_both_persons_approved_while_it_is_alive, two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes
+2026-12-27T12:53:35Z S07 the action of the first Passthrough only: CAUGHT by 1 test(s): the_last_step_hashes_what_every_passthrough_runs
+2026-12-27T12:53:35Z 6 of 7 faults caught; file restored and the same as before: True; program file the same as at the start: True
+2026-12-27T12:53:35Z group signers ended with exit 0; repository status lines 5
+2026-12-27T12:53:37Z group sdk starts
+2026-12-27T12:53:37Z group sdk: sdk/src/lib.rs, 14 faults, tests: --test steps --test tunnel --test stepped --test winternitz; program file at the start 63d6bc800cdcbb3f
+2026-12-27T12:54:02Z baseline exit 0 ok: test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.14s test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.61s test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s test result: ok. 39 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.88s test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.12s
+2026-12-27T12:54:58Z K01 the stage byte without the first person: CAUGHT by 3 test(s): what_a_machine_does_next_follows_the_stage_and_the_life_of_the_action, two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes, a_stage_byte_gives_back_the_stage_it_was_made_of
+2026-12-27T12:55:55Z K02 the stage byte with the depths swapped: CAUGHT by 2 test(s): a_stage_byte_gives_back_the_stage_it_was_made_of, a_value_further_back_on_the_chain_does_not_change_the_draw
+2026-12-27T12:56:56Z K03 a stage byte with the top bit: CAUGHT by 1 test(s): a_stage_byte_that_names_no_stage_is_refused
+2026-12-27T12:57:55Z K04 a stage byte of step 3: CAUGHT by 2 test(s): a_stage_byte_that_names_no_stage_is_refused, an_identity_whose_stage_byte_names_no_stage_is_refused
+2026-12-27T12:59:44Z K05 a stage byte with bits and no step: CAUGHT by 2 test(s): a_stage_byte_that_names_no_stage_is_refused, an_identity_whose_stage_byte_names_no_stage_is_refused
+2026-12-27T13:00:38Z K06 the slot draw without the step: CAUGHT by 1 test(s): the_drawn_slot_is_the_hash_of_the_step_the_round_and_both_values
+2026-12-27T13:01:30Z K07 the slot draw without the second value: CAUGHT by 1 test(s): the_drawn_slot_is_the_hash_of_the_step_the_round_and_both_values
+2026-12-27T13:02:23Z K08 a window one slot longer: CAUGHT by 4 test(s): a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window, a_step_may_land_from_its_drawn_slot_to_late_slots_after_it_in_every_span, the_last_step_with_another_action_or_outside_its_slot_is_refused
+2026-12-27T13:03:03Z K09 a window of its first slot only: CAUGHT by 4 test(s): two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes, a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window, a_step_may_land_from_its_drawn_slot_to_late_slots_after_it_in_every_span
+2026-12-27T13:03:55Z K10 the action hash without the data length: CAUGHT by 1 test(s): the_hash_of_an_action_holds_the_length_of_each_instructions_data
+2026-12-27T13:04:47Z K11 a span of 0: SURVIVED
+2026-12-27T13:05:45Z K12 a late window as long as the span: CAUGHT by 2 test(s): an_identity_names_its_span_its_late_slots_and_its_life, a_tunnel_that_could_never_sign_is_never_created
+2026-12-27T13:06:43Z K13 a life of 0: CAUGHT by 2 test(s): an_identity_names_its_span_its_late_slots_and_its_life, a_tunnel_that_could_never_sign_is_never_created
+2026-12-27T13:07:33Z K14 any stage byte in an identity: CAUGHT by 1 test(s): an_identity_whose_stage_byte_names_no_stage_is_refused
+2026-12-27T13:07:33Z 13 of 14 faults caught; file restored and the same as before: True; program file the same as at the start: True
+2026-12-27T13:07:33Z group sdk ended with exit 0; repository status lines 5
+2026-12-27T13:07:35Z group client-sdk starts
+2026-12-27T13:07:35Z group client-sdk: sdk/src/client.rs, 7 faults, tests: --test steps --test stepped --test winternitz; program file at the start 63d6bc800cdcbb3f
+2026-12-27T13:08:16Z baseline exit 0 ok: test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.76s test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.47s test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s test result: ok. 39 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.79s
+2026-12-27T13:08:47Z C01 the first update without the round: CAUGHT by 36 test(s): the_second_person_steps_only_for_the_action_its_own_command_names, two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes, key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T13:09:18Z C02 the second update with a stage of 0: CAUGHT by 17 test(s): a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window, two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes, key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T13:09:52Z C03 the last step writes one byte: CAUGHT by 11 test(s): two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes, a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window, key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T13:10:27Z C04 the second update at the other chain end: CAUGHT by 16 test(s): two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes, a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window, key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T13:11:06Z C05 both chain ends at one place: CAUGHT by 17 test(s): a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window, two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes, key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T13:11:35Z C06 the action hash leaves out the accounts: CAUGHT by 10 test(s): the_second_person_steps_only_for_the_action_its_own_command_names, key_4_finishes_an_action_both_persons_approved_while_it_is_alive, two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes
+2026-12-27T13:12:07Z C07 a tunnel made with a stage: CAUGHT by 48 test(s): what_a_machine_does_next_follows_the_stage_and_the_life_of_the_action, one_person_lands_a_moment_in_two_steps, the_second_person_steps_only_for_the_action_its_own_command_names
+2026-12-27T13:12:07Z 7 of 7 faults caught; file restored and the same as before: True; program file the same as at the start: True
+2026-12-27T13:12:07Z group client-sdk ended with exit 0; repository status lines 5
+2026-12-27T13:12:10Z group moment starts
+2026-12-27T13:12:10Z group moment: client/src/moment.rs, 17 faults, tests: --test stepped; program file at the start 63d6bc800cdcbb3f
+2026-12-27T13:12:44Z baseline exit 0 ok: test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 16.04s
+2026-12-27T13:13:11Z M01 the window starts one slot late: CAUGHT by 3 test(s): a_window_starts_at_the_first_slot_from_now_that_is_the_drawn_slot_of_a_span, two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes, a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window
+2026-12-27T13:13:39Z M02 the window at the drawn slot itself: CAUGHT by 2 test(s): a_window_starts_at_the_first_slot_from_now_that_is_the_drawn_slot_of_a_span, two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes
+2026-12-27T13:14:16Z M03 an action lives one round more: CAUGHT by 2 test(s): what_a_machine_does_next_follows_the_stage_and_the_life_of_the_action, key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T13:14:53Z M04 an action never ends: CAUGHT by 2 test(s): what_a_machine_does_next_follows_the_stage_and_the_life_of_the_action, key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T13:15:12Z M05 the second step at the slot of the last: CAUGHT by 3 test(s): a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window, two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes, key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T13:15:34Z M06 the last step at the slot of the second: CAUGHT by 2 test(s): a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window, two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes
+2026-12-27T13:15:53Z M07 the values one step too far: CAUGHT by 4 test(s): two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes, one_person_lands_a_moment_in_two_steps, a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window
+2026-12-27T13:16:27Z M08 the second step at stage 2: CAUGHT by 1 test(s): the_second_step_is_planned_only_while_the_tunnel_waits_for_it
+2026-12-27T13:17:01Z M09 the first person takes the second step: CAUGHT by 1 test(s): what_a_machine_does_next_follows_the_stage_and_the_life_of_the_action
+2026-12-27T13:17:36Z M10 any machine sends the last step: CAUGHT by 1 test(s): what_a_machine_does_next_follows_the_stage_and_the_life_of_the_action
+2026-12-27T13:18:07Z M11 the second person agrees with any action: CAUGHT by 2 test(s): the_second_person_steps_only_for_the_action_its_own_command_names, key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T13:18:42Z M12 key 4 finishes at the first step: CAUGHT by 1 test(s): key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T13:19:23Z M13 key 4 finishes after the life: CAUGHT by 1 test(s): key_4_finishes_an_action_both_persons_approved_while_it_is_alive
+2026-12-27T13:19:41Z M14 the first value one step too far: CAUGHT by 2 test(s): key_4_finishes_an_action_both_persons_approved_while_it_is_alive, two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes
+2026-12-27T13:20:23Z M15 one person at step 1: CAUGHT by 1 test(s): one_person_lands_a_moment_in_two_steps
+2026-12-27T13:20:41Z M16 person 1 always steps first: CAUGHT by 4 test(s): a_step_sent_out_of_its_window_is_refused_and_the_same_instructions_land_in_the_next_window, the_second_person_steps_only_for_the_action_its_own_command_names, two_people_land_a_moment_in_three_steps_for_every_pair_of_schemes
+2026-12-27T13:21:14Z M17 two windows only: CAUGHT by 1 test(s): the_lines_vt_prints_are_as_agreed
+2026-12-27T13:21:14Z 17 of 17 faults caught; file restored and the same as before: True; program file the same as at the start: True
+2026-12-27T13:21:14Z group moment ended with exit 0; repository status lines 5
+2026-12-27T13:21:17Z group store starts
+2026-12-27T13:21:17Z group store: client/src/store.rs, 14 faults, tests: --test winternitz --test at_once --test moves --test hidden --test stepped; program file at the start 63d6bc800cdcbb3f
+2026-12-27T13:22:17Z baseline exit 0 ok: test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 8.69s test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.91s test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.70s test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.91s test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+2026-12-27T13:23:18Z T01 the key after a Winternitz key is drawn: CAUGHT by 1 test(s): a_winternitz_key_is_never_drawn_and_an_account_that_holds_one_keeps_winternitz
+2026-12-27T13:24:18Z T02 a record written after the key signed: CAUGHT by 1 test(s): a_record_holds_the_tunnel_nonce_and_stays_that_of_the_one_transaction_a_winternitz_key_signed
+2026-12-27T13:25:21Z T03 a record without the new key 4: CAUGHT by 1 test(s): a_recovery_record_keeps_the_new_key_4_after_the_nonce
+2026-12-27T13:26:23Z T04 a record of any length: CAUGHT by 1 test(s): a_recovery_record_keeps_the_new_key_4_after_the_nonce
+2026-12-27T13:27:24Z T05 an account waits with a key that is not shown: CAUGHT by 1 test(s): an_account_waits_while_it_shows_its_key_and_its_record_holds_the_tunnel_nonce
+2026-12-27T13:28:23Z T06 an account waits with another nonce: CAUGHT by 1 test(s): an_account_waits_while_it_shows_its_key_and_its_record_holds_the_tunnel_nonce
+2026-12-27T13:29:26Z T07 a Winternitz key waits before it signs: CAUGHT by 1 test(s): an_account_waits_while_it_shows_its_key_and_its_record_holds_the_tunnel_nonce
+2026-12-27T13:30:33Z T08 the record of a signed key is taken away: CAUGHT by 1 test(s): a_record_goes_before_the_key_signs_a_move_of_its_own_account_unless_it_has_signed
+2026-12-27T13:31:36Z T09 only key 0 has records: CAUGHT by 1 test(s): a_record_stands_beside_its_own_key_and_one_beside_a_later_key_counts
+2026-12-27T13:32:54Z T10 every account is of Winternitz keys: CAUGHT by 1 test(s): an_account_tells_whether_its_keys_are_winternitz_keys
+2026-12-27T13:34:26Z T11 a Winternitz key never signed: CAUGHT by 2 test(s): a_winternitz_key_gives_the_same_signature_again_for_the_same_message_and_signs_no_other, an_account_waits_while_it_shows_its_key_and_its_record_holds_the_tunnel_nonce
+2026-12-27T13:35:33Z T13 the key found opened as the next key: CAUGHT by 1 test(s): key_4_with_a_winternitz_key_signs_the_manual_path_twice_and_moves_to_a_winternitz_key_each_time
+2026-12-27T13:36:41Z T14 every record beside key 0: CAUGHT by 1 test(s): a_record_stands_beside_its_own_key_and_one_beside_a_later_key_counts
+2026-12-27T13:37:52Z T15 the next Winternitz key is zeros: CAUGHT by 2 test(s): a_winternitz_signature_writes_the_hash_of_the_next_key_of_its_account, a_shown_winternitz_account_is_read_as_the_key_on_the_ledger_and_not_as_a_later_key_kept_beside_it
+2026-12-27T13:37:52Z 14 of 14 faults caught; file restored and the same as before: True; program file the same as at the start: True
+2026-12-27T13:37:52Z group store ended with exit 0; repository status lines 5
+2026-12-27T13:37:52Z group party starts
+2026-12-27T13:37:52Z group party: client/src/party.rs, 15 faults, tests: --test winternitz --test moves --test hidden --test stepped; program file at the start 63d6bc800cdcbb3f
+2026-12-27T13:38:52Z baseline exit 0 ok: test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.98s test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.74s test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.77s test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.45s
+2026-12-27T13:39:55Z Y01 a shown key compared after its state, Winternitz too: CAUGHT by 1 test(s): a_shown_winternitz_account_is_read_as_the_key_on_the_ledger_and_not_as_a_later_key_kept_beside_it
+2026-12-27T13:41:16Z Y02 a shown key compared not at all: CAUGHT by 2 test(s): a_slot_does_not_take_a_key_it_does_not_keep_for_its_own, a_shown_winternitz_account_is_read_as_the_key_on_the_ledger_and_not_as_a_later_key_kept_beside_it
+2026-12-27T13:42:20Z Y03 a Winternitz key that has not signed when opened: CAUGHT by 2 test(s): a_record_holds_the_tunnel_nonce_and_stays_that_of_the_one_transaction_a_winternitz_key_signed, a_record_goes_before_the_key_signs_a_move_of_its_own_account_unless_it_has_signed
+2026-12-27T13:43:20Z Y04 a Winternitz key that signed once is not spent: CAUGHT by 2 test(s): a_winternitz_key_gives_the_same_signature_again_for_the_same_message_and_signs_no_other, an_account_waits_while_it_shows_its_key_and_its_record_holds_the_tunnel_nonce
+2026-12-27T13:44:07Z Y05 a refusal is never told apart: CAUGHT by 1 test(s): a_refusal_of_another_message_is_told_apart_by_the_tunnel_nonce
+2026-12-27T13:44:54Z Y06 the two refusal sentences swapped: CAUGHT by 1 test(s): a_refusal_of_another_message_is_told_apart_by_the_tunnel_nonce
+2026-12-27T13:45:46Z Y07 a Winternitz key gets an expiry: CAUGHT by 1 test(s): a_winternitz_key_signs_once_so_a_transaction_it_signs_gets_no_expiry
+2026-12-27T13:46:42Z Y08 the signature names a next key of zeros: CAUGHT by 1 test(s): a_winternitz_signature_writes_the_hash_of_the_next_key_of_its_account
+2026-12-27T13:47:37Z Y09 the miss sentence shorter: CAUGHT by 1 test(s): the_lines_vt_prints_for_a_winternitz_key_are_as_agreed
+2026-12-27T13:48:32Z Y10 the spent sentence shorter: CAUGHT by 1 test(s): the_lines_vt_prints_for_a_winternitz_key_are_as_agreed
+2026-12-27T13:49:27Z Y11 the waits sentence shorter: CAUGHT by 1 test(s): the_lines_vt_prints_for_a_winternitz_key_are_as_agreed
+2026-12-27T13:50:24Z Y12 the unknown kind sentence shorter: CAUGHT by 1 test(s): the_lines_vt_prints_for_a_winternitz_key_are_as_agreed
+2026-12-27T13:51:32Z Y13 an XMSS key beside a Winternitz key is taken: CAUGHT by 1 test(s): an_xmss_account_is_refused_beside_a_winternitz_key_and_every_other_pair_is_taken
+2026-12-27T13:52:27Z Y14 an XMSS key is refused beside any key: CAUGHT by 1 test(s): an_xmss_account_is_refused_beside_a_winternitz_key_and_every_other_pair_is_taken
+2026-12-27T13:53:35Z Y15 the XMSS sentence shorter: CAUGHT by 1 test(s): an_xmss_account_is_refused_beside_a_winternitz_key_and_every_other_pair_is_taken
+2026-12-27T13:53:35Z 15 of 15 faults caught; file restored and the same as before: True; program file the same as at the start: True
+2026-12-27T13:53:35Z group party ended with exit 0; repository status lines 5
+2026-12-27T13:53:38Z group peer starts
+2026-12-27T13:53:38Z group peer: client/src/peer.rs, 3 faults, tests: --test winternitz --test peer; program file at the start 63d6bc800cdcbb3f
+2026-12-27T13:54:11Z baseline exit 0 ok: test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.44s test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.55s
+2026-12-27T13:54:55Z P01 a Winternitz account of the other side not taken: CAUGHT by 1 test(s): the_other_machine_builds_the_same_approval_for_a_shown_winternitz_account
+2026-12-27T13:55:37Z P02 a Winternitz signature of the wrong length: CAUGHT by 1 test(s): the_other_machine_builds_the_same_approval_for_a_shown_winternitz_account
+2026-12-27T13:56:10Z P03 a Winternitz key of the other side not one-time: CAUGHT by 1 test(s): the_other_machine_builds_the_same_approval_for_a_shown_winternitz_account
+2026-12-27T13:56:11Z 3 of 3 faults caught; file restored and the same as before: True; program file the same as at the start: True
+2026-12-27T13:56:11Z group peer ended with exit 0; repository status lines 5
+2026-12-27T13:56:14Z group main starts
+2026-12-27T13:56:14Z group main: client/src/main.rs, 8 faults, tests: --bin vt; program file at the start 63d6bc800cdcbb3f
+2026-12-27T13:56:27Z baseline exit 0 ok: test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.52s
+2026-12-27T13:56:33Z N01 a one-time key gets an expiry: SURVIVED
+2026-12-27T13:56:40Z N02 a refusal read as a miss: CAUGHT by 1 test(s): tests::a_winternitz_key_that_refused_another_message_is_told_by_its_record_and_not_as_a_miss
+2026-12-27T13:56:51Z N03 the recovery account left out of the wait: SURVIVED
+2026-12-27T13:57:04Z N04 no record beside a Winternitz key: SURVIVED
+2026-12-27T13:57:13Z N05 the accounts move after a Winternitz key signed: CAUGHT by 1 test(s): tests::nothing_moves_once_a_winternitz_key_has_signed_and_the_accounts_move_before
+2026-12-27T13:57:24Z N06 the manual path takes XMSS beside a Winternitz key 4: SURVIVED
+2026-12-27T13:57:36Z N07 the recovery path takes XMSS beside a Winternitz recovery account: SURVIVED
+2026-12-27T13:57:44Z N08 person 1 takes person 2's XMSS account beside its Winternitz key: SURVIVED
+2026-12-27T13:57:44Z 2 of 8 faults caught; file restored and the same as before: True; program file the same as at the start: True
+2026-12-27T13:57:44Z group main ended with exit 0; repository status lines 5
+2026-12-27T13:57:49Z F5 end; <a folder in RAM> free 2126065664; C: free 1298157568

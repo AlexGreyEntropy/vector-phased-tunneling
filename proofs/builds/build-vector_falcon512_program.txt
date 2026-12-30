@@ -1,0 +1,33 @@
+== vector_falcon512_program start 2026-12-24T02:08:39Z
+$ solana-verify build <repo> --workspace-path <repo>/vendor/blueshift/vector-falcon512 --library-name vector_falcon512_program --arch v3
+Mounting path: <repo>
+Workspace path: <repo>/vendor/blueshift/vector-falcon512
+Found docker image for Solana version 4.3.0
+Workdir: /build
+Building program at /build//vendor/blueshift/vector-falcon512/program/
+Building manifest path: /build//vendor/blueshift/vector-falcon512/program/Cargo.toml
+No Docker resource limits are set.
+You can set the SVB_DOCKER_MEMORY_LIMIT and SVB_DOCKER_CPU_LIMIT environment variables to limit Docker resources.
+For example: SVB_DOCKER_MEMORY_LIMIT=2g SVB_DOCKER_CPU_LIMIT=2.
+Using container Rust toolchain: 1.97.1-x86_64-unknown-linux-gnu
+   Compiling five8_core v1.0.0
+   Compiling solana-program-error v3.0.1
+   Compiling solana-define-syscall v5.4.0
+   Compiling solana-shake v0.1.1
+   Compiling five8_const v1.0.0
+   Compiling five8 v1.0.0
+   Compiling solana-falcon512 v0.2.1
+   Compiling solana-address v2.9.1
+   Compiling solana-account-view v3.0.0
+   Compiling solana-instruction-view v3.0.0
+   Compiling pinocchio v0.12.0
+   Compiling vector-interface v0.2.0-rc.2 (/build/vendor/blueshift/vector/crates/verifier)
+   Compiling vector-falcon512 v0.1.0-rc.2 (/build/vendor/blueshift/vector-falcon512/sdk)
+   Compiling vector-falcon512-program v0.1.0-rc.2 (/build/vendor/blueshift/vector-falcon512/program)
+    Finished `release` profile [optimized] target(s) in 7.26s
+Finished building program
+Program Solana version: v4.3.0
+Docker image Solana version: v4.3.0
+cddeccb6c04d230267b23b0157456d18aec254a646dd1f68faa39febebbcf15a
+== vector_falcon512_program exit 0 end 2026-12-24T02:08:55Z
+== vector_falcon512_program sha256 02e882074e3f38f4ea117fdd30c1f01e4a9a0a86a335ad0016199a1b0b679c18 bytes 103848 verify_hash cddeccb6c04d230267b23b0157456d18aec254a646dd1f68faa39febebbcf15a

@@ -1,0 +1,31 @@
+== vector_tunneling_verifier from a clean copy of the working tree, start 2026-12-26T00:21:29Z
+$ solana-verify build <repo> --library-name vector_tunneling_verifier --arch v3
+Mounting path: <repo>
+Workspace path: <repo>
+Found docker image for Solana version 4.3.0
+Workdir: /build
+Building program at /build//verifier/
+Building manifest path: /build//verifier/Cargo.toml
+Using docker resource limits: memory: Some("3g"), cpus: Some("2")
+Using container Rust toolchain: 1.97.1-x86_64-unknown-linux-gnu
+   Compiling five8_core v1.0.0
+   Compiling solana-define-syscall v5.4.0
+   Compiling five8 v1.0.0
+   Compiling five8_const v1.0.0
+   Compiling solana-program-error v3.0.1
+   Compiling solana-address v2.9.1
+   Compiling solana-nostd-sha256 v0.2.0
+   Compiling solana-account-view v3.0.0
+   Compiling solana-instruction-view v3.0.0
+   Compiling solana-quicknet v0.4.0 (/build/quicknet)
+   Compiling pinocchio v0.12.0
+   Compiling vector-tunneling-sdk v0.1.0 (/build/sdk)
+   Compiling vector-interface v0.2.0-rc.2 (/build/vendor/blueshift/vector/crates/verifier)
+   Compiling vector-tunneling-verifier v0.1.0 (/build/verifier)
+    Finished `release` profile [optimized] target(s) in 7.42s
+Finished building program
+Program Solana version: v4.3.0
+Docker image Solana version: v4.3.0
+c43bd6cc5f657886de3b15578f34f38eb9b9867dc50b72f71220fa4197ed5f3d
+== vector_tunneling_verifier exit 0 end 2026-12-26T00:22:10Z
+== vector_tunneling_verifier sha256 288b6b57c20bb461555571193b2cb60c389340e31b359dd22e17ed18709536f1 bytes 70008 verify_hash c43bd6cc5f657886de3b15578f34f38eb9b9867dc50b72f71220fa4197ed5f3d

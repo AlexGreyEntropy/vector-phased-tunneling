@@ -1,0 +1,19 @@
+== vt tunnel moment 1000000 --people 2 --as 1 2026-12-27T06:20:07Z
+round 35183014 does not open the tunnel
+round 35183015 does not open the tunnel
+round 35183016 does not open the tunnel
+round 35183017 does not open the tunnel
+round 35183018 does not open the tunnel
+round 35183019 does not open the tunnel
+round 35183020 opens for person 2
+person 1 draws account 2 (xmss)
+sent 0e11bc14a1e422dcba6a6c5995ba3cde2fc412a8a4102bba4051491ce4d2c8ed (331 bytes)
+finalized in slot 1639837 fee 5000 compute 2168
+sent bd359dca3e5251b1887b717a858286aeada3e3c1372374db6c1cbdd65aef680a (2001 bytes)
+finalized in slot 1639866 fee 5000 compute 307745
+step 2 of 3 landed in slot 1639866, 0 slots after its window opened
+sent 27b248ca4a9b62aafa224b482eaa397a61c7299feacc1c3ab26504a5f0f9be7c (787 bytes)
+finalized in slot 1639897 fee 5000 compute 269358
+step 3 of 3 landed in slot 1639897, 0 slots after its window opened
+from the first round to finalized: 14.7 seconds
+exit 0 2026-12-27T06:20:40Z

@@ -1,0 +1,52 @@
+== vt tunnel recover --people 2 --person1 xmss --as 1 --connect 172.17.0.3:7000 || tunnel recover --people 2 --person2 mayo2 --as 2 --listen 7000 --to <another address> 2026-12-25T06:21:41Z
+P1 +0.464 | the new key 4 is 23j6S3DzYtXDUveqGCACQHn1NfuBcJmfWD67oS7fVWTu
+P1 +0.465 | type its first 8 characters to go on:
+P2 +1.668 | waiting for the other person on port 7000
+P- +1.678 | -- typed by the driver on person 1's side: 23j6S3Dz
+P2 +3.060 | the other person is connected
+P2 +3.061 | the new key 4 is 23j6S3DzYtXDUveqGCACQHn1NfuBcJmfWD67oS7fVWTu
+P2 +3.061 | error: not confirmed, nothing was sent
+P2 +3.075 | exit 1
+P1 +3.318 | the transaction did not land: connection aborted
+P1 +3.748 | error: connection aborted
+P1 +3.760 | exit 1
+== vt tunnel recover --people 2 --person1 xmss --as 1 --connect 172.17.0.3:7000 || tunnel recover --people 2 --person2 mayo2 --as 2 --listen 7000 --to <the new key 4> 2026-12-25T06:21:45Z
+P1 +0.465 | the new key 4 is BRzk92kxtSxzEmeJtYJSApc7H9ibnSG3qQJ1YfgFjgcg
+P1 +0.465 | type its first 8 characters to go on:
+P2 +1.737 | waiting for the other person on port 7000
+P- +1.757 | -- typed by the driver on person 1's side: BRzk92kx
+P2 +3.440 | the other person is connected
+P2 +3.563 | sent c7707fa3871b621adf6a524a6cfdb0d29db1ccd4600264ce74970cc6a451f262 (3225 bytes)
+P2 +4.214 | finalized in slot 731032 fee 5000 compute 965315
+P2 +4.386 | sent 7b738cee44d030adb2c9df6e4d352bed80e8256f286c25c7caae043ddb825798 (297 bytes)
+P2 +4.390 | sent 06a7d779603b23238f5f9d60a24535e353f90263f16082d9b53e00183863ac04 (297 bytes)
+P2 +4.397 | sent be0ea820355e697c070279a11ebca275e4dd40017a93de160922dac81faf0aed (297 bytes)
+P2 +4.424 | sent 1e0c58fd0f2fc4e7bcf1a2bb01c14d8653e15826fb83addd92d8525e87c7de6c (297 bytes)
+P2 +4.433 | sent 79b44ec577f949db45bddd0c9fae3778d71c2a21d2dc57899cbf583d89f754be (297 bytes)
+P2 +5.022 | finalized in slot 731036 fee 5000 compute 1206464
+P2 +5.023 | finalized in slot 731036 fee 5000 compute 1201253
+P2 +5.024 | finalized in slot 731036 fee 5000 compute 1213362
+P2 +5.064 | finalized in slot 731036 fee 5000 compute 1176938
+P2 +5.074 | finalized in slot 731036 fee 5000 compute 1086091
+P2 +5.075 | the signers are shown after 1.6 seconds
+P1 +5.611 | sent 5f03e0d57fc11c0933547f17df8c4db2bcea138d5aa49c27df7ad1d10fc44ac6 (331 bytes)
+P1 +5.623 | sent 3d1da03ccf28533804bac9976bc641e6d0a75aab96a56decdf79ab35c219593a (3225 bytes)
+P1 +5.958 | finalized in slot 731042 fee 5000 compute 2168
+P1 +6.268 | finalized in slot 731042 fee 5000 compute 965315
+P1 +6.371 | sent 1539f50d087c526acd91478542673f9c977bdf01981b4bb110a691c902bccead (297 bytes)
+P1 +6.379 | sent 0cf852c9bdbd310870a1b06bc7601174cf221582a1baadebe3f6c3d42c4c56ff (297 bytes)
+P1 +6.379 | sent 6beed9b96b7e7590e9a431f175fd44d45760000b0e1ec2db9c0e90184e0dcbc2 (297 bytes)
+P1 +6.417 | sent 0a9edc9ea8274811e0362d27bc0a48709fc8b5b11360e7eb2b42ea30b2893c25 (297 bytes)
+P1 +6.436 | sent 836f0e5c7016177e349a615613e5829d4a3ea99adb53c9495d61d59e30c2133d (297 bytes)
+P1 +7.032 | finalized in slot 731046 fee 5000 compute 1201253
+P1 +7.035 | finalized in slot 731046 fee 5000 compute 1206464
+P1 +7.046 | finalized in slot 731046 fee 5000 compute 1213362
+P1 +7.060 | finalized in slot 731046 fee 5000 compute 1176938
+P1 +7.080 | finalized in slot 731046 fee 5000 compute 1086091
+P1 +7.081 | the signers are shown after 3.6 seconds
+P1 +7.723 | sent 24640fcd21fd429c8facf0fcbd5383aa04e2f27a7395810dc4163fbfbbe29b6c (2287 bytes)
+P2 +8.217 | key 4 is now BRzk92kxtSxzEmeJtYJSApc7H9ibnSG3qQJ1YfgFjgcg
+P2 +8.233 | exit 0
+P1 +8.369 | finalized in slot 731053 fee 5000 compute 907553
+P1 +8.369 | key 4 is now BRzk92kxtSxzEmeJtYJSApc7H9ibnSG3qQJ1YfgFjgcg
+P1 +8.386 | exit 0

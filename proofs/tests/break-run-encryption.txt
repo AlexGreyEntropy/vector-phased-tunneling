@@ -1,0 +1,158 @@
+start 2026-12-27T19:48:00Z shm free 1235091456
+2026-12-27T19:48:00Z group sealed: client/src/sealed.rs, 14 faults, tests: --test sealed --test chain --test at_once --test terminal; program file at the start 63d6bc800cdcbb3f
+restart 2026-12-27T19:53:56Z after the cache was deleted, shm free 3211001856
+2026-12-27T19:53:56Z group sealed: client/src/sealed.rs, 14 faults, tests: --test sealed --test chain --test at_once --test terminal; program file at the start 63d6bc800cdcbb3f
+restart 2026-12-27T20:01:46Z with test stages (a later stage only when the earlier caught nothing), shm free 2562678784
+2026-12-27T20:01:46Z group sealed: client/src/sealed.rs, 14 faults, tests in stages: --test sealed --test terminal / --test chain --test at_once; program file at the start 63d6bc800cdcbb3f
+2026-12-27T20:09:51Z baseline --test sealed --test terminal exit 0 ok: test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.84s test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.37s
+2026-12-27T20:25:22Z baseline --test chain --test at_once exit 0 ok: test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 920.03s test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.40s
+2026-12-27T20:26:39Z E01 the folder file's start is not checked: CAUGHT by 2 test(s): a_folder_file_of_other_settings_another_size_or_another_start_is_refused, a_passphrase_typed_at_a_terminal_is_never_shown_and_a_new_folder_asks_it_twice
+2026-12-27T20:27:59Z E02 the scrypt settings are not checked: CAUGHT by 1 test(s): a_folder_file_of_other_settings_another_size_or_another_start_is_refused
+2026-12-27T20:29:30Z E03 a wrong passphrase opens the folder: CAUGHT by 1 test(s): a_wrong_passphrase_is_refused_by_the_folder_file_before_any_key_is_read
+2026-12-27T20:30:51Z E04 the folder file is written over: CAUGHT by 2 test(s): the_folder_file_holds_the_scrypt_settings_17_8_1_and_only_its_owner_can_read_it, ctrl_d_at_the_passphrase_cancels_and_nothing_is_read
+2026-12-27T20:32:08Z E05 a file's name is not covered by its check: CAUGHT by 2 test(s): a_sealed_file_read_under_another_name_is_refused, a_sealed_file_is_aes_256_gcm_under_hkdf_sha256_of_the_folder_key_and_its_own_salt
+2026-12-27T20:33:28Z E06 every file takes the same salt: CAUGHT by 1 test(s): every_write_takes_a_fresh_salt_and_a_fresh_nonce
+2026-12-27T20:34:46Z E07 every file takes the same nonce: CAUGHT by 1 test(s): every_write_takes_a_fresh_salt_and_a_fresh_nonce
+2026-12-27T20:36:05Z E08 a file is sealed with the folder key itself: CAUGHT by 1 test(s): a_sealed_file_is_aes_256_gcm_under_hkdf_sha256_of_the_folder_key_and_its_own_salt
+2026-12-27T20:37:21Z E09 a folder with sealed files is not found: CAUGHT by 1 test(s): a_folder_with_encrypted_files_but_no_folder_file_is_refused
+2026-12-27T20:38:38Z E10 the passphrase given again is not compared: CAUGHT by 1 test(s): the_first_folder_file_is_made_only_when_the_passphrase_given_again_is_the_same
+2026-12-27T20:39:58Z E11 a folder with sealed files gets a new folder file: CAUGHT by 1 test(s): a_folder_with_encrypted_files_but_no_folder_file_is_refused
+2026-12-27T20:41:17Z E12 a new key file is written over: CAUGHT by 1 test(s): a_new_key_file_is_written_sealed_once_never_over_and_only_its_owner_can_read_it
+2026-12-27T20:42:37Z E13 a file written over keeps the rights it had: CAUGHT by 1 test(s): a_file_written_over_is_sealed_again_and_stays_its_owners_alone
+2026-12-27T20:43:52Z E14 a plain file is not said to be plain: CAUGHT by 1 test(s): a_plain_key_file_made_before_is_said_to_be_not_encrypted
+2026-12-27T20:43:52Z 14 of 14 faults caught; file restored and the same as before: True; program file the same as at the start: True
+group sealed runner exit 0 20:43:52Z
+2026-12-27T20:43:52Z group policy: client/src/policy.rs, 5 faults, tests in stages: --test policy --test terminal; program file at the start 63d6bc800cdcbb3f
+2026-12-27T20:44:53Z baseline --test policy --test terminal exit 0 ok: test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.35s
+2026-12-27T20:45:56Z P01 a policy others can write is used: CAUGHT by 1 test(s): a_policy_others_can_write_is_refused_and_one_others_can_only_read_is_used
+2026-12-27T20:47:01Z P02 any receiver passes: CAUGHT by 2 test(s): a_receiver_not_on_the_list_is_refused, person_2s_side_of_a_manual_checks_its_own_policy_for_its_own_receiver
+2026-12-27T20:48:05Z P03 any amount passes: CAUGHT by 2 test(s): an_amount_above_the_largest_is_refused, a_plain_withdraw_above_the_policy_sends_nothing
+2026-12-27T20:49:08Z P04 any version passes: CAUGHT by 1 test(s): a_folder_without_a_valid_version_1_policy_signs_no_withdrawal
+2026-12-27T20:50:10Z P05 a receiver that is no address is left out: CAUGHT by 1 test(s): a_folder_without_a_valid_version_1_policy_signs_no_withdrawal
+2026-12-27T20:50:11Z 5 of 5 faults caught; file restored and the same as before: True; program file the same as at the start: True
+group policy runner exit 0 20:50:11Z
+2026-12-27T20:50:11Z group ask: client/src/ask.rs, 8 faults, tests in stages: --test passphrase --test terminal; program file at the start 63d6bc800cdcbb3f
+2026-12-27T20:51:14Z baseline --test passphrase --test terminal exit 0 ok: test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 17.28s
+2026-12-27T20:52:09Z A01 a passphrase file others can read is used: CAUGHT by 2 test(s): a_passphrase_file_others_can_read_or_write_is_refused, ctrl_d_at_the_passphrase_cancels_and_nothing_is_read
+2026-12-27T20:52:50Z A02 another user's passphrase file is used: CAUGHT by 1 test(s): a_passphrase_file_of_another_user_is_refused
+2026-12-27T20:53:31Z A03 a passphrase file inside a key folder is used: CAUGHT by 1 test(s): a_passphrase_file_inside_a_key_folder_is_refused
+2026-12-27T20:54:04Z A04 an empty passphrase from the file is used: CAUGHT by 1 test(s): an_empty_passphrase_is_refused
+2026-12-27T20:54:50Z A05 what was typed before a question is kept: CAUGHT by 2 test(s): a_passphrase_typed_at_a_terminal_is_never_shown_and_a_new_folder_asks_it_twice, a_question_throws_away_what_was_typed_before_it
+2026-12-27T20:55:22Z A06 the passphrase is shown while it is typed: CAUGHT by 1 test(s): a_passphrase_typed_at_a_terminal_is_never_shown_and_a_new_folder_asks_it_twice
+2026-12-27T20:55:58Z A07 Ctrl-D does not cancel: CAUGHT by 1 test(s): ctrl_d_at_the_passphrase_cancels_and_nothing_is_read
+2026-12-27T20:57:19Z A08 a control key goes into the passphrase: CAUGHT by 1 test(s): a_control_key_in_the_passphrase_is_refused
+2026-12-27T20:57:19Z 8 of 8 faults caught; file restored and the same as before: True; program file the same as at the start: True
+group ask runner exit 0 20:57:19Z
+2026-12-27T20:57:19Z group party: client/src/party.rs, 4 faults, tests in stages: --test sealed --test winternitz; program file at the start 63d6bc800cdcbb3f
+2026-12-27T20:57:59Z baseline --test sealed --test winternitz exit 0 ok: test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.75s test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.31s
+2026-12-27T20:58:39Z K01 a seed is written plain: CAUGHT by 1 test(s): every_key_kind_is_written_sealed_and_opens_again_to_the_same_account
+2026-12-27T20:59:21Z K02 a Winternitz key is made plain: SURVIVED
+2026-12-27T21:00:01Z K03 an XMSS key is made plain: CAUGHT by 1 test(s): every_key_kind_is_written_sealed_and_opens_again_to_the_same_account
+2026-12-27T21:00:42Z K04 a seed is read without being opened: CAUGHT by 8 test(s): every_key_kind_is_written_sealed_and_opens_again_to_the_same_account, a_record_beside_a_key_of_the_four_schemes_is_written_each_time, a_winternitz_key_signs_once_so_a_transaction_it_signs_gets_no_expiry
+2026-12-27T21:00:42Z 3 of 4 faults caught; file restored and the same as before: True; program file the same as at the start: True
+group party runner exit 0 21:00:42Z
+2026-12-27T21:00:42Z group chain: client/src/chain.rs, 3 faults, tests in stages: --test sealed --test chain / --test at_once; program file at the start 63d6bc800cdcbb3f
+2026-12-27T21:01:14Z baseline --test sealed --test chain exit 0 ok: test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.07s test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.57s
+2026-12-27T21:11:43Z baseline --test at_once exit 0 ok: test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 631.57s
+2026-12-27T21:12:22Z C01 the chain file is written plain at a value: CAUGHT by 2 test(s): a_plain_chain_file_made_before_is_read_and_written_sealed_at_its_next_value, a_sealed_chain_file_keeps_its_counter_before_the_value_is_given
+2026-12-27T21:13:02Z C02 the chain file is made plain: CAUGHT by 2 test(s): the_file_is_owner_only_and_never_replaced, a_sealed_chain_file_keeps_its_counter_before_the_value_is_given
+2026-12-27T21:13:43Z C03 the chain file is read without being opened: CAUGHT by 4 test(s): the_value_given_is_the_one_just_before_the_stored_end_whatever_the_counter_says, a_chain_gives_exactly_chain_len_values_the_last_being_the_seed, a_plain_chain_file_made_before_is_read_and_written_sealed_at_its_next_value
+2026-12-27T21:13:43Z 3 of 3 faults caught; file restored and the same as before: True; program file the same as at the start: True
+group chain runner exit 0 21:13:43Z
+2026-12-27T21:13:43Z group library: vendor/blueshift/solana-winternitz/src/signer.rs, 3 faults, tests in stages: --test sealed --test winternitz; program file at the start 63d6bc800cdcbb3f
+2026-12-27T21:14:37Z baseline --test sealed --test winternitz exit 0 ok: test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.93s test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.40s
+2026-12-27T21:14:39Z L01 the record is written plain: tests did not run (exit 101), NOT COUNTED: error[E0282]: type annotations needed for `Result<Vec<u8>, _>` | error[E0283]: type annotations needed for `Result<Vec<u8>, _>` | error: could not compile `solana-winternitz` (lib) due to 2 previous errors
+2026-12-27T21:15:35Z L02 the record is read without being opened: CAUGHT by 20 test(s): a_plain_winternitz_key_made_before_is_read_and_written_sealed_at_its_next_use, a_sealed_winternitz_key_records_its_attempt_before_the_signature_leaves_and_stays_spent_after_a_stop, a_sealed_xmss_key_spends_one_leaf_for_each_message_and_gives_the_same_signature_again
+2026-12-27T21:16:30Z L03 the attempt is not written before the signature: CAUGHT by 7 test(s): a_plain_winternitz_key_made_before_is_read_and_written_sealed_at_its_next_use, a_sealed_winternitz_key_records_its_attempt_before_the_signature_leaves_and_stays_spent_after_a_stop, a_sealed_xmss_key_spends_one_leaf_for_each_message_and_gives_the_same_signature_again
+2026-12-27T21:16:30Z 2 of 3 faults caught; file restored and the same as before: True; program file the same as at the start: True
+group library runner exit 0 21:16:30Z
+2026-12-27T21:16:30Z group main: client/src/main.rs, 24 faults, tests in stages: --bin vt --test terminal; program file at the start 63d6bc800cdcbb3f
+2026-12-27T21:17:13Z baseline --bin vt --test terminal exit 0 ok: test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.86s test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.47s
+2026-12-27T21:18:37Z M01 a finish asks no passphrase: CAUGHT by 3 test(s): ctrl_d_at_the_passphrase_cancels_and_nothing_is_read, a_question_throws_away_what_was_typed_before_it, a_wrong_answer_to_the_question_sends_nothing
+2026-12-27T21:19:55Z M02 a plain command asks no passphrase: CAUGHT by 4 test(s): with_no_terminal_and_no_passphrase_file_nothing_is_read, a_control_key_in_the_passphrase_is_refused, a_passphrase_typed_at_a_terminal_is_never_shown_and_a_new_folder_asks_it_twice
+2026-12-27T21:20:29Z M03 a moment without the persons' policies: CAUGHT by 1 test(s): a_moment_without_a_policy_in_a_persons_folder_sends_nothing
+2026-12-27T21:21:03Z M04 a plain withdraw without the policy: CAUGHT by 1 test(s): a_plain_withdraw_above_the_policy_sends_nothing
+2026-12-27T21:21:37Z M05 a finish without key 4's policy: CAUGHT by 2 test(s): ctrl_d_at_the_passphrase_cancels_and_nothing_is_read, a_finish_without_key_4s_policy_sends_nothing
+2026-12-27T21:23:01Z M06 a finish without the question: CAUGHT by 2 test(s): a_wrong_answer_to_the_question_sends_nothing, a_question_throws_away_what_was_typed_before_it
+2026-12-27T21:23:32Z M07 a manual without key 4's policy: CAUGHT by 1 test(s): a_manual_checks_the_policy_of_every_folder_on_this_machine_then_asks_for_the_receiver
+2026-12-27T21:24:06Z M08 a manual without the question: CAUGHT by 1 test(s): a_manual_checks_the_policy_of_every_folder_on_this_machine_then_asks_for_the_receiver
+2026-12-27T21:24:34Z M09 a manual without the persons' policies: CAUGHT by 1 test(s): a_manual_checks_the_policy_of_every_folder_on_this_machine_then_asks_for_the_receiver
+2026-12-27T21:25:08Z M10 person 2's manual without its policy: CAUGHT by 2 test(s): a_passphrase_typed_at_a_terminal_is_never_shown_and_a_new_folder_asks_it_twice, person_2s_side_of_a_manual_checks_its_own_policy_for_its_own_receiver
+2026-12-27T21:25:42Z M11 a spent Winternitz key 4 goes on: CAUGHT by 1 test(s): tests::a_spent_winternitz_key_stops_the_command_before_any_account_is_shown
+2026-12-27T21:26:15Z M12 a one-time key gets an expiry: CAUGHT by 1 test(s): tests::a_key_that_signs_only_so_many_times_never_gets_an_expiry
+2026-12-27T21:26:48Z M13 the recovery account left out of the wait: CAUGHT by 1 test(s): tests::a_command_waits_for_the_recovery_account_too
+2026-12-27T21:27:22Z M14 no record beside a Winternitz key: CAUGHT by 1 test(s): tests::the_record_of_the_tunnels_nonce_is_written_beside_a_winternitz_key_before_it_signs
+2026-12-27T21:27:55Z M15 XMSS beside a Winternitz key on a manual or a recovery: CAUGHT by 1 test(s): tests::an_xmss_account_never_signs_beside_a_winternitz_key
+2026-12-27T21:28:30Z M16 person 2's XMSS beside person 1's Winternitz key: CAUGHT by 1 test(s): tests::an_xmss_account_never_signs_beside_a_winternitz_key
+2026-12-27T21:29:03Z M17 the link key is written plain: CAUGHT by 1 test(s): tests::the_join_file_and_the_link_key_are_their_owners_alone
+2026-12-27T21:30:25Z M18 a terminal does not ask the passphrase again for a new folder file: CAUGHT by 1 test(s): a_passphrase_typed_at_a_terminal_is_never_shown_and_a_new_folder_asks_it_twice
+2026-12-27T21:30:29Z M19 the manual takes its schemes without the check: tests did not run (exit 101), NOT COUNTED: error[E0308]: mismatched types | error: could not compile `vector-tunneling-client` (bin "vt") due to 1 previous error | error: could not compile `vector-tunneling-client` (bin "vt" test) due to 1 previous error
+2026-12-27T21:30:33Z M20 transact keeps no record before it signs: tests did not run (exit 101), NOT COUNTED: error[E0425]: cannot find value `nonce` in this scope | error[E0425]: cannot find value `nonce` in this scope | error: could not compile `vector-tunneling-client` (bin "vt") due to 2 previous errors | error: could not compile `vector-tunneling-client` (bin "vt" test) due to 2 previous errors
+2026-12-27T21:30:38Z M21 transact shows the signers without the check: tests did not run (exit 101), NOT COUNTED: error[E0061]: this function takes 3 arguments but 2 arguments were supplied | error: could not compile `vector-tunneling-client` (bin "vt") due to 1 previous error | error: could not compile `vector-tunneling-client` (bin "vt" test) due to 1 previous error
+2026-12-27T21:31:08Z M22 transact hands the check's proof without the check: SURVIVED
+2026-12-27T21:31:12Z M23 lead takes person 2's part without the check: tests did not run (exit 101), NOT COUNTED: error[E0425]: cannot find value `part` in this scope | error: could not compile `vector-tunneling-client` (bin "vt") due to 1 previous error | error: could not compile `vector-tunneling-client` (bin "vt" test) due to 1 previous error
+2026-12-27T21:31:44Z M24 the passphrase is asked before the command is known: CAUGHT by 1 test(s): a_command_vt_does_not_know_is_refused_before_any_passphrase
+2026-12-27T21:31:44Z 19 of 24 faults caught; file restored and the same as before: True; program file the same as at the start: True
+group main runner exit 0 21:31:44Z
+all groups done 2026-12-27T21:31:44Z
+L01 again with the fixed fault text 2026-12-27T21:32:43Z
+2026-12-27T21:32:43Z group library: vendor/blueshift/solana-winternitz/src/signer.rs, 3 faults, tests in stages: --test sealed --test winternitz; program file at the start 63d6bc800cdcbb3f
+2026-12-27T21:33:22Z baseline --test sealed --test winternitz exit 0 ok: test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.25s test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 12.16s
+2026-12-27T21:34:06Z L01 the record is written plain: CAUGHT by 5 test(s): a_plain_winternitz_key_made_before_is_read_and_written_sealed_at_its_next_use, a_sealed_winternitz_key_records_its_attempt_before_the_signature_leaves_and_stays_spent_after_a_stop, a_sealed_xmss_key_spends_one_leaf_for_each_message_and_gives_the_same_signature_again
+2026-12-27T21:34:07Z 1 of 1 faults caught; file restored and the same as before: True; program file the same as at the start: True
+after the two lint fixes 2026-12-27T21:42:09Z: party again, main M15 M19 again
+2026-12-27T21:42:09Z group party: client/src/party.rs, 4 faults, tests in stages: --test sealed --test winternitz; program file at the start 63d6bc800cdcbb3f
+2026-12-27T21:42:59Z baseline --test sealed --test winternitz exit 0 ok: test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.79s test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.28s
+2026-12-27T21:43:52Z K01 a seed is written plain: CAUGHT by 1 test(s): every_key_kind_is_written_sealed_and_opens_again_to_the_same_account
+2026-12-27T21:45:11Z K02 a Winternitz key is made plain: SURVIVED
+2026-12-27T21:46:10Z K03 an XMSS key is made plain: CAUGHT by 1 test(s): every_key_kind_is_written_sealed_and_opens_again_to_the_same_account
+2026-12-27T21:47:00Z K04 a seed is read without being opened: CAUGHT by 8 test(s): every_key_kind_is_written_sealed_and_opens_again_to_the_same_account, a_record_beside_a_key_of_the_four_schemes_is_written_each_time, a_winternitz_key_signs_once_so_a_transaction_it_signs_gets_no_expiry
+2026-12-27T21:47:00Z 3 of 4 faults caught; file restored and the same as before: True; program file the same as at the start: True
+2026-12-27T21:47:00Z group main: client/src/main.rs, 24 faults, tests in stages: --bin vt --test terminal; program file at the start 63d6bc800cdcbb3f
+2026-12-27T21:47:42Z baseline --bin vt --test terminal exit 0 ok: test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.69s test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.45s
+2026-12-27T21:48:16Z M15 XMSS beside a Winternitz key on a manual or a recovery: CAUGHT by 1 test(s): tests::an_xmss_account_never_signs_beside_a_winternitz_key
+2026-12-27T21:48:19Z M19 the manual takes its schemes without the check: tests did not run (exit 101), NOT COUNTED: error[E0308]: mismatched types | error: could not compile `vector-tunneling-client` (bin "vt") due to 1 previous error | error: could not compile `vector-tunneling-client` (bin "vt" test) due to 1 previous error
+2026-12-27T21:48:19Z 1 of 2 faults caught; file restored and the same as before: True; program file the same as at the start: True
+after D5 D6 D7 2026-12-27T23:06:50Z: ask (with A09 and the lib tests) and main again, shm free 2066522112
+2026-12-27T23:06:50Z group ask: client/src/ask.rs, 9 faults, tests in stages: --test passphrase --test terminal --lib; program file at the start 63d6bc800cdcbb3f
+2026-12-27T23:07:33Z baseline --test passphrase --test terminal --lib exit 0 ok: test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.95s test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.91s test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+2026-12-27T23:08:10Z A01 a passphrase file others can read is used: CAUGHT by 1 test(s): a_passphrase_file_others_can_read_or_write_is_refused
+2026-12-27T23:08:51Z A02 another user's passphrase file is used: CAUGHT by 1 test(s): a_passphrase_file_of_another_user_is_refused
+2026-12-27T23:09:29Z A03 a passphrase file inside a key folder is used: CAUGHT by 1 test(s): a_passphrase_file_inside_a_key_folder_is_refused
+2026-12-27T23:10:07Z A04 an empty passphrase from the file is used: CAUGHT by 1 test(s): an_empty_passphrase_is_refused
+2026-12-27T23:10:56Z A05 what was typed before a question is kept: CAUGHT by 1 test(s): a_question_throws_away_what_was_typed_before_it
+2026-12-27T23:11:33Z A06 the passphrase is shown while it is typed: CAUGHT by 1 test(s): a_passphrase_typed_at_a_terminal_is_never_shown_and_a_new_folder_asks_it_twice
+2026-12-27T23:12:12Z A07 Ctrl-D does not cancel: CAUGHT by 1 test(s): ctrl_d_at_the_passphrase_cancels_and_nothing_is_read
+2026-12-27T23:13:39Z A08 a control key goes into the passphrase: CAUGHT by 1 test(s): a_control_key_in_the_passphrase_is_refused
+2026-12-27T23:14:15Z A09 the typed passphrase has no room for 1024 bytes up front: CAUGHT by 1 test(s): ask::tests::a_typed_passphrase_has_room_for_1024_bytes_from_its_first_key
+2026-12-27T23:14:15Z 9 of 9 faults caught; file restored and the same as before: True; program file the same as at the start: True
+group ask runner exit 0 23:14:15Z
+2026-12-27T23:14:15Z group main: client/src/main.rs, 24 faults, tests in stages: --bin vt --test terminal; program file at the start 63d6bc800cdcbb3f
+2026-12-27T23:14:52Z baseline --bin vt --test terminal exit 0 ok: test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.49s test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.96s
+2026-12-27T23:16:13Z M01 a finish asks no passphrase: CAUGHT by 2 test(s): a_question_throws_away_what_was_typed_before_it, a_wrong_answer_to_the_question_sends_nothing
+2026-12-27T23:17:30Z M02 a plain command asks no passphrase: CAUGHT by 4 test(s): with_no_terminal_and_no_passphrase_file_nothing_is_read, a_control_key_in_the_passphrase_is_refused, a_passphrase_typed_at_a_terminal_is_never_shown_and_a_new_folder_asks_it_twice
+2026-12-27T23:18:04Z M03 a moment without the persons' policies: CAUGHT by 1 test(s): a_moment_without_a_policy_in_a_persons_folder_sends_nothing
+2026-12-27T23:18:39Z M04 a plain withdraw without the policy: CAUGHT by 1 test(s): a_plain_withdraw_above_the_policy_sends_nothing
+2026-12-27T23:19:16Z M05 a finish without key 4's policy: CAUGHT by 1 test(s): a_finish_without_key_4s_policy_sends_nothing
+2026-12-27T23:20:34Z M06 a finish without the question: CAUGHT by 2 test(s): a_wrong_answer_to_the_question_sends_nothing, a_question_throws_away_what_was_typed_before_it
+2026-12-27T23:21:01Z M07 a manual without key 4's policy: CAUGHT by 1 test(s): a_manual_checks_the_policy_of_every_folder_on_this_machine_then_asks_for_the_receiver
+2026-12-27T23:21:29Z M08 a manual without the question: CAUGHT by 1 test(s): a_manual_checks_the_policy_of_every_folder_on_this_machine_then_asks_for_the_receiver
+2026-12-27T23:21:54Z M09 a manual without the persons' policies: CAUGHT by 1 test(s): a_manual_checks_the_policy_of_every_folder_on_this_machine_then_asks_for_the_receiver
+2026-12-27T23:22:28Z M10 person 2's manual without its policy: CAUGHT by 1 test(s): person_2s_side_of_a_manual_checks_its_own_policy_for_its_own_receiver
+2026-12-27T23:23:05Z M11 a spent Winternitz key 4 goes on: CAUGHT by 1 test(s): tests::a_spent_winternitz_key_stops_the_command_before_any_account_is_shown
+2026-12-27T23:23:41Z M12 a one-time key gets an expiry: CAUGHT by 1 test(s): tests::a_key_that_signs_only_so_many_times_never_gets_an_expiry
+2026-12-27T23:24:18Z M13 the recovery account left out of the wait: CAUGHT by 1 test(s): tests::a_command_waits_for_the_recovery_account_too
+2026-12-27T23:24:56Z M14 no record beside a Winternitz key: CAUGHT by 1 test(s): tests::the_record_of_the_tunnels_nonce_is_written_beside_a_winternitz_key_before_it_signs
+2026-12-27T23:25:33Z M15 XMSS beside a Winternitz key on a manual or a recovery: CAUGHT by 1 test(s): tests::an_xmss_account_never_signs_beside_a_winternitz_key
+2026-12-27T23:26:12Z M16 person 2's XMSS beside person 1's Winternitz key: CAUGHT by 1 test(s): tests::an_xmss_account_never_signs_beside_a_winternitz_key
+2026-12-27T23:26:57Z M17 the link key is written plain: CAUGHT by 1 test(s): tests::the_join_file_and_the_link_key_are_their_owners_alone
+2026-12-27T23:28:27Z M18 a terminal does not ask the passphrase again for a new folder file: CAUGHT by 1 test(s): a_passphrase_typed_at_a_terminal_is_never_shown_and_a_new_folder_asks_it_twice
+2026-12-27T23:28:31Z M19 the manual takes its schemes without the check: tests did not run (exit 101), NOT COUNTED: error[E0308]: mismatched types | error: could not compile `vector-tunneling-client` (bin "vt") due to 1 previous error | error: could not compile `vector-tunneling-client` (bin "vt" test) due to 1 previous error
+2026-12-27T23:28:36Z M20 transact keeps no record before it signs: tests did not run (exit 101), NOT COUNTED: error[E0425]: cannot find value `nonce` in this scope | error[E0425]: cannot find value `nonce` in this scope | error: could not compile `vector-tunneling-client` (bin "vt") due to 2 previous errors | error: could not compile `vector-tunneling-client` (bin "vt" test) due to 2 previous errors
+2026-12-27T23:28:40Z M21 transact shows the signers without the check: tests did not run (exit 101), NOT COUNTED: error[E0061]: this function takes 3 arguments but 2 arguments were supplied | error: could not compile `vector-tunneling-client` (bin "vt") due to 1 previous error | error: could not compile `vector-tunneling-client` (bin "vt" test) due to 1 previous error
+2026-12-27T23:28:44Z M22 transact hands the check's proof without the check: tests did not run (exit 101), NOT COUNTED: error[E0423]: cannot initialize a tuple struct which contains private fields | error: could not compile `vector-tunneling-client` (bin "vt") due to 1 previous error | error: could not compile `vector-tunneling-client` (bin "vt" test) due to 1 previous error
+2026-12-27T23:28:49Z M23 lead takes person 2's part without the check: tests did not run (exit 101), NOT COUNTED: error[E0425]: cannot find value `part` in this scope | error: could not compile `vector-tunneling-client` (bin "vt") due to 1 previous error | error: could not compile `vector-tunneling-client` (bin "vt" test) due to 1 previous error
+2026-12-27T23:29:23Z M24 the passphrase is asked before the command is known: CAUGHT by 1 test(s): a_command_vt_does_not_know_is_refused_before_any_passphrase
+2026-12-27T23:29:23Z 19 of 24 faults caught; file restored and the same as before: True; program file the same as at the start: True
+group main runner exit 0 23:29:23Z
+ask and main done 2026-12-27T23:29:23Z

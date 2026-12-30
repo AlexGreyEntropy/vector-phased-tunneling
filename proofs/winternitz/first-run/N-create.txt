@@ -1,0 +1,7 @@
+== vt tunnel create --people 2 --key4 winternitz --recovery winternitz 2026-12-27T03:59:02Z
+a Winternitz key signs once: a transaction of the tunnel that lands before its signed one kills that signature, and a spent recovery account cannot be replaced
+tunnel account H3e7qFHSfsqXLyaT5nRvbiaZZyzChwrpNuneWQKptDHn
+sent fccaf1223fe59460801db79ef9542e1aca16fc5ead96d342008eada99486db70 (736 bytes)
+finalized in slot 1595190 fee 5000 compute 7310
+created, odds 1 in 16, window 3 rounds
+exit 0 2026-12-27T03:59:04Z

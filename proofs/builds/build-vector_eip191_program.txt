@@ -1,0 +1,30 @@
+== vector_eip191_program from a clean copy of the working tree, start 2026-12-26T00:23:24Z
+$ solana-verify build <repo> --workspace-path <repo>/vendor/blueshift/vector-eip191 --library-name vector_eip191_program --arch v3
+Mounting path: <repo>
+Workspace path: <repo>/vendor/blueshift/vector-eip191
+Found docker image for Solana version 4.3.0
+Workdir: /build
+Building program at /build//vendor/blueshift/vector-eip191/program/
+Building manifest path: /build//vendor/blueshift/vector-eip191/program/Cargo.toml
+Using docker resource limits: memory: Some("3g"), cpus: Some("2")
+Using container Rust toolchain: 1.97.1-x86_64-unknown-linux-gnu
+   Compiling five8_core v1.0.0
+   Compiling solana-program-error v3.0.1
+   Compiling five8_const v1.0.0
+   Compiling five8 v1.0.0
+   Compiling solana-define-syscall v5.4.0
+   Compiling solana-nostd-keccak v0.2.0
+   Compiling solana-address v2.9.1
+   Compiling solana-account-view v3.0.0
+   Compiling solana-instruction-view v3.0.0
+   Compiling vector-eip191 v0.1.0-rc.2 (/build/vendor/blueshift/vector-eip191/sdk)
+   Compiling pinocchio v0.12.0
+   Compiling vector-interface v0.2.0-rc.2 (/build/vendor/blueshift/vector/crates/verifier)
+   Compiling vector-eip191-program v0.1.0-rc.2 (/build/vendor/blueshift/vector-eip191/program)
+    Finished `release` profile [optimized] target(s) in 6.52s
+Finished building program
+Program Solana version: v4.3.0
+Docker image Solana version: v4.3.0
+38ed1f2571d33c3530a3c13550b8b71d4c0b98fe76ef050636c7833e804aa8c7
+== vector_eip191_program exit 0 end 2026-12-26T00:24:19Z
+== vector_eip191_program sha256 ba08b7f0a176d446241e223eb7abb3048096fd174301c587adc636589fe3ac06 bytes 4192 verify_hash 38ed1f2571d33c3530a3c13550b8b71d4c0b98fe76ef050636c7833e804aa8c7

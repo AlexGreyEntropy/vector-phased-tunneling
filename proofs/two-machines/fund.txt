@@ -1,0 +1,4 @@
+== vt tunnel fund 30000000 --people 2 (person 1's machine) 2026-12-25T10:21:17Z
+P1 +0.652 | sent 025b360bfa3d54670369cbc98064e51b4036c9832bf7e62107f5615b4faf90bf (229 bytes)
+P1 +1.299 | finalized in slot 806630 fee 5000 compute 150
+P1 +1.320 | exit 0

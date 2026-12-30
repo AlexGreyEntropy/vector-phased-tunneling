@@ -1,0 +1,24 @@
+== vt tunnel moment 1000000 --people 2 --as 1 2026-12-28T00:30:37Z
+<keys>/stepped-2026-12-26/key4/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/key4/<file> is not encrypted
+round 35204825 opens for person 2
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+person 1 draws account 0 (xmss)
+sent 6b5cac16ceb1e3457fea0d581d9b1a0e8313c9839b8115a141c381b025d212dd (331 bytes)
+finalized in slot 1983997 fee 5000 compute 2168
+sent 6064f94f5cc9b68fc3a0c5cc69398bdd2e8bd70a19abfe69d380d31d01ea1a52 (2001 bytes)
+finalized in slot 1984026 fee 5000 compute 304425
+step 2 of 3 landed in slot 1984026, 0 slots after its window opened
+sent ff510ade0537990da62b60eb51be30d01256900d037fb9d095b2f50f74427220 (787 bytes)
+finalized in slot 1984037 fee 5000 compute 266038
+step 3 of 3 landed in slot 1984037, 1 slots after its window opened
+from the first round to finalized: 10.4 seconds
+exit 0 2026-12-28T00:30:51Z

@@ -1,0 +1,47 @@
+== vt tunnel moment 1000000 --people 2 2026-12-27T04:03:51Z
+an account could not be moved: the signed transaction can no longer land, since the tunnel or the account has moved on. This Winternitz key is spent and signs nothing more.
+round 35180289 does not open the tunnel
+round 35180290 does not open the tunnel
+round 35180291 does not open the tunnel
+round 35180292 does not open the tunnel
+round 35180293 does not open the tunnel
+round 35180294 does not open the tunnel
+round 35180295 does not open the tunnel
+round 35180296 does not open the tunnel
+round 35180297 does not open the tunnel
+round 35180298 does not open the tunnel
+round 35180299 does not open the tunnel
+round 35180300 does not open the tunnel
+round 35180301 does not open the tunnel
+round 35180302 does not open the tunnel
+round 35180303 does not open the tunnel
+round 35180304 does not open the tunnel
+round 35180305 opens for person 1
+person 1 draws account 3 (xmss)
+sent bcb97ba9b0c272cd1b908052818392eaec97a83ec704a3ebb148c4263814db7d (331 bytes)
+finalized in slot 1596969 fee 5000 compute 6494
+the signers are shown after 0.8 seconds
+sent f4ebf975c9d95c8287ec87572be74de81f011765452b7d08f962232bd4928f22 (2045 bytes)
+finalized in slot 1596974 fee 5000 compute 304648
+step 1 of 3 landed
+person 2 draws account 0 (mayo2)
+sent e2c6e2c5a22a8fd832dcd584724745a77044c74425322bfb021a64aae3c74b76 (3225 bytes)
+finalized in slot 1596978 fee 5000 compute 965315
+sent 55c261c24d0370f73ca65db9d0267dd59b33db2836bdaf366d0ce3c2eb8e4c47 (297 bytes)
+sent 13790793229d0890ba615517889f9c2e0243ac4255819c41c4735268742fd410 (297 bytes)
+sent bff91c73ce7b2f358c4372cc94ab341f4f835cca463581d63bc00a0dd6f25f95 (297 bytes)
+sent ac6ace80781d3f0a83c88f85ee425b7e9954de6e3be79beb8f680013e42c81ac (297 bytes)
+sent 35b1c1af4ad30df28090e2e2aabafc2f43c477e2a50ba1bfbfe5726effca2ce2 (297 bytes)
+finalized in slot 1596982 fee 5000 compute 1203864
+finalized in slot 1596982 fee 5000 compute 1209239
+finalized in slot 1596982 fee 5000 compute 1180041
+finalized in slot 1596982 fee 5000 compute 1089356
+finalized in slot 1596982 fee 5000 compute 1216301
+sent 5021a5f792e7ce97a9946f19ae3dece6644c80f61717aa78d630c70986e930d5 (1162 bytes)
+finalized in slot 1597009 fee 5000 compute 695474
+step 2 of 3 landed in slot 1597009, 0 slots after its window opened
+sent 21459bddd221429c130b55abb857f75391902bb7ee2e93dc48d6bc8d1d37e423 (787 bytes)
+finalized in slot 1597035 fee 5000 compute 266082
+step 3 of 3 landed in slot 1597035, 0 slots after its window opened
+from the first round to finalized: 14.0 seconds
+exit 0 2026-12-27T04:04:53Z

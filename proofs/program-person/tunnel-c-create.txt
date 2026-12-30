@@ -1,0 +1,10 @@
+== vt tunnel create --people 2 --program1 HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A --program2 88f2fyRfDP477KKPjvSvog3YAvkqyLAonpkg7gUATLuB 2026-12-25T20:21:05Z
++0.265 | tunnel account HiCL7h1AryDUYzeTU5U45nPh14vMNTxJhhusyVwjje7d
++0.406 | sent 8c2398cefa38dbd741871eef1c5d3f4c49f46cd07f0661c646e02f4bd223fc1e (691 bytes)
++1.037 | finalized in slot 995963 fee 5000 compute 13237
++1.037 | created, odds 1 in 16, window 3 rounds
+exit 0
+== vt tunnel fund 30000000 --people 2 2026-12-25T20:21:06Z
++0.212 | sent a332bd3195afadba021dd98fd7e2d1ed4fee56e7f06077b58a059bf933529b8e (229 bytes)
++0.834 | finalized in slot 995967 fee 5000 compute 150
+exit 0

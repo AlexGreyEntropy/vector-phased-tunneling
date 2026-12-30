@@ -1,0 +1,56 @@
+== vt tunnel manual 1000000 --people 1 --person1 mayo2 2026-12-25T15:45:16Z
+sent e317eb86b1c9582ea0fc611af01f5e1c2d940d744b8aa30b3c26075763afafcb (3225 bytes)
+sent 24cfd9301cf86af124fb06e46b8a36e10865f861c847bb750b056aa2ac1a8ded (3225 bytes)
+finalized in slot 908896 fee 5000 compute 965315
+finalized in slot 908896 fee 5000 compute 965315
+sent f4c45adb6a71e4545ba5cc9ac3040854cef6cd3d8544061c3959ef59f6ed298f (297 bytes)
+sent e0df50eed68c786c7a59a0e7aa3775e0f71dcae820dbc3bbf7215199a42d0296 (297 bytes)
+sent 61550514a1b62527e3f4607c7396399845e9a563ca0a452314978adf79cd7de2 (297 bytes)
+sent c43e20ff39b3f09243f6726ed773fe41540b6095f108c9b0b0a4c134add86144 (297 bytes)
+sent e876748a56fa04a6794651492cc045ff344c80345ec22cefda8f3c62138c1e9c (297 bytes)
+sent 902b19b863fd6f083fd153fd4ee9546221ab6abad9330b1c3ee5c6f75f1e99af (297 bytes)
+sent 4ed069f176e0d59fc32ce1f9ed4bacd8c9366cf758a92ca7f7c7862c3c350d81 (297 bytes)
+sent ac410a614bb1196714c5a46b549bac377b54141ca1f9e5f56c23b595ce7f837f (297 bytes)
+sent 253cafadb82fdbdc28da25ead52dea9d199bda17b98db46b59c46d55f475503f (297 bytes)
+sent 300c2c19f98a5f518350637fc39e2ca48475eccb439cc3b7350fc6a9942d2181 (297 bytes)
+finalized in slot 908900 fee 5000 compute 1203864
+finalized in slot 908900 fee 5000 compute 1209239
+finalized in slot 908900 fee 5000 compute 1216301
+finalized in slot 908900 fee 5000 compute 1209239
+finalized in slot 908900 fee 5000 compute 1180041
+finalized in slot 908900 fee 5000 compute 1089356
+finalized in slot 908900 fee 5000 compute 1180041
+finalized in slot 908900 fee 5000 compute 1089356
+finalized in slot 908900 fee 5000 compute 1216301
+finalized in slot 908900 fee 5000 compute 1203864
+the signers are shown after 1.8 seconds
+sent 4927a00ed2cf690786eb9b2f291c7d25ce17fa42d21c5e6a0725f537fb97eff7 (1137 bytes)
+finalized in slot 908906 fee 5000 compute 871185
+exit 0
+== vt tunnel manual 1000000 --people 1 --person1 mldsa44 2026-12-25T15:45:20Z
+sent 40316a93bcfcd42811e684544def4d172d532c51073aa6c908d258efb43b44b6 (1620 bytes)
+sent ad09c334d41c4e824d1f6ee0a2b402d9974515bcea3b55e2e3086f18555e6ace (1620 bytes)
+finalized in slot 908917 fee 5000 compute 1115287
+finalized in slot 908917 fee 5000 compute 1115325
+the signers are shown after 1.0 seconds
+sent 9ebc20c177fcf5c25f24e081026d4138e72de308c2287bd31d8649eb94c308a0 (5499 bytes)
+finalized in slot 908921 fee 5000 compute 530261
+exit 0
+== vt tunnel manual 1000000 --people 1 --person1 falcon512 2026-12-25T15:45:23Z
+sent a0e265241835cb78662bf781f7c91ba2b4a3ac4eb368999021d9330cfe71622d (1310 bytes)
+sent 13909bbaa0f03e07a64313078809f02c63afb2f5a1c122e0b5da163ad35f9f37 (331 bytes)
+finalized in slot 908932 fee 5000 compute 2662
+finalized in slot 908932 fee 5000 compute 2168
+the signers are shown after 0.4 seconds
+sent 6683ad83b2385f0a95cfe4beb00b225a85aa5ec9409a955c64a8dd306765011a (2339 bytes)
+finalized in slot 908934 fee 5000 compute 222323
+exit 0
+== vt tunnel manual 1000000 --people 1 --person1 xmss 2026-12-25T15:45:26Z
+sent c0bbeace56fff9280dcc2e74dcfdb2b3cdb0d54fac117b23fa45323e3ca4bda3 (331 bytes)
+sent 7d0340fb7dfc27cf16f1a2344cd6b83f36946e424686c492612e0c12d86431d6 (1310 bytes)
+finalized in slot 908945 fee 5000 compute 2662
+finalized in slot 908945 fee 5000 compute 2168
+the signers are shown after 0.8 seconds
+sent 263fe4a4ccbc9819f8c3407e049abcd9b0459d0bcda9f7f89c233252b1be0969 (2403 bytes)
+finalized in slot 908950 fee 5000 compute 222364
+exit 0

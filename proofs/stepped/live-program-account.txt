@@ -1,0 +1,84 @@
+== cargo test --release --locked --offline -p vector-tunneling-client --test live_tunnel -- --ignored --test-threads 1 --nocapture live_the_account_of_a_program_cannot_be_moved_to_the_key_of_someone_else 2026-12-27T15:35:16Z
+   Compiling rand v0.8.8
+   Compiling solana-clock v4.0.0
+   Compiling solana-clock v3.2.1
+   Compiling solana-account v4.7.0
+   Compiling solana-stake-history v1.1.0
+   Compiling solana-vote-interface v6.1.0
+   Compiling solana-address-lookup-table-interface v3.2.0
+   Compiling solana-sysvar v4.3.0
+   Compiling solana-stake-interface v4.4.0
+   Compiling solana-account-decoder-client-types v4.3.0
+   Compiling solana-svm-callback v4.3.0
+   Compiling solana-nonce-account v4.3.0
+   Compiling mollusk-svm-result v0.16.0
+   Compiling group v0.13.0
+   Compiling solana-sbpf v0.23.0
+   Compiling ark-std v0.5.0
+   Compiling ark-std v0.4.0
+   Compiling libsecp256k1 v0.7.2
+   Compiling pairing v0.23.0
+   Compiling ark-serialize v0.5.0
+   Compiling blstrs v0.7.1
+   Compiling ark-serialize v0.4.2
+   Compiling ark-ff v0.5.0
+   Compiling ark-ff v0.4.2
+   Compiling elliptic-curve v0.13.8
+   Compiling solana-bls-signatures v3.4.0
+   Compiling solana-bls12-381-syscall v0.1.1
+   Compiling ecdsa v0.16.9
+   Compiling solana-quicknet v0.4.0 (quicknet)
+   Compiling solana-vote v4.3.0
+   Compiling solana-account-decoder v4.3.0
+   Compiling k256 v0.13.4
+   Compiling solana-leader-schedule v4.3.0
+   Compiling solana-secp256k1-recover v3.3.0
+   Compiling agave-votor-messages v4.3.0
+   Compiling solana-transaction-context v4.3.0
+   Compiling solana-transaction-status-client-types v4.3.0
+   Compiling solana-program-runtime v4.3.0
+   Compiling solana-rpc-client-types v4.3.0
+   Compiling solana-system-program v4.3.0
+   Compiling solana-compute-budget v4.3.0
+   Compiling ark-poly v0.4.2
+   Compiling solana-rpc-client-api v4.3.0
+   Compiling ark-poly v0.5.0
+   Compiling solana-rpc-client v4.3.0
+   Compiling ark-ec v0.4.2
+   Compiling ark-ec v0.5.0
+   Compiling ark-bn254 v0.4.0
+   Compiling light-poseidon v0.2.0
+   Compiling ark-bn254 v0.5.0
+   Compiling vector-signer v0.2.0-rc.2 (vendor/blueshift/vector/sdk/rust)
+   Compiling light-poseidon v0.4.0
+   Compiling solana-bn254 v3.2.1
+   Compiling vector-winternitz v0.1.0-rc.1 (vendor/blueshift/vector-winternitz/sdk)
+   Compiling vector-xmss v0.1.0-rc.2 (vendor/blueshift/vector-xmss/sdk)
+   Compiling vector-falcon512 v0.1.0-rc.2 (vendor/blueshift/vector-falcon512/sdk)
+   Compiling vector-mldsa44 v0.1.0-rc.2 (vendor/blueshift/vector-mldsa44/sdk)
+   Compiling vector-tunneling-sdk v0.1.0 (sdk)
+   Compiling vector-mayo2 v0.1.0-rc.2 (vendor/blueshift/vector-mayo2/sdk)
+   Compiling vector-tunneling-client v0.1.0 (client)
+   Compiling solana-poseidon v4.0.0
+   Compiling solana-syscalls v4.3.0
+   Compiling solana-bpf-loader-program v4.3.0
+   Compiling solana-svm v4.3.0
+   Compiling mollusk-svm v0.16.0
+   Compiling mollusk-svm-programs-token-2022 v0.16.0
+   Compiling mollusk-svm-programs-token v0.16.0
+   Compiling vector-testing v0.2.0-rc.2 (vendor/blueshift/vector/crates/testing)
+    Finished `release` profile [optimized] target(s) in 3m 00s
+     Running tests/live_tunnel.rs (<target>/release/deps/live_tunnel-122d8818d9b1e820)
+
+running 1 test
+test live_the_account_of_a_program_cannot_be_moved_to_the_key_of_someone_else ... EQxPfUoc54QmtYHzP4qU3ixjB93YtPNbCCcritgXTJ4m and 2JB1Bw3bKAt696gMtnwNfd6FFejFuiKZBy7AR3sJnZAh show their keys, the demo program with the bytes 0 and 1
+simulated: null
+simulated: {"InstructionError":[2,"MissingRequiredSignature"]}
+simulated: {"InstructionError":[2,"MissingRequiredSignature"]}
+simulated: {"InstructionError":[2,"MissingRequiredSignature"]}
+simulated: {"InstructionError":[0,{"Custom":1}]}
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 1.74s
+
+exit 0 end 2026-12-27T15:38:05Z

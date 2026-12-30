@@ -1,0 +1,34 @@
+== deploy of vector_tunneling_demo_limit.so at 88f2fyRfDP477KKPjvSvog3YAvkqyLAonpkg7gUATLuB, 2026-12-25T20:20:41Z: sha256 1dc5ca23e44cce44f41405072c3f52a0123e0505b538915085a64398f3f2dc8d, 8120 bytes, payer 1 holds 1.09191324 SOL
+-- before:
+Error: Unable to find the account 88f2fyRfDP477KKPjvSvog3YAvkqyLAonpkg7gUATLuB
+$ solana -u https://edgenet.solana.com --keypair <payer file> program deploy --program-id <program keypair file> vector_tunneling_demo_limit.so
+===========================================================================
+Recover the intermediate account's ephemeral keypair file with
+`solana-keygen recover` and the following 12-word seed phrase:
+===========================================================================
+<12 seed words of the throwaway buffer key, masked>
+===========================================================================
+To resume a deploy, pass the recovered keypair as the
+[BUFFER_SIGNER] to `solana program deploy` or `solana program write-buffer'.
+Or to recover the account's lamports, use:
+===========================================================================
+solana program close ChjGVPGuhHePtZPRN4btL8cJULMv75vHfTJGUPdzuxZY
+===========================================================================
+Program Id: 88f2fyRfDP477KKPjvSvog3YAvkqyLAonpkg7gUATLuB
+
+Signature: 2vs2Q79KjFDkq6yM57dq6P4dapSXivy4uHXhht9WikseBQRUDkuZxm4QW5ZdrrKKkffQ5g7U7tQAFTaaxtXDSiW9
+
+deploy exit 0
+-- after:
+
+Program Id: 88f2fyRfDP477KKPjvSvog3YAvkqyLAonpkg7gUATLuB
+Owner: BPFLoaderUpgradeab1e11111111111111111111111
+ProgramData Address: nG2VUwidHFkZJ7vsBYHKPeB3vLjGGDVVWHRH3bx6BEX
+Authority: <payer 1>
+Last Deployed In Slot: 995861
+Data Length: 8120 (0x1fb8) bytes
+Balance: 0.05771928 SOL
+
+payer 1 holds 1.03298752 SOL 2026-12-25T20:20:47Z
+Wrote program to <run>/dump-vezewu
+EQUAL byte for byte: the 8120 bytes of the file are the first 8120 of the 8120 bytes on Edgenet, and the rest are zeros. 2026-12-25T20:20:47Z

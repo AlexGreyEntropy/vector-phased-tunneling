@@ -1,0 +1,157 @@
+2026-12-25T15:40:21Z phase miss starts
+2026-12-25T15:42:19Z forced miss: exit 1, 'did not land' True, accounts moved 2
+2026-12-25T15:42:19Z phase miss done
+2026-12-25T15:42:19Z phase manual2 starts
+2026-12-25T15:42:24Z manual2 run 1 falcon512+falcon512 ok, distinct 1/16
+2026-12-25T15:42:29Z manual2 run 2 mldsa44+mayo2 ok, distinct 2/16
+2026-12-25T15:42:34Z manual2 run 3 falcon512+mayo2 ok, distinct 3/16
+2026-12-25T15:42:40Z manual2 run 4 falcon512+mldsa44 ok, distinct 4/16
+2026-12-25T15:42:41Z manual2 run 5 falcon512+xmss ok, distinct 5/16
+2026-12-25T15:42:46Z manual2 run 6 mldsa44+falcon512 ok, distinct 6/16
+2026-12-25T15:42:50Z manual2 run 7 mldsa44+xmss ok, distinct 7/16
+2026-12-25T15:42:55Z manual2 run 8 xmss+mayo2 ok, distinct 8/16
+2026-12-25T15:42:59Z manual2 run 9 mldsa44+mldsa44 ok, distinct 9/16
+2026-12-25T15:43:03Z manual2 run 10 xmss+falcon512 ok, distinct 10/16
+2026-12-25T15:43:08Z manual2 run 11 mayo2+falcon512 ok, distinct 11/16
+2026-12-25T15:43:11Z manual2 run 12 falcon512+falcon512 ok, distinct 11/16 (a run only to change the schemes)
+2026-12-25T15:43:16Z manual2 run 13 falcon512+mayo2 ok, distinct 11/16 (a run only to change the schemes)
+2026-12-25T15:43:21Z manual2 run 14 falcon512+mayo2 ok, distinct 11/16 (a run only to change the schemes)
+2026-12-25T15:43:25Z manual2 run 15 xmss+xmss ok, distinct 12/16
+2026-12-25T15:43:30Z manual2 run 16 xmss+mayo2 ok, distinct 12/16 (a run only to change the schemes)
+2026-12-25T15:43:34Z manual2 run 17 mldsa44+falcon512 ok, distinct 12/16 (a run only to change the schemes)
+2026-12-25T15:43:39Z manual2 run 18 xmss+mayo2 ok, distinct 12/16 (a run only to change the schemes)
+2026-12-25T15:43:41Z manual2 run 19 falcon512+mayo2 ok, distinct 12/16 (a run only to change the schemes)
+2026-12-25T15:43:44Z manual2 run 20 mldsa44+xmss ok, distinct 12/16 (a run only to change the schemes)
+2026-12-25T15:43:49Z manual2 run 21 mldsa44+falcon512 ok, distinct 12/16 (a run only to change the schemes)
+2026-12-25T15:43:54Z manual2 run 22 mayo2+mayo2 ok, distinct 13/16
+2026-12-25T15:43:59Z manual2 run 23 mldsa44+mayo2 ok, distinct 13/16 (a run only to change the schemes)
+2026-12-25T15:44:03Z manual2 run 24 xmss+mldsa44 ok, distinct 14/16
+2026-12-25T15:44:06Z manual2 run 25 mldsa44+falcon512 ok, distinct 14/16 (a run only to change the schemes)
+2026-12-25T15:44:10Z manual2 run 26 mldsa44+mayo2 ok, distinct 14/16 (a run only to change the schemes)
+2026-12-25T15:44:12Z manual2 run 27 mldsa44+mldsa44 ok, distinct 14/16 (a run only to change the schemes)
+2026-12-25T15:44:15Z manual2 run 28 mldsa44+mldsa44 ok, distinct 14/16 (a run only to change the schemes)
+2026-12-25T15:44:19Z manual2 run 29 falcon512+mayo2 ok, distinct 14/16 (a run only to change the schemes)
+2026-12-25T15:44:23Z manual2 run 30 mayo2+xmss ok, distinct 15/16
+2026-12-25T15:44:26Z manual2 run 31 mldsa44+falcon512 ok, distinct 15/16 (a run only to change the schemes)
+2026-12-25T15:44:30Z manual2 run 32 falcon512+mldsa44 ok, distinct 15/16 (a run only to change the schemes)
+2026-12-25T15:44:34Z manual2 run 33 mldsa44+falcon512 ok, distinct 15/16 (a run only to change the schemes)
+2026-12-25T15:44:38Z manual2 run 34 mldsa44+falcon512 ok, distinct 15/16 (a run only to change the schemes)
+2026-12-25T15:44:39Z manual2 run 35 xmss+falcon512 ok, distinct 15/16 (a run only to change the schemes)
+2026-12-25T15:44:43Z manual2 run 36 xmss+xmss ok, distinct 15/16 (a run only to change the schemes)
+2026-12-25T15:44:49Z manual2 run 37 mldsa44+mayo2 ok, distinct 15/16 (a run only to change the schemes)
+2026-12-25T15:44:54Z manual2 run 38 xmss+mayo2 ok, distinct 15/16 (a run only to change the schemes)
+2026-12-25T15:44:59Z manual2 run 39 xmss+mayo2 ok, distinct 15/16 (a run only to change the schemes)
+2026-12-25T15:45:03Z manual2 run 40 falcon512+xmss ok, distinct 15/16 (a run only to change the schemes)
+2026-12-25T15:45:07Z manual2 run 41 mldsa44+mldsa44 ok, distinct 15/16 (a run only to change the schemes)
+2026-12-25T15:45:11Z manual2 run 42 falcon512+mldsa44 ok, distinct 15/16 (a run only to change the schemes)
+2026-12-25T15:45:12Z manual2 run 43 falcon512+mldsa44 ok, distinct 15/16 (a run only to change the schemes)
+2026-12-25T15:45:16Z manual2 run 44 mayo2+mldsa44 ok, distinct 16/16
+2026-12-25T15:45:16Z phase manual2 done
+2026-12-25T15:45:16Z phase manual1 starts
+2026-12-25T15:45:20Z manual1 run 1 mayo2 ok, distinct 1/4
+2026-12-25T15:45:23Z manual1 run 2 mldsa44 ok, distinct 2/4
+2026-12-25T15:45:26Z manual1 run 3 falcon512 ok, distinct 3/4
+2026-12-25T15:45:29Z manual1 run 4 xmss ok, distinct 4/4
+2026-12-25T15:45:29Z phase manual1 done
+2026-12-25T15:45:29Z phase moment1 starts
+2026-12-25T15:45:42Z moment1 run 1 drew mldsa44, distinct 1/4, shown after 0.8 s to finalized: 1.4 s
+2026-12-25T15:46:09Z moment1 run 2 drew falcon512, distinct 2/4, shown after 0.8 s to finalized: 1.9 s
+2026-12-25T15:47:12Z moment1 run 3 drew xmss, distinct 3/4, shown after 0.2 s to finalized: 1.4 s
+2026-12-25T15:47:50Z moment1 run 4 drew mayo2, distinct 4/4, shown after 1.6 s to finalized: 2.8 s
+2026-12-25T15:47:50Z phase moment1 done
+2026-12-25T15:47:50Z phase moment2 starts
+2026-12-25T15:48:06Z moment2 run 1 drew xmss+mldsa44, distinct 1/16, shown after 1.1 s to finalized: 2.3 s
+2026-12-25T15:48:36Z moment2 run 2 drew mldsa44+mldsa44, distinct 2/16, shown after 0.9 s to finalized: 2.2 s
+2026-12-25T15:49:16Z moment2 run 3 drew xmss+xmss, distinct 3/16, shown after 0.8 s to finalized: 2.2 s
+2026-12-25T15:50:33Z moment2 run 4 drew mldsa44+falcon512, distinct 4/16, shown after 1.0 s to finalized: 1.8 s
+2026-12-25T15:51:07Z moment2 run 5 drew mldsa44+falcon512, distinct 4/16, shown after 1.1 s to finalized: 2.5 s
+2026-12-25T15:52:50Z moment2 run 6 drew xmss+xmss, distinct 4/16, shown after 0.8 s to finalized: 2.4 s
+2026-12-25T15:53:33Z moment2 run 7 drew xmss+xmss, distinct 4/16, shown after 0.8 s to finalized: 1.7 s
+2026-12-25T15:53:42Z moment2 run 8 drew mayo2+falcon512, distinct 5/16, shown after 1.7 s to finalized: 3.3 s
+2026-12-25T15:54:01Z moment2 run 9 drew mayo2+falcon512, distinct 5/16, shown after 1.7 s to finalized: 3.1 s
+2026-12-25T15:55:41Z moment2 run 10 drew xmss+mldsa44, distinct 5/16, shown after 0.9 s to finalized: 2.3 s
+2026-12-25T15:56:24Z moment2 run 11 drew xmss+mayo2, distinct 6/16, shown after 1.7 s to finalized: 3.0 s
+2026-12-25T15:56:54Z moment2 run 12 drew falcon512+falcon512, distinct 7/16, shown after 1.0 s to finalized: 2.2 s
+2026-12-25T15:57:17Z moment2 run 13 drew xmss+xmss, distinct 7/16, shown after 0.8 s to finalized: 2.2 s
+2026-12-25T15:57:55Z moment2 run 14 drew mayo2+falcon512, distinct 7/16, shown after 1.8 s to finalized: 3.1 s
+2026-12-25T15:58:03Z moment2 run 15 drew mldsa44+falcon512, distinct 7/16, shown after 0.4 s to finalized: 1.7 s
+2026-12-25T15:59:15Z moment2 run 16 drew xmss+mayo2, distinct 7/16, shown after 1.8 s to finalized: 3.3 s
+2026-12-25T15:59:51Z moment2 run 17 drew xmss+xmss, distinct 7/16, shown after 0.8 s to finalized: 2.5 s
+2026-12-25T16:00:49Z moment2 run 18 drew mayo2+mayo2, distinct 8/16, shown after 1.8 s to finalized: 3.3 s
+2026-12-25T16:00:58Z moment2 run 19 drew falcon512+falcon512, distinct 8/16, shown after 0.8 s to finalized: 2.0 s
+2026-12-25T16:01:18Z moment2 run 20 drew falcon512+xmss, distinct 9/16, shown after 0.8 s to finalized: 2.0 s
+2026-12-25T16:01:38Z moment2 run 21 drew xmss+mayo2, distinct 9/16, shown after 1.1 s to finalized: 2.6 s
+2026-12-25T16:04:43Z moment2 run 22 drew mayo2+mayo2, distinct 9/16, shown after 1.9 s to finalized: 3.0 s
+2026-12-25T16:04:53Z moment2 run 23 drew mayo2+falcon512, distinct 9/16, shown after 1.6 s to finalized: 3.2 s
+2026-12-25T16:05:23Z moment2 run 24 drew mayo2+mldsa44, distinct 10/16, shown after 1.7 s to finalized: 3.2 s
+2026-12-25T16:05:38Z moment2 run 25 drew xmss+mldsa44, distinct 10/16, shown after 0.8 s to finalized: 2.1 s
+2026-12-25T16:05:59Z moment2 run 26 drew mayo2+mayo2, distinct 10/16, shown after 1.6 s to finalized: 2.9 s
+2026-12-25T16:06:26Z moment2 run 27 drew mayo2+mldsa44, distinct 10/16, shown after 1.6 s to finalized: 3.1 s
+2026-12-25T16:07:02Z moment2 run 28 drew mayo2+mldsa44, distinct 10/16, shown after 1.3 s to finalized: 2.5 s
+2026-12-25T16:07:57Z moment2 run 29 drew mayo2+mayo2, distinct 10/16, shown after 1.7 s to finalized: 3.0 s
+2026-12-25T16:09:11Z moment2 run 30 drew mayo2+falcon512, distinct 10/16, shown after 1.6 s to finalized: 3.1 s
+2026-12-25T16:10:16Z moment2 run 31 drew xmss+mayo2, distinct 10/16, shown after 1.1 s to finalized: 2.7 s
+2026-12-25T16:11:30Z moment2 run 32 drew mldsa44+xmss, distinct 11/16, shown after 0.8 s to finalized: 2.4 s
+2026-12-25T16:11:47Z moment2 run 33 drew mayo2+mayo2, distinct 11/16, shown after 1.7 s to finalized: 3.0 s
+2026-12-25T16:12:14Z moment2 run 34 drew mayo2+falcon512, distinct 11/16, shown after 1.7 s to finalized: 3.5 s
+2026-12-25T16:12:50Z moment2 run 35 drew mayo2+mayo2, distinct 11/16, shown after 1.8 s to finalized: 3.1 s
+2026-12-25T16:18:03Z moment2 run 36 drew falcon512+falcon512, distinct 11/16, shown after 0.8 s to finalized: 2.0 s
+2026-12-25T16:18:50Z moment2 run 37 drew mldsa44+falcon512, distinct 11/16, shown after 0.9 s to finalized: 2.1 s
+2026-12-25T16:18:54Z moment2 run 38 drew xmss+falcon512, distinct 12/16, shown after 0.8 s to finalized: 2.1 s
+2026-12-25T16:19:18Z moment2 run 39 drew mayo2+mldsa44, distinct 12/16, shown after 1.8 s to finalized: 3.0 s
+2026-12-25T16:19:34Z moment2 run 40 drew falcon512+xmss, distinct 12/16, shown after 0.9 s to finalized: 2.1 s
+2026-12-25T16:19:57Z moment2 run 41 drew mldsa44+falcon512, distinct 12/16, shown after 0.8 s to finalized: 2.0 s
+2026-12-25T16:20:22Z moment2 run 42 drew mayo2+falcon512, distinct 12/16, shown after 1.7 s to finalized: 3.1 s
+2026-12-25T16:21:36Z moment2 run 43 drew mayo2+falcon512, distinct 12/16, shown after 1.6 s to finalized: 3.1 s
+2026-12-25T16:22:05Z moment2 run 44 drew falcon512+mayo2, distinct 13/16, shown after 1.7 s to finalized: 3.3 s
+2026-12-25T16:22:48Z moment2 run 45 drew mldsa44+xmss, distinct 13/16, shown after 0.9 s to finalized: 2.3 s
+2026-12-25T16:23:05Z moment2 run 46 drew xmss+falcon512, distinct 13/16, shown after 0.9 s to finalized: 2.1 s
+2026-12-25T16:24:06Z moment2 run 47 drew xmss+mayo2, distinct 13/16, shown after 1.7 s to finalized: 3.4 s
+2026-12-25T16:24:51Z moment2 run 48 drew mldsa44+mldsa44, distinct 13/16, shown after 0.8 s to finalized: 1.9 s
+2026-12-25T16:25:46Z moment2 run 49 drew falcon512+mayo2, distinct 13/16, shown after 1.1 s to finalized: 3.0 s
+2026-12-25T16:26:26Z moment2 run 50 drew mldsa44+mayo2, distinct 14/16, shown after 1.6 s to finalized: 3.0 s
+2026-12-25T16:27:12Z moment2 run 51 drew mldsa44+mldsa44, distinct 14/16, shown after 0.8 s to finalized: 2.1 s
+2026-12-25T16:28:00Z moment2 run 52 drew falcon512+mayo2, distinct 14/16, shown after 1.7 s to finalized: 3.3 s
+2026-12-25T16:28:22Z moment2 run 53 drew mldsa44+falcon512, distinct 14/16, shown after 1.0 s to finalized: 2.1 s
+2026-12-25T16:28:32Z moment2 run 54 drew mldsa44+xmss, distinct 14/16, shown after 0.8 s to finalized: 2.2 s
+2026-12-25T16:28:39Z moment2 run 55 drew mayo2+xmss, distinct 15/16, shown after 1.1 s to finalized: 2.0 s
+2026-12-25T16:29:00Z moment2 run 56 drew mldsa44+mayo2, distinct 15/16, shown after 1.7 s to finalized: 3.2 s
+2026-12-25T16:29:55Z moment2 run 57 drew mldsa44+mldsa44, distinct 15/16, shown after 0.8 s to finalized: 1.5 s
+2026-12-25T16:30:33Z moment2 run 58 drew mayo2+falcon512, distinct 15/16, shown after 1.8 s to finalized: 2.6 s
+2026-12-25T16:30:56Z moment2 run 59 drew mldsa44+mayo2, distinct 15/16, shown after 1.2 s to finalized: 2.5 s
+2026-12-25T16:31:37Z moment2 run 60 drew xmss+mldsa44, distinct 15/16, shown after 1.0 s to finalized: 2.5 s
+2026-12-25T16:31:42Z moment2 run 61 drew xmss+mayo2, distinct 15/16, shown after 1.7 s to finalized: 3.2 s
+2026-12-25T16:31:57Z moment2 run 62 drew xmss+mayo2, distinct 15/16, shown after 1.9 s to finalized: 3.4 s
+2026-12-25T16:32:20Z moment2 run 63 drew xmss+falcon512, distinct 15/16, shown after 0.8 s to finalized: 2.4 s
+2026-12-25T16:34:26Z moment2 run 64 drew xmss+mayo2, distinct 15/16, shown after 1.1 s to finalized: 2.2 s
+2026-12-25T16:35:00Z moment2 run 65 drew mldsa44+falcon512, distinct 15/16, shown after 0.3 s to finalized: 1.5 s
+2026-12-25T16:35:04Z moment2 run 66 drew falcon512+mldsa44, distinct 16/16, shown after 1.0 s to finalized: 2.1 s
+2026-12-25T16:35:04Z phase moment2 done
+2026-12-25T16:35:04Z phase recover2 starts
+2026-12-25T16:35:04Z recover2 wrong answer: exit 1, sent 0, said not confirmed True
+2026-12-25T16:35:08Z recover2: exit 0, key 4 is now BaVhHc1H6CxmVVa1poP6YFPgKVmug1FCXJs7deRJ9VV2
+2026-12-25T16:35:13Z recover2: manual with the new key 4, turn 0: exit 0
+2026-12-25T16:35:18Z recover2: manual with the new key 4, turn 1: exit 0
+2026-12-25T16:35:37Z recover2: moment after it: exit 0
+2026-12-25T16:35:37Z phase recover2 done
+2026-12-25T16:35:37Z phase recover1 starts
+2026-12-25T16:35:37Z recover1 wrong answer: exit 1, sent 0, said not confirmed True
+2026-12-25T16:35:40Z recover1: exit 0, key 4 is now 471y3SBY5ZVaTitWeMu5gnRKv8iUbTkNjVGNnAZXywuK
+2026-12-25T16:35:44Z recover1: manual with the new key 4, turn 0: exit 0
+2026-12-25T16:35:47Z recover1: manual with the new key 4, turn 1: exit 0
+2026-12-25T16:37:44Z recover1: moment after it: exit 0
+2026-12-25T16:37:44Z phase recover1 done
+2026-12-25T16:37:44Z phase leftover starts
+2026-12-25T16:37:47Z leftover: vt killed after the keys were shown, exit -9
+2026-12-25T16:37:52Z leftover: next command exit 0, accounts moved first 2
+2026-12-25T16:37:52Z phase leftover done
+2026-12-25T16:37:52Z phase absent starts
+2026-12-25T16:37:54Z absent: asked mldsa44 while person 1 holds falcon512 xmss xmss mayo2: exit 1, sent 0, said 'person 1 has no mldsa44 account now, its accounts are: falcon512 xmss xmss mayo2'
+2026-12-25T16:37:54Z phase absent done
+2026-12-25T20:19:31Z phase three-mayo2 starts: tunnel YHbQJyPyxuoTrAVYBnus1QDWCiNwZcNKd8tt2xYQNFr, payer 1 holds 1.09005324 SOL
+2026-12-25T20:19:33Z three-mayo2 before run 1, read from Edgenet: person 1 holds mldsa44 xmss xmss mayo2, person 2 holds mayo2 mayo2 mayo2 mayo2, key 4 holds xmss
+2026-12-25T20:19:38Z three-mayo2 run 1 mldsa44+mayo2 ok (a run only to give key 4 its next key): exit 0, last transaction 4451 bytes, compute 733133
+2026-12-25T20:19:39Z three-mayo2 before run 2, read from Edgenet: person 1 holds xmss xmss xmss mayo2, person 2 holds mldsa44 mayo2 mayo2 mayo2, key 4 holds mayo2
+2026-12-25T20:19:44Z three-mayo2 run 2 mayo2+mayo2 with key 4 on mayo2: exit 0, keys shown mayo2 mayo2 mayo2, last transaction 4eb0f34ecace4862015c8fc8458f1f6225ab2efc80bd60cf3a9f2cec32fc8e1b (1431 bytes) compute 1297325
+2026-12-25T20:19:46Z three-mayo2 after it, read from Edgenet: person 1 holds xmss xmss xmss xmss, person 2 holds mldsa44 xmss mayo2 mayo2, key 4 holds xmss
+2026-12-25T20:19:46Z phase three-mayo2 done

@@ -1,0 +1,12 @@
+== vt tunnel manual 4000000 --people 2 --person2 xmss --as 2 --listen 47011 --to <payer 2> 2026-12-27T04:05:17Z
+waiting for the other person on port 47011
+the other person is connected
+sent f27d36070ed8dff00e1d8016dad7ab9af118649b3246463ee065cc32915ce954 (331 bytes)
+finalized in slot 1597176 fee 5000 compute 18494
+the signers are shown after 0.8 seconds
+the transaction did not land: connection aborted
+sent ba8d4ed083d8824592949de337c5a07108e281f8450921378583772119c6b375 (1494 bytes)
+finalized in slot 1597182 fee 5000 compute 40979
+AjSBY6BkbQmjbp4iwU7tS19LN5MBjnVoJ79kbamSgvwL moved to a new key, the key that was shown signs for nothing more
+error: connection aborted
+exit 1 2026-12-27T04:05:21Z

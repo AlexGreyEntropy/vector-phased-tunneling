@@ -1,0 +1,184 @@
+== the test suite of vendor/blueshift/vector: cargo test --release --locked --workspace --no-fail-fast -j 2, start 2026-12-25T20:18:04Z
+== the program files the tests load, with their SHA-256:
+ce010de91ede3485e05ce00bbbff18b37431837f2e1cc1859aa6c053bc87d36d  vendor/blueshift/vector/target/deploy/vector_program.so
+ce010de91ede3485e05ce00bbbff18b37431837f2e1cc1859aa6c053bc87d36d  vendor/blueshift/vector/crates/testing/vector.so
+2df8873e7e88232036dca938d28576546af3be8fb0d021e13ecbd0a5a5d570be  vendor/blueshift/vector/tests/verifiers/ed25519.so
+ba08b7f0a176d446241e223eb7abb3048096fd174301c587adc636589fe3ac06  vendor/blueshift/vector/tests/verifiers/eip191.so
+02e882074e3f38f4ea117fdd30c1f01e4a9a0a86a335ad0016199a1b0b679c18  vendor/blueshift/vector/tests/verifiers/falcon512.so
+4c16fa05105e28950309a2196e0a742950c9810687dea3c5d63fd31c4444d7c2  vendor/blueshift/vector/tests/verifiers/mldsa44.so
+51adfe9fb4790df467c8bb835c446c77b6cd9b7c29d422bc2b6150d63673cd74  vendor/blueshift/vector/tests/verifiers/secp256k1.so
+e49c3362045e821ac80603cb446da9cf5a3e459be1d1080ab1ea971e39adb7cf  vendor/blueshift/vector/tests/verifiers/xmss.so
+== the run, without the lines of the compiler:
+     Running unittests src/lib.rs (<target>/release/deps/vector_interface-c52008b4593284da)
+
+running 15 tests
+test test_id ... ok
+test tests::a_stateless_verify_is_the_signature_alone ... ok
+test tests::a_stateful_verify_is_its_updates_then_the_signature ... ok
+test tests::a_verify_holds_every_update_it_counts ... ok
+test tests::an_update_stays_within_the_state ... ok
+test tests::an_update_at_the_edge_of_a_u16_is_refused ... ok
+test tests::digest_parts_takes_one_state_len_per_verify ... ok
+test tests::the_digest_covers_a_stateful_verify_but_its_address_and_the_signature ... ok
+test tests::the_digest_covers_a_stateless_verify_but_its_address_and_all_its_data ... ok
+test tests::the_digest_covers_accounts_after_the_digest ... ok
+test tests::the_state_is_the_first_state_len_bytes_of_the_identity ... ok
+test tests::updates_apply_at_their_offsets ... ok
+test tests::updates_come_in_order_and_do_not_overlap ... ok
+test tests::no_single_update_writes_past_the_state ... ok
+test tests::no_list_of_updates_writes_past_the_state ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (<target>/release/deps/vector_program-66036c1a81e3d56a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<target>/release/deps/vector_signer-5fe0b1212ef87c13)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<target>/release/deps/vector_testing-7f81311bc8b044ff)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests lib.rs (<target>/release/deps/vector_tests-7dece5fb522f501e)
+
+running 97 tests
+test advance::a_stateless_verify_is_the_signature_alone ... ok
+test advance::advance_refuses_a_digest_over_a_program_the_runtime_makes_read_only ... ok
+test advance::a_key_signs_the_prefix_and_never_the_bare_message ... ok
+test advance::a_vector_closes_after_the_slot_it_was_created_in ... ok
+test advance::advance_refuses_a_transaction_replayed_after_the_nonce_moved ... ok
+test advance::advance_refuses_a_signer_with_no_verify_before_it ... ok
+test advance::advance_refuses_an_account_holding_a_commitment ... ok
+test advance::advance_refuses_a_verify_about_another_account ... ok
+test advance::advance_refuses_an_expand_where_its_verify_should_be ... ok
+test advance::advance_refuses_an_instruction_between_its_verify_and_it ... ok
+test advance::a_signature_is_good_through_its_valid_until_slot ... ok
+test advance::advance_refuses_a_verify_by_another_program_than_the_accounts_verifier ... ok
+test advance::advance_refuses_every_change_to_signed_updates ... ok
+test advance::advance_writes_each_update_within_the_state ... ok
+test execute::a_key_is_asked_its_update_once ... ok
+test execute::a_one_time_key_is_not_spent_on_a_transaction_that_fails_to_build ... ok
+test advance::advance_writes_an_update_of_at_most_state_len ... ok
+test advance::no_update_writes_past_the_accounts_state ... ok
+test execute::an_expiry_is_the_slot_read_plus_the_slots_asked ... ok
+test execute::an_identity_len_that_cannot_be_planned_is_an_error ... ok
+test advance::advance_refuses_data_it_does_not_read ... ok
+test advance::the_digest_covers_a_verify_but_its_address_and_the_signature ... ok
+test execute::preflight_is_the_fixtures ... ok
+test execute::a_verify_carries_the_accounts_its_key_asks_for ... ok
+test execute::accounts_act_by_either_address_and_in_a_chain ... ok
+test execute::reserved_is_the_fixtures ... ok
+test advance::a_verifier_takes_accounts_after_the_digest ... ok
+test execute::keys_on_separate_machines_sign_one_transaction ... ok
+test execute::nothing_to_run_moves_the_nonce ... ok
+test initialize::an_unfinished_account_acts_for_no_one ... ok
+test initialize::a_short_answer_ends_the_identity ... ok
+test advance::advance_refuses_another_order_of_the_instructions_than_was_signed ... ok
+test initialize::initialize_leaves_a_complete_account_as_it_is ... ok
+test initialize::initialize_refuses_a_payer_that_does_not_sign ... ok
+test initialize::initialize_refuses_a_state_len_the_verifier_does_not_take ... ok
+test initialize::initialize_refuses_a_vector_that_is_not_the_address_of_the_verifier_and_the_key ... ok
+test initialize::initialize_refuses_a_key_the_creating_call_cannot_hold ... ok
+test initialize::initialize_refuses_any_other_number_of_accounts ... ok
+test advance::withdraw_takes_only_what_is_above_rent ... ok
+test initialize::a_key_its_verifier_adds_nothing_to_is_complete_in_one_call ... ok
+test initialize::initialize_refuses_return_data_its_verifier_did_not_set ... ok
+test migrate::a_committed_account_acts_for_no_one ... ok
+test migrate::a_committed_account_takes_only_the_key_it_is_committed_to ... ok
+test migrate::a_migration_to_a_key_of_another_length_leaves_the_account ... ok
+test migrate::a_migration_to_no_program_is_refused ... ok
+test migrate::a_migration_without_the_current_keys_signature_is_refused ... ok
+test initialize::initialize_refuses_an_account_it_did_not_create ... ok
+test migrate::a_migration_truncates_the_account_to_its_commitment ... ok
+test migrate::a_short_identity_funded_at_its_rent_migrates_alone ... ok
+test migrate::an_account_back_at_its_first_key_takes_nothing_signed_before ... ok
+test mixed::advance_with_other_signers_takes_each_verify_in_its_place ... ok
+test migrate::an_account_under_migration_acts_for_no_one_and_anyone_finishes_it ... ok
+test multi::advance_errors ... ok
+test mixed::advance_with_mldsa44_and_ed25519_needs_both_signatures ... ok
+test multi::advance_refuses_verifies_in_another_order_than_its_signers ... ok
+test mixed::mldsa44_and_ed25519_sign_one_advance ... ok
+test multi::no_signer_can_extend_the_expiry_alone ... ok
+test migrate::an_ed25519_account_migrates_to_mldsa44_and_keeps_its_address ... ok
+test multi::one_signers_nonce_moving_voids_the_transaction_for_every_signer ... ok
+test multi::two_schemes_sign_one_advance ... ok
+test multi::passthrough_without_its_account_in_an_advance_is_rejected ... ok
+test multi::every_change_to_the_transaction_is_rejected ... ok
+test nonce::a_nonce_account_is_not_a_vector_of_a_nonce_account ... ok
+test nonce::advance_refuses_a_nonce_account_listed_under_two_signers ... ok
+test nonce::a_nonce_accounts_keypair_cannot_spend_it_as_a_vector ... ok
+test nonce::advance_refuses_a_vector_listed_twice ... ok
+test nonce::close_closes_a_nonce_account ... ok
+test nonce::a_nonce_account_waits_out_its_creation_slot ... ok
+test nonce::a_nonce_account_serves_its_own_vector_only ... ok
+test nonce::initialize_nonce_is_refused_inside_a_passthrough ... ok
+test nonce::close_and_close_nonce_act_for_a_vector_only ... ok
+test nonce::advance_refuses_an_account_added_to_a_verify ... ok
+test nonce::advance_refuses_a_signature_over_another_nonce_than_it_moves ... ok
+test passthrough::passthrough_limits ... ok
+test nonce::transactions_over_different_nonce_accounts_land_in_any_order ... ok
+test nonce::initialize_nonce_makes_a_created_account_a_nonce_account ... ok
+test nonce::moving_the_vectors_nonce_cancels_every_nonce_account ... ok
+test passthrough::passthrough_signs_as_the_account_and_its_system_pda_at_once ... ok
+test passthrough::passthrough_signs_only_where_the_transaction_says ... ok
+test passthrough::passthrough_needs_an_earlier_advance_listing_the_account ... ok
+test reentry::a_program_the_account_signs_for_cannot_call_back_in_as_it ... ok
+test passthrough::passthrough_refuses_a_signer_index_out_of_order_or_past_the_accounts ... ok
+test passthrough::passthrough_keeps_what_it_signs_as_where_it_was ... ok
+test passthrough::system_passthrough_signs_as_the_system_pda ... ok
+test nonce::one_account_in_two_positions_is_refused_or_harmless ... ok
+test rotation::a_key_rotates_over_a_nonce_account_and_its_second_signature_is_refused ... ok
+test schemes::the_address_commits_to_the_verifier ... ok
+test schemes::the_program_fixture_is_the_programs ... ok
+test vectors::regenerate_vectors ... ignored, writes fixtures/vectors.json; run when the format changes
+test rotation::xmss_account_closes ... ok
+test rotation::an_update_changed_after_signing_is_refused ... ok
+test schemes::advance_refuses_an_account_that_is_not_a_vector_account ... ok
+test mutation::any_change_to_a_signed_transaction_fails_and_changes_nothing ... ok
+test rotation::xmss_moves_its_leaf_without_moving_the_account ... ok
+test schemes::initialize_stores_the_verifier_and_the_identity ... ok
+test vectors::vectors_are_what_the_program_and_sdk_compute ... ok
+test migrate::every_key_migrates_to_every_key ... ok
+
+test result: ok. 96 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 6.01s
+
+   Doc-tests vector_interface
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests vector_program
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests vector_signer
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests vector_testing
+
+running 1 test
+test crates/testing/src/lib.rs - (line 10) ... ignored
+
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests vector_tests
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+== exit 0 end 2026-12-25T20:18:11Z

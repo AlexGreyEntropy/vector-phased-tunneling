@@ -1,0 +1,18 @@
+2026-12-25T15:38:51Z phase alone starts
+2026-12-25T15:38:56Z mldsa44 alone: created, funded, one withdraw landed
+2026-12-25T15:38:59Z falcon512 alone: created, funded, one withdraw landed
+2026-12-25T15:39:10Z mayo2 alone: created, funded, one withdraw landed
+2026-12-25T15:39:13Z xmss alone: created, funded, one withdraw landed
+2026-12-25T15:39:13Z phase alone done
+2026-12-25T15:39:13Z phase pairs starts
+2026-12-25T15:39:14Z pair 1 of 10: mldsa44 with mldsa44 landed
+2026-12-25T15:39:15Z pair 2 of 10: mldsa44 with falcon512 landed
+2026-12-25T15:39:16Z pair 3 of 10: mldsa44 with mayo2 landed
+2026-12-25T15:39:18Z pair 4 of 10: mldsa44 with xmss landed
+2026-12-25T15:39:16Z pair 5 of 10: falcon512 with falcon512 landed
+2026-12-25T15:39:17Z pair 6 of 10: falcon512 with mayo2 landed
+2026-12-25T15:39:19Z pair 7 of 10: falcon512 with xmss landed
+2026-12-25T15:39:20Z pair 8 of 10: mayo2 with mayo2 landed
+2026-12-25T15:39:22Z pair 9 of 10: mayo2 with xmss landed
+2026-12-25T15:39:22Z pair 10 of 10: xmss with xmss landed
+2026-12-25T15:39:22Z phase pairs done

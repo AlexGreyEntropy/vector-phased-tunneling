@@ -1,0 +1,22 @@
+start 2026-12-25T20:31:20Z
+person 1 is the program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A, person 2 is the program 88f2fyRfDP477KKPjvSvog3YAvkqyLAonpkg7gUATLuB
+transactions 25, failing any check 0, commands that sent nothing 0, own moves 2, words of the program read back 14
+landed: {"moment": 6, "manual": 1, "recover": 0}; lamports paid out by the tunnel 8500000; keys shown by verifier: {"mldsa44": 2, "program": 11, "xmss": 1}
+the tunnel's transactions: 1220 to 3322 bytes, 276519 to 282215 compute units
+refused: moment 2000001: the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 l
+refused: manual 2000001: the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 l
+refused: recover : the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 l
+tunnel HiCL7h1AryDUYzeTU5U45nPh14vMNTxJhhusyVwjje7d: owner is Vector True, stored after 35142419 (last landed round 35142419), key 4 unchanged True, 25989200 lamports
+moment path, whose check stood first as the round asked: person 1 in 4, person 2 in 2
+the stored chain end of person 1 is 994 steps from the seed worked out from its program's address (1000 at the start)
+the stored chain end of person 2 is 994 steps from the seed worked out from its program's address (1000 at the start)
+person 1, program account 0 EQxPfUoc54QmtYHzP4qU3ixjB93YtPNbCCcritgXTJ4m: owner is Vector True, verifier is the program key True, holds the hash of its own key, 1900080 lamports
+person 1, program account 1 2JB1Bw3bKAt696gMtnwNfd6FFejFuiKZBy7AR3sJnZAh: owner is Vector True, verifier is the program key True, holds the hash of its own key, 1901080 lamports
+person 1, program account 2 GFhRMPWm26QBit8L1y2N5ZexzRQHVxSy4eRA3BHsy3bH: owner is Vector True, verifier is the program key True, holds its key, the program's address and the byte, 1900080 lamports
+person 1, program account 3 5xbC2copSQzYXRVGmU1hHWuzvQJbGm1EaaVgJGaFy2a8: owner is Vector True, verifier is the program key True, holds the hash of its own key, 1900080 lamports
+person 2, program account 0 2BfjLirP6Whq7pHqoiZSJjitXcPDNqwsuLH7PAMNVxGF: owner is Vector True, verifier is the program key True, holds the hash of its own key, 1900080 lamports
+person 2, program account 1 acdxSPgUB1ChgESkvgEYyMLYUe4fcwrfRxzF8w6YDtq: owner is Vector True, verifier is the program key True, holds the hash of its own key, 1900080 lamports
+person 2, program account 2 28KgbMgoF5W9KDktRGVMjUbHgSBiurACVird3hZTg5Xt: never created
+person 2, program account 3 4ffQ9MmZfhRqTPPDQiJ4CiACNRD9sYU9NVRn4zSgX3K2: owner is Vector True, verifier is the program key True, holds the hash of its own key, 1900080 lamports
+what the ledger holds: 0 wrong
+exit 0 end 2026-12-25T20:31:25Z

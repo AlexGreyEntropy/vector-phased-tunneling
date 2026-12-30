@@ -1,0 +1,46 @@
+== why the Winternitz verifier's bytes follow the folder, read from the three build targets of build-this-branch.txt, start 2026-12-29T16:32:33Z
+-- vendor/blueshift/vector-winternitz is a workspace of its own (its Cargo.toml, lines 1 to 3) and takes vector-interface from ../vector/crates/verifier (line 19), outside that workspace
+-- target-own-folder: built in the copy's own folder <copy>
+-- target-at-repo: the same copy seen at <repo> through a private bind mount
+-- target: the same copy seen at <another folder> through a private bind mount
+== the program file of each target: SHA-256, bytes
+target-own-folder  c0e49f3ba65698254f622e3bfb5dcf23af2a1f44ff5f8d2d5c887685af9113f7 13352
+target-at-repo     c0e49f3ba65698254f622e3bfb5dcf23af2a1f44ff5f8d2d5c887685af9113f7 13352
+target             39b3656eaa008b56507193c9778964ce710530967d8d39f0fc830d9e3431fd69 13352
+== the hash cargo gives each of the crates of the program, in each target
+five8                              8fc3f4028768cb67 8fc3f4028768cb67 8fc3f4028768cb67 the same
+five8_const                        df483c5d2443ad7b df483c5d2443ad7b df483c5d2443ad7b the same
+five8_core                         036caaf963a2df0c 036caaf963a2df0c 036caaf963a2df0c the same
+pinocchio                          a2d06caca5944b1f a2d06caca5944b1f a2d06caca5944b1f the same
+solana_account_view                98a9f33a0ccb85ef 98a9f33a0ccb85ef 98a9f33a0ccb85ef the same
+solana_address                     90633115b518d760 90633115b518d760 90633115b518d760 the same
+solana_define_syscall              d102846175e42a88 d102846175e42a88 d102846175e42a88 the same
+solana_instruction_view            7b06483ea8900de8 7b06483ea8900de8 7b06483ea8900de8 the same
+solana_nostd_sha256                de467efd9f2f185c de467efd9f2f185c de467efd9f2f185c the same
+solana_program_error               b0d3ec0cfce6f1e4 b0d3ec0cfce6f1e4 b0d3ec0cfce6f1e4 the same
+solana_winternitz                  a1037cf544542322 a1037cf544542322 a1037cf544542322 the same
+vector_interface                   c585d6f48ae130bd abd6b8fa724575e4 0884edc64d5e9164 NOT THE SAME
+vector_winternitz                  37d16c91b96ea38d 37d16c91b96ea38d 37d16c91b96ea38d the same
+-- crates 13, the same hash in all three targets 12
+== the files cargo-build-sbf makes before it strips them keep their symbols; the code of each equals the code of its program file
+target-own-folder  .text 11944 bytes, equal: True; .rodata 888 bytes, equal: True
+target-at-repo     .text 11944 bytes, equal: True; .rodata 888 bytes, equal: True
+target             .text 11944 bytes, equal: True; .rodata 888 bytes, equal: True
+== the first three functions of each, by their place in .text: offset, bytes, symbol name
+target-own-folder       0    48 _RNvCs6GJaa0HwATA_7___rustc17rust_begin_unwind
+target-own-folder      48   856 _RNvCs7Y4RusOv2sA_25vector_winternitz_program19process_instruction
+target-own-folder     904   760 _RNvCs7Y4RusOv2sA_25vector_winternitz_program6verify
+target-at-repo          0    48 _RNvCs6GJaa0HwATA_7___rustc17rust_begin_unwind
+target-at-repo         48   856 _RNvCsb00ijyyhFXc_25vector_winternitz_program19process_instruction
+target-at-repo        904   760 _RNvCsb00ijyyhFXc_25vector_winternitz_program6verify
+target                  0   856 _RNvCs2OB7IG26BZy_25vector_winternitz_program19process_instruction
+target                856   760 _RNvCs2OB7IG26BZy_25vector_winternitz_program6verify
+target               1616    48 _RNvCs6GJaa0HwATA_7___rustc17rust_begin_unwind
+== the code of the copy's own folder and of <another folder>, function by function, each function taken at its own place
+_RNvCs<hash>_25vector_winternitz_program19process_instruction at 48 and 0: 2 instructions differ, all calls whose offset differs: True
+_RNvCs<hash>_25vector_winternitz_program6verify at 904 and 856: 3 instructions differ, all calls whose offset differs: True
+entrypoint at 3080 and 3080: 1 instructions differ, all calls whose offset differs: True
+_RNvNtCs<hash>_4core9panicking9panic_fmt at 8720 and 8720: 1 instructions differ, all calls whose offset differs: True
+-- functions 26; instructions that differ only in the offset of a call 7; any other difference 0; .rodata equal: True
+-- local folder names in the program files (the folders of the copy, of <repo> and of <another folder>, and the folder prefixes of this machine): target-own-folder 0, target-at-repo 0, target 0
+== end 2026-12-29T16:32:33Z

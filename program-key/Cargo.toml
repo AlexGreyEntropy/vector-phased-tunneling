@@ -1,0 +1,26 @@
+[package]
+name = "vector-tunneling-program-key"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+description = "The verifier for Vector accounts whose key is an on-chain program: the account signs only if that program says so in the same transaction"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+pinocchio = { version = "0.12.0", default-features = false }
+solana-nostd-sha256 = { workspace = true }
+vector-interface = { path = "../vendor/blueshift/vector/crates/verifier" }
+vector-tunneling-reader = { path = "../reader" }
+vector-tunneling-sdk = { path = "../sdk", default-features = false }
+
+[dev-dependencies]
+sha2 = "0.10"
+solana-address = { version = "2.9.1", features = ["decode"] }
+solana-instruction = "3.4.0"
+solana-instructions-sysvar = "4.0.0"
+
+[lints]
+workspace = true

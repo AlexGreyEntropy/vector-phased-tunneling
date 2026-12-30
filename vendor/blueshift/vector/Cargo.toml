@@ -1,0 +1,47 @@
+[workspace]
+resolver = "2"
+members = [
+    "programs/vector",
+    "crates/verifier",
+    "crates/testing",
+    "sdk/rust",
+    "tests",
+]
+# What a plain `cargo build` covers: not the test crates, whose dependencies
+# do not build for the on-chain target.
+default-members = [
+    "programs/vector",
+    "crates/verifier",
+    "sdk/rust",
+]
+
+[workspace.package]
+version = "0.2.0-rc.2"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/blueshift-gg/vector"
+
+[workspace.dependencies]
+pinocchio = { version = "0.12.0", default-features = false }
+solana-address = "2.9.1"
+solana-instruction = "3.4.0"
+solana-nostd-sha256 = { version = "0.2.0", features = ["static-syscalls"] }
+pinocchio-system = "0.7.1"
+vector-interface = { path = "crates/verifier", version = "0.2.0-rc.2" }
+vector-signer = { path = "sdk/rust", version = "0.2.0-rc.2", default-features = false }
+vector-testing = { path = "crates/testing" }
+
+# What `solana-verify` builds with.
+[workspace.metadata.cli]
+solana = "4.3.0"
+
+[profile.release]
+overflow-checks = true
+lto = "fat"
+codegen-units = 1
+
+[workspace.lints.rust]
+# Code for the on-chain build is behind `target_os = "solana"`. No crate has
+# an `idl` feature: Codama reads what is behind it from the source, to write `idl.json`.
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))', 'cfg(feature, values("idl"))'] }
+

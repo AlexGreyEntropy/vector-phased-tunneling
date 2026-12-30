@@ -1,0 +1,93 @@
+== vt tunnel create --people 2 2026-12-25T17:05:46Z
+tunnel account Gd1cs5c5uSXrVKfUZPyp3M5dyUFRNqjPhzjMxBPooG3g
+sent 473b1c4c575535096bab5fa8050d76645db8b4b9770101038a4388eeccb653d9 (691 bytes)
+finalized in slot 934298 fee 5000 compute 10237
+created, odds 1 in 16, window 3 rounds
+exit 0
+== vt tunnel fund 5000000 --people 2 2026-12-25T17:05:47Z
+sent bf7285d9257b64840425831a5f41cdc30a623dc45b9cf01a6953043af3ec7b2f (229 bytes)
+finalized in slot 934303 fee 5000 compute 150
+exit 0
+== vt tunnel manual 1000000 --people 2 --person1 xmss --person2 xmss 2026-12-25T17:05:48Z
+sent e89a541375eca1855b6be8e6b80f0b0ca3bf0ccc69f6b059779366930afd4510 (331 bytes)
+sent 18de4c92d49c6dec100b41d5def3cec0f564ee8d38f1067f96e3c02affc86fd0 (331 bytes)
+sent e367d039c23776b7cf5b1eea22cbecb4409b83e4cf15705781e3428fa24283c8 (1620 bytes)
+finalized in slot 934319 fee 5000 compute 6494
+finalized in slot 934319 fee 5000 compute 22994
+finalized in slot 934319 fee 5000 compute 1130876
+the signers are shown after 0.9 seconds
+sent 655dfa9fcf3eaa7a247b53f83923d363e67a98be4394bdc41b85e97c0c0852e3 (5290 bytes)
+finalized in slot 934325 fee 5000 compute 349581
+exit 0
+== vt tunnel moment 1000000 --people 2 2026-12-25T17:05:50Z
+round 35138328 does not open the tunnel
+round 35138329 does not open the tunnel
+round 35138330 does not open the tunnel
+round 35138331 does not open the tunnel
+round 35138332 does not open the tunnel
+round 35138333 does not open the tunnel
+round 35138334 does not open the tunnel
+round 35138335 does not open the tunnel
+round 35138336 does not open the tunnel
+round 35138337 does not open the tunnel
+round 35138338 does not open the tunnel
+round 35138339 does not open the tunnel
+round 35138340 does not open the tunnel
+round 35138341 does not open the tunnel
+round 35138342 does not open the tunnel
+round 35138343 does not open the tunnel
+round 35138344 does not open the tunnel
+round 35138345 does not open the tunnel
+round 35138346 does not open the tunnel
+round 35138347 does not open the tunnel
+round 35138348 does not open the tunnel
+round 35138349 does not open the tunnel
+round 35138350 does not open the tunnel
+round 35138351 does not open the tunnel
+round 35138352 does not open the tunnel
+round 35138353 does not open the tunnel
+round 35138354 does not open the tunnel
+round 35138355 does not open the tunnel
+round 35138356 does not open the tunnel
+round 35138357 does not open the tunnel
+round 35138358 does not open the tunnel
+round 35138359 does not open the tunnel
+round 35138360 does not open the tunnel
+round 35138361 does not open the tunnel
+round 35138362 does not open the tunnel
+round 35138363 does not open the tunnel
+round 35138364 does not open the tunnel
+round 35138365 does not open the tunnel
+round 35138366 does not open the tunnel
+round 35138367 does not open the tunnel
+round 35138368 does not open the tunnel
+round 35138369 does not open the tunnel
+round 35138370 does not open the tunnel
+round 35138371 does not open the tunnel
+round 35138372 does not open the tunnel
+round 35138373 does not open the tunnel
+round 35138374 does not open the tunnel
+round 35138375 does not open the tunnel
+round 35138376 does not open the tunnel
+round 35138377 does not open the tunnel
+round 35138378 does not open the tunnel
+round 35138379 does not open the tunnel
+round 35138380 does not open the tunnel
+round 35138381 does not open the tunnel
+round 35138382 does not open the tunnel
+round 35138383 does not open the tunnel
+round 35138384 does not open the tunnel
+round 35138385 does not open the tunnel
+round 35138386 does not open the tunnel
+round 35138387 opens the tunnel
+person 1 draws account 0 (mldsa44)
+person 2 draws account 0 (mldsa44)
+sent 66bd393baa600f3715d2bb7a6edd17aae4528010afe4087b89cae9e70d8e82e7 (1620 bytes)
+sent 6c1700ee7c1af825bbab515037db5a0418d03bf66c66aeccac6663200f696bcd (1620 bytes)
+finalized in slot 935261 fee 5000 compute 1124841
+finalized in slot 935261 fee 5000 compute 1126319
+the signers are shown after 0.9 seconds
+sent 53cac1677da3308ae3f1ef17456862ba80dc074c53b25e75c55cf7b29e87c1c4 (5968 bytes)
+finalized in slot 935266 fee 5000 compute 791199
+from the round to finalized: 2.1 seconds
+exit 0

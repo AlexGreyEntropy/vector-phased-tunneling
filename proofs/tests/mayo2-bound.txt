@@ -1,0 +1,33 @@
+== the two measuring tests of client/tests/mayo_bound.rs: cargo test --release --locked --offline -p vector-tunneling-client -j 2 --test mayo_bound -- --nocapture --test-threads 1, start 2026-12-27T15:20:39Z
+== the run, without the lines of the compiler:
+     Running tests/mayo_bound.rs (<target>/release/deps/mayo_bound-691183ee7fe15410)
+
+running 2 tests
+test the_compute_of_a_mayo2_check_is_one_constant_plus_what_its_signature_asks_for ... the same signature with one salt bit changed is refused after 429919 units, the valid one passes after 429900: 19 more
+made-up signature, every nibble 1: W 18705 E 430 NZ 430: measured 444327, the formula says 444327, difference 0
+made-up signature, every nibble 9: W 18705 E 0 NZ 430: measured 440457, the formula says 440457, difference 0
+made-up signature, every nibble 0: W 0 E 430 NZ 0: measured 214922, the formula says 214922, difference 0
+made-up signature, every nibble 15: W 18705 E 430 NZ 430: measured 444327, the formula says 444327, difference 0
+made-up signature, nibbles 1 and 0 in turn: W 9245 E 430 NZ 215: measured 328442, the formula says 328442, difference 0
+made-up signature, nibbles 0 and 1 in turn: W 9460 E 430 NZ 215: measured 330807, the formula says 330807, difference 0
+values for which the rest is one number over all 150 samples: [(9, 211033)]
+30 random keys, 5 signatures each
+the Verify alone: (419545, 434080); its part that depends on the signature: (208512, 223047); the constant C0: 211033
+the most the signature can ask for: 11*18705 + 9*430 + 55*430 = 233275
+the most one MAYO-2 Verify takes by this formula, with the constant these keys gave: 444308
+the rest of a signed withdraw (Advance and Passthrough): (4049, 4049); the whole signed withdraw measured: (423594, 438129)
+the most one signed withdraw takes by this formula: 448357
+ok
+test the_heaviest_tunnel_transactions_stay_under_the_limit_with_the_worst_mayo2_signatures ... step 1 of a moment, one MAYO-2 key and the round's proof: 1 MAYO-2 signers, measured 701279, their signatures asked for 218385, with the most they can ask for: 716169 of 1400000, room 683831
+step 2 of a moment, one MAYO-2 key and the round's proof: 1 MAYO-2 signers, measured 697509, their signatures asked for 214798, with the most they can ask for: 715986 of 1400000, room 684014
+manual path, three MAYO-2 keys: 3 MAYO-2 signers, measured 1306514, their signatures asked for 655234, with the most they can ask for: 1351105 of 1400000, room 48895
+step 1 of a moment, one MAYO-2 key and the round's proof: 1 MAYO-2 signers, measured 701592, their signatures asked for 218698, with the most they can ask for: 716169 of 1400000, room 683831
+step 2 of a moment, one MAYO-2 key and the round's proof: 1 MAYO-2 signers, measured 704388, their signatures asked for 221677, with the most they can ask for: 715986 of 1400000, room 684014
+manual path, three MAYO-2 keys: 3 MAYO-2 signers, measured 1304574, their signatures asked for 653410, with the most they can ask for: 1350989 of 1400000, room 49011
+step 1 of a moment, one MAYO-2 key and the round's proof: 1 MAYO-2 signers, measured 691367, their signatures asked for 208473, with the most they can ask for: 716169 of 1400000, room 683831
+step 2 of a moment, one MAYO-2 key and the round's proof: 1 MAYO-2 signers, measured 701083, their signatures asked for 218372, with the most they can ask for: 715986 of 1400000, room 684014
+manual path, three MAYO-2 keys: 3 MAYO-2 signers, measured 1299118, their signatures asked for 647983, with the most they can ask for: 1350960 of 1400000, room 49040
+ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.04s
+== exit 0 end 2026-12-27T15:27:45Z

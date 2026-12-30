@@ -1,0 +1,47 @@
+-- Four commands of vt on Edgenet, run on 2026-12-26 with a vt built that day from the files of this repository as they were then, by cargo test --release --locked -p vector-tunneling-client -j 2 --test mayo_bound --no-run. SHA-256 of that vt: 61b07e885e92cb95ffbbfcf8f43238e4ee7606ba58b71a23057639ae26acc2d7. The file itself is not in the repository.
+-- Three sign a withdraw with an ML-DSA-44, a Falcon-512 and a MAYO-2 key of the accounts the scheme logs use. One is a moment of the tunnel of two people of the tunnel logs.
+== vt withdraw 1000000 --scheme mldsa44 2026-12-26T04:22:24Z
+sent 926a7cc144710a964cba38057dcea161a3d17712ebb953f612032e0d388ff6ad (2775 bytes)
+finalized in slot 1147914 fee 5000 compute 263026
+CFx5TetzxWGnQJxoyT7V2kPVjp9EUPUcLm7rMBCrdasz nonce moved from 56f8e68a6f99ef3dcbf3e42a4a2484f8889f6d3e5c321eb193a1a1dba8fa1b88 to 1287d94f698e2c3ad92c3201b2d2b0ae87cd1f13ce060c169591ef60d6c4f64e
+exit 0
+== vt tunnel moment 1000000 --people 2 2026-12-26T04:22:24Z
+round 35151860 does not open the tunnel
+round 35151861 does not open the tunnel
+round 35151862 does not open the tunnel
+round 35151863 does not open the tunnel
+round 35151864 does not open the tunnel
+round 35151865 opens the tunnel
+person 1 draws account 0 (xmss)
+person 2 draws account 1 (xmss)
+sent c03a1c1d07025a71ae72e98bcb9223e182bfcc630d1116757a4219d24349e2db (331 bytes)
+sent 6fb5ae11c97866f1cd3a1736c95661dd0cb0da59b972100d40b79a0cb2a256c3 (331 bytes)
+finalized in slot 1148001 fee 5000 compute 2168
+finalized in slot 1148001 fee 5000 compute 2168
+the signers are shown after 0.9 seconds
+sent a84e41afc93a375dd77d20cf089de75be18fcc55fbc9dcf985390754fe008db3 (3188 bytes)
+finalized in slot 1148005 fee 5000 compute 348925
+from the round to finalized: 2.2 seconds
+exit 0
+== the four transactions of the two commands, asked from Edgenet again, start 2026-12-26T04:23:30Z
+926a7cc144710a964cba38057dcea161a3d17712ebb953f612032e0d388ff6ad slot 1147914 version 2 no error fee 5000 bytes 2775 (logged 2775) compute 263026, paid by payer 1: True, instructions ['ML-DSA-44', 'Vector', 'Vector'], payer change 995000, the account change -1000000
+c03a1c1d07025a71ae72e98bcb9223e182bfcc630d1116757a4219d24349e2db slot 1148001 version 2 no error fee 5000 bytes 331 (logged 331) compute 2168, paid by payer 1: True, instructions ['Vector'], payer change -5000
+6fb5ae11c97866f1cd3a1736c95661dd0cb0da59b972100d40b79a0cb2a256c3 slot 1148001 version 2 no error fee 5000 bytes 331 (logged 331) compute 2168, paid by payer 1: True, instructions ['Vector'], payer change -5000
+a84e41afc93a375dd77d20cf089de75be18fcc55fbc9dcf985390754fe008db3 slot 1148005 version 2 no error fee 5000 bytes 3188 (logged 3188) compute 348925, paid by payer 1: True, instructions ['XMSS', 'XMSS', 'tunnel verifier', 'Vector', 'Vector'], payer change 995000, the tunnel change -1000000
+transactions 4, failing any check 0
+exit 0 end 2026-12-26T04:23:31Z
+== vt withdraw 1000000 --scheme falcon512 2026-12-26T08:14:50Z
+sent 8e8c859d0c8125f560730554b42a3887a603736c346fc7e0a2b7419e86c00806 (1021 bytes)
+finalized in slot 1221303 fee 5000 compute 166629
+EyiVh5ERy26WuUWoVJ3YEZZPrm9vNRTXykJW6yVbYzei nonce moved from 594bf68a6f445bb0d489d69615d19807da8ba29d1bf05d24bcd65e49ae4153b6 to d1ca68bbc94b889a841a4bbff262116d5a10378bc5866358ec1e63bd3abcf007
+exit 0
+== vt withdraw 1000000 --scheme mayo2 2026-12-26T08:14:51Z
+sent 8c02d9b4dbd7779d92f30a688aba77635fa77b3f05f976c12082cde847272d9e (594 bytes)
+finalized in slot 1221309 fee 5000 compute 429581
+7dfoot6GAWjwAHmNypGR3wyBWFN1B3v3p1gWXwLqN5oX nonce moved from 500a106ab8ffd49db54cdbaa9d15a33cfd1e5582bdf34a736796a93f23fcf32f to 310db33149444214510cbe1a0508894df2cc498022efc4a513dd389a3ea08ed7
+exit 0
+== the two transactions of the two commands, asked from Edgenet again, start 2026-12-26T08:15:17Z
+8e8c859d0c8125f560730554b42a3887a603736c346fc7e0a2b7419e86c00806 slot 1221303 version 2 no error fee 5000 bytes 1021 (logged 1021) compute 166629, paid by payer 1: True, instructions ['Falcon-512', 'Vector', 'Vector'], payer change 995000, the Falcon-512 account change -1000000
+8c02d9b4dbd7779d92f30a688aba77635fa77b3f05f976c12082cde847272d9e slot 1221309 version 2 no error fee 5000 bytes 594 (logged 594) compute 429581, paid by payer 1: True, instructions ['MAYO-2', 'Vector', 'Vector'], payer change 995000, the MAYO-2 account change -1000000
+transactions 2, failing any check 0
+exit 0 end 2026-12-26T08:15:18Z

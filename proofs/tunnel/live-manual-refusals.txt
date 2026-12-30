@@ -1,0 +1,129 @@
+== cargo test --release --locked -p vector-tunneling-client --test live_tunnel -- --ignored --test-threads 1 --nocapture live_without_a_round_the_tunnel_refuses_a_missing_key_a_signer_that_stays_and_a_recovery_that_acts 2026-12-25T16:55:48Z
+   Compiling solana-sha256-hasher v3.1.0
+   Compiling solana-instruction-error v2.5.0
+   Compiling solana-address v2.9.1
+   Compiling solana-transaction-error v3.4.0
+   Compiling solana-pubkey v4.4.0
+   Compiling solana-sdk-ids v3.1.0
+   Compiling solana-instruction v4.0.0
+   Compiling solana-sysvar-id v3.1.0
+   Compiling solana-get-sysvar v1.0.0
+   Compiling solana-account-info v3.1.1
+   Compiling solana-instruction v3.5.1
+   Compiling solana-clock v4.0.0
+   Compiling solana-serialize-utils v3.1.2
+   Compiling solana-clock v3.2.1
+   Compiling solana-signer v3.0.1
+   Compiling solana-account v4.7.0
+   Compiling solana-rent v4.5.0
+   Compiling solana-system-interface v3.3.0
+   Compiling solana-message v4.6.0
+   Compiling solana-epoch-schedule v3.4.0
+   Compiling solana-instructions-sysvar v4.0.0
+   Compiling solana-transaction-context v4.3.0
+   Compiling solana-transaction v4.3.0
+   Compiling solana-svm-transaction v5.0.0
+   Compiling solana-stake-history v1.1.0
+   Compiling solana-slot-hashes v3.2.0
+   Compiling solana-program-entrypoint v3.1.1
+   Compiling solana-last-restart-slot v3.2.0
+   Compiling solana-slot-history v3.2.0
+   Compiling solana-epoch-rewards v3.2.0
+   Compiling solana-address v1.1.0
+   Compiling solana-pubkey v3.0.0
+   Compiling solana-sysvar v4.3.0
+   Compiling solana-loader-v3-interface v7.0.0
+   Compiling solana-packet v4.4.0
+   Compiling solana-bincode v3.1.0
+   Compiling solana-cpi v3.1.0
+   Compiling solana-keypair v3.1.2
+   Compiling solana-nonce v3.4.0
+   Compiling solana-instructions-sysvar v3.0.1
+   Compiling spl-discriminator v0.5.2
+   Compiling spl-generic-token v2.0.1
+   Compiling solana-account-decoder-client-types v4.3.0
+   Compiling solana-vote-interface v6.1.0
+   Compiling agave-feature-set v4.3.0
+   Compiling solana-zk-elgamal-proof-interface v0.1.3
+   Compiling spl-type-length-value v0.9.1
+   Compiling solana-version v4.3.0
+   Compiling solana-transaction-status-client-types v4.3.0
+   Compiling spl-token-metadata-interface v1.0.1
+   Compiling spl-token-confidential-transfer-proof-extraction v0.6.1
+   Compiling solana-vote v4.3.0
+   Compiling spl-token-group-interface v0.7.2
+   Compiling solana-account-view v3.0.0
+   Compiling solana-rpc-client-types v4.3.0
+   Compiling spl-token-2022-interface v3.1.2
+   Compiling solana-leader-schedule v4.3.0
+   Compiling solana-instruction-view v3.0.0
+   Compiling spl-token-interface v3.0.0
+   Compiling solana-bls-signatures v3.4.0
+   Compiling solana-stake-interface v4.4.0
+   Compiling solana-address-lookup-table-interface v3.2.0
+   Compiling solana-config-interface v2.0.1
+   Compiling solana-svm-timings v4.3.0
+   Compiling solana-svm-callback v4.3.0
+   Compiling solana-account-decoder v4.3.0
+   Compiling agave-votor-messages v4.3.0
+   Compiling pinocchio v0.12.0
+   Compiling solana-rpc-client-api v4.3.0
+   Compiling solana-stable-layout v3.0.1
+   Compiling solana-feature-gate-interface v4.0.0
+   Compiling solana-program-runtime v4.3.0
+   Compiling solana-rpc-client v4.3.0
+   Compiling vector-interface v0.2.0-rc.2 (vendor/blueshift/vector/crates/verifier)
+   Compiling solana-syscalls v4.3.0
+   Compiling vector-signer v0.2.0-rc.2 (vendor/blueshift/vector/sdk/rust)
+   Compiling solana-nonce-account v4.3.0
+   Compiling solana-bpf-loader-program v4.3.0
+   Compiling solana-loader-v4-interface v3.1.0
+   Compiling solana-svm v4.3.0
+   Compiling solana-system-program v4.3.0
+   Compiling solana-compute-budget v4.3.0
+   Compiling mollusk-svm-result v0.16.0
+   Compiling mollusk-svm-error v0.16.0
+   Compiling mollusk-svm v0.16.0
+   Compiling spl-token-interface v2.0.0
+   Compiling mollusk-svm-programs-token-2022 v0.16.0
+   Compiling vector-xmss v0.1.0-rc.2 (vendor/blueshift/vector-xmss/sdk)
+   Compiling vector-tunneling-sdk v0.1.0 (sdk)
+   Compiling vector-falcon512 v0.1.0-rc.2 (vendor/blueshift/vector-falcon512/sdk)
+   Compiling vector-mldsa44 v0.1.0-rc.2 (vendor/blueshift/vector-mldsa44/sdk)
+   Compiling vector-mayo2 v0.1.0-rc.2 (vendor/blueshift/vector-mayo2/sdk)
+   Compiling spl-associated-token-account-interface v2.0.0
+   Compiling mollusk-svm-programs-token v0.16.0
+   Compiling vector-tunneling-client v0.1.0 (client)
+   Compiling vector-testing v0.2.0-rc.2 (vendor/blueshift/vector/crates/testing)
+    Finished `release` profile [optimized] target(s) in 3m 15s
+     Running tests/live_tunnel.rs (<target>/release/deps/live_tunnel-92db29d224724f67)
+
+running 1 test
+test live_without_a_round_the_tunnel_refuses_a_missing_key_a_signer_that_stays_and_a_recovery_that_acts ... landed 345b8e42826f16d8f019c52894cd10857df405cdbd9db5c7df2ab4c90d162900 (1620 bytes)
+6yeVgLq5hUVEXpYyh9VkLaNc2HfF2Mtfry5iTgxSrJ5U shows its key 76 (mldsa44)
+landed 64738b877a7ee66abd4f63be60c8edcbd951a232a325c81311951970d4370778 (1310 bytes)
+CYoeAm7ofX8V7qogXDaqbNbGtkxzpHsj7eNWXrKPhvSo shows its key 68 (falcon512)
+landed 8aa425d1e3155864916c7b5e784b666bbd576f2152feda52c6e9308994bc580a (1620 bytes)
+BaVhHc1H6CxmVVa1poP6YFPgKVmug1FCXJs7deRJ9VV2 shows its key 2 (mldsa44)
+landed 4dcc6776e3e7744fdade60d52f5e6971a49e4889042fdd06ec8774ee7653fd5d (1620 bytes)
+DZ2zu4k35BY3tWnAvjn51sfoSwEdGZCoGgdpvScJV8P5 shows its key 3 (mldsa44)
+simulated: {"InstructionError":[2,{"Custom":267}]}
+simulated: {"InstructionError":[3,{"Custom":270}]}
+simulated: null
+simulated: {"InstructionError":[2,{"Custom":271}]}
+simulated: {"InstructionError":[3,{"Custom":272}]}
+simulated: {"InstructionError":[3,{"Custom":256}]}
+simulated: null
+landed ab6def5de4ed9f66ec21acd7148196ef8b2ead86b0122f28259872cea07e282d (2836 bytes)
+6yeVgLq5hUVEXpYyh9VkLaNc2HfF2Mtfry5iTgxSrJ5U moved to its next key
+landed f9e584b227650bbd875f9f587693fce9f7a6998c4bc823112d72bf1d7498be56 (1114 bytes)
+CYoeAm7ofX8V7qogXDaqbNbGtkxzpHsj7eNWXrKPhvSo moved to its next key
+landed 4ae7a92e88fbe2c4380f9d1b209f087e70256655ad8d55749f077b532a69348d (2868 bytes)
+BaVhHc1H6CxmVVa1poP6YFPgKVmug1FCXJs7deRJ9VV2 moved to its next key
+landed f29963c63acdc6e7d9151324cd6592c1a21c4e5acc8d6ffe18942a21a0bbc02b (2868 bytes)
+DZ2zu4k35BY3tWnAvjn51sfoSwEdGZCoGgdpvScJV8P5 moved to its next key
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 8.39s
+
+exit 0 end 2026-12-25T16:58:55Z

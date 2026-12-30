@@ -1,0 +1,33 @@
+== vt tunnel manual 2000000 --people 2 --person1 falcon512 --person2 falcon512 2026-12-27T03:59:06Z
+sent f7f3453c175b0052674978f877d96a64e0d9c99792814fd6627d5534e52c10e4 (1310 bytes)
+sent 5610636ddb45282e8170700a8bf62acc3777605dd369e6358fd3cd171cea4236 (1310 bytes)
+sent 87438a7c103ad32805d1e59b9f90be8c1dc01990ec9b944a46597c342a6b32af (318 bytes)
+finalized in slot 1595217 fee 5000 compute 8488
+finalized in slot 1595217 fee 5000 compute 9988
+finalized in slot 1595217 fee 5000 compute 10988
+the signers are shown after 1.2 seconds
+the transaction did not land: a Winternitz key signs only once, so run the same command again to send the same signed transaction
+error: RPC response error -32002: Transaction simulation failed: Error processing Instruction 5: insufficient funds for instruction; 21 log messages:
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg invoke [1]
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg consumed 173318 of 1400000 compute units
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg success
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg invoke [1]
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg consumed 173217 of 1226682 compute units
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg success
+  Program Gn4tCVvjL8iCXU7dF8xVeTnxqis6LbSZdFEF7rHKXY6V invoke [1]
+  Program Gn4tCVvjL8iCXU7dF8xVeTnxqis6LbSZdFEF7rHKXY6V consumed 35385 of 1053465 compute units
+  Program Gn4tCVvjL8iCXU7dF8xVeTnxqis6LbSZdFEF7rHKXY6V success
+  Program BEqgJeKzDWFYsSXPAr1sfbvdLbxDGrx2o5SUyC3R5C5o invoke [1]
+  Program BEqgJeKzDWFYsSXPAr1sfbvdLbxDGrx2o5SUyC3R5C5o consumed 3365 of 1018080 compute units
+  Program BEqgJeKzDWFYsSXPAr1sfbvdLbxDGrx2o5SUyC3R5C5o success
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi invoke [1]
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi consumed 4139 of 1014715 compute units
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi success
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi invoke [1]
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi invoke [2]
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi consumed 225 of 1008117 compute units
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi failed: insufficient funds for instruction
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi consumed 2684 of 1010576 compute units
+  Program 4EZFbBSsPyybW7TBCrDQMXzCcqVLSeJNga9Tw2TTJsfi failed: insufficient funds for instruction
+
+exit 1 2026-12-27T03:59:08Z

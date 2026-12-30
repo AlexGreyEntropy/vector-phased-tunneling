@@ -1,0 +1,515 @@
+== vt tunnel manual 1000000 --people 2 --person1 mayo2 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 falcon512 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:22:02Z
+P2 +1.046 | waiting for the other person on port 7000
+P2 +2.984 | the other person is connected
+P2 +3.276 | sent 68eaf1360c2f65dc5757714fb870b6d342ae1a17b9439f982c6e330727ccc61c (1310 bytes)
+P2 +3.906 | finalized in slot 731113 fee 5000 compute 2662
+P2 +3.906 | the signers are shown after 0.7 seconds
+P1 +4.255 | sent 00db3881932c2bf1236930457a8f2cbe2507b8d28222d9e8b1f4d789e63bfa99 (3225 bytes)
+P1 +4.286 | sent 0f17a1749c6ebcad8b19c6e0a18d56d68c6c84f8be76c4c750f28baef4c290e9 (1620 bytes)
+P1 +4.921 | finalized in slot 731118 fee 5000 compute 965315
+P1 +4.948 | finalized in slot 731118 fee 5000 compute 1124891
+P1 +5.024 | sent 1f5b22b85c49f018df825188e173c68a1695c3e1de9a28bc0852840da8eddd50 (297 bytes)
+P1 +5.043 | sent b5defeb628471ad2ab6c7373fefa0220cf1d49ea0ad0cefb6a17b7b8af6ee18a (297 bytes)
+P1 +5.056 | sent a757e1e6b6d533b47f7686ee55e5334e43316da0941834bbac315282a1b5a64f (297 bytes)
+P1 +5.063 | sent 6afbea8db6c216b7b672a257e3302bc590ff0220347e1e4f69cb5f282f20c663 (297 bytes)
+P1 +5.079 | sent 74f2942f0389ef9f8c9351d0fbec475e061ada342c101d5de2c71a00d2c7e52c (297 bytes)
+P1 +5.685 | finalized in slot 731122 fee 5000 compute 1201253
+P1 +5.695 | finalized in slot 731122 fee 5000 compute 1206464
+P1 +5.703 | finalized in slot 731122 fee 5000 compute 1213362
+P1 +5.718 | finalized in slot 731122 fee 5000 compute 1176938
+P1 +5.727 | finalized in slot 731122 fee 5000 compute 1086091
+P1 +5.728 | the signers are shown after 2.6 seconds
+P1 +6.646 | sent c52bc46ca787ad1c7a2aef4819d4e4f8f937170a07fce821e1ce1f27bad87240 (4103 bytes)
+P2 +7.033 | exit 0
+P1 +7.302 | finalized in slot 731129 fee 5000 compute 880247
+P1 +7.318 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 mldsa44 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:22:08Z
+P2 +1.164 | waiting for the other person on port 7000
+P2 +3.494 | the other person is connected
+P2 +3.813 | sent 88a075072cb6382a3ed2849c6a9fb9da1311c3a92c1ff15146ef4c2ba6bec8e1 (1620 bytes)
+P2 +4.458 | finalized in slot 731153 fee 5000 compute 1115361
+P2 +4.459 | the signers are shown after 0.8 seconds
+P1 +4.927 | sent 3e5d6c53a3b5dc92ed3638a78c864d51700246472712d6a7814a6876362e128c (1620 bytes)
+P1 +4.936 | sent 0195c9f4e8f2810a3c6c3ba92e556d2df9fabd687a8e03a9e060cf718aec02bb (331 bytes)
+P1 +5.592 | finalized in slot 731158 fee 5000 compute 1115403
+P1 +5.595 | finalized in slot 731158 fee 5000 compute 2168
+P1 +5.596 | the signers are shown after 2.0 seconds
+P1 +6.319 | sent 36b5052d3deb3b5629fb86d9224bf817d6e09d85c930d1742941e651462139d8 (6632 bytes)
+P2 +6.711 | exit 0
+P1 +6.983 | finalized in slot 731165 fee 5000 compute 571617
+P1 +6.999 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 falcon512 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:22:15Z
+P2 +1.048 | waiting for the other person on port 7000
+P2 +3.315 | the other person is connected
+P2 +3.609 | sent 5c788530eb8ac86371d15ba95e77f64936237796d9cd1f6a47958095830e8dba (1310 bytes)
+P2 +4.235 | finalized in slot 731188 fee 5000 compute 2662
+P2 +4.236 | the signers are shown after 0.7 seconds
+P1 +4.568 | sent e940aa43bf607dc7ae2aa76aa32863d8965f517c470ba97c4bc4bae7cc25d02d (1310 bytes)
+P1 +4.571 | sent a0ea68bb90794ac55bd914af3c78b10fbd0a230a60ab94c33fad8b10e778e283 (331 bytes)
+P1 +5.207 | finalized in slot 731193 fee 5000 compute 2168
+P1 +5.210 | finalized in slot 731193 fee 5000 compute 2662
+P1 +5.211 | the signers are shown after 1.8 seconds
+P1 +5.785 | sent a715911819ecc0f8dc41f5dfacc65607a3456109c3766d85c4141d62334603fb (3124 bytes)
+P2 +6.175 | exit 0
+P1 +6.431 | finalized in slot 731199 fee 5000 compute 399323
+P1 +6.447 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mayo2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:22:22Z
+P2 +1.040 | waiting for the other person on port 7000
+P2 +3.225 | the other person is connected
+P2 +3.520 | sent 750f86b4566044c54c7b24e15d0e95bb00d0b2eca17f5d7d1c6ad1dd40f27fda (3225 bytes)
+P2 +4.151 | finalized in slot 731221 fee 5000 compute 965315
+P2 +4.323 | sent 05ed0c85a6ed8f9d8268cd16ae33b11f9c21583ac36114a416cb646bd1fcdaf6 (297 bytes)
+P2 +4.330 | sent a22a0cbaf0affbe6e769bd1fbba5d70564ac25b189d0f4cc92b6b4c8a112d7bc (297 bytes)
+P2 +4.332 | sent 8e3418b56ac19e2e1bcf4a73b37ece8929f50fb821881fe36c4bfbd14bcfed36 (297 bytes)
+P2 +4.333 | sent e3f7578bb92e5ae53f23fd273a812f7c4ac154a5d74398726a68a78a01ddf043 (297 bytes)
+P2 +4.349 | sent b6580cfed4c7a12bc827f4a91cb3c149ab372d7de59151636bc726fb85d7826b (297 bytes)
+P2 +4.954 | finalized in slot 731225 fee 5000 compute 1201253
+P2 +4.966 | finalized in slot 731225 fee 5000 compute 1213362
+P2 +4.969 | finalized in slot 731225 fee 5000 compute 1206464
+P2 +4.972 | finalized in slot 731225 fee 5000 compute 1176938
+P2 +4.979 | finalized in slot 731225 fee 5000 compute 1086091
+P2 +4.980 | the signers are shown after 1.6 seconds
+P1 +5.616 | sent 8c1e1437c39a66bfa63b8483d41e44613e8d6ff85954e8e5086344b5ae07306b (1310 bytes)
+P1 +5.625 | sent 4d3317b14ab3c1b1677ad8ae7883e468578b61ffd617455eef2337283b5ef5a8 (1310 bytes)
+P1 +6.271 | finalized in slot 731231 fee 5000 compute 2662
+P1 +6.274 | finalized in slot 731231 fee 5000 compute 2662
+P1 +6.274 | the signers are shown after 2.9 seconds
+P1 +6.895 | sent 2381f5c970130e92d5c7ab5f1a2995a9b0472cd74527440c0f1bad14ccfb3af1 (2349 bytes)
+P1 +6.995 | finalized in slot 731237 fee 5000 compute 783031
+P1 +7.004 | exit 0
+P2 +7.413 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 mayo2 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:22:29Z
+P2 +1.155 | waiting for the other person on port 7000
+P2 +3.653 | the other person is connected
+P2 +3.980 | sent e5b4f4a6a6f100025d5453ff898fe5201591a01dd3599e72d7c68c1b8838b580 (1620 bytes)
+P2 +4.624 | finalized in slot 731261 fee 5000 compute 1115275
+P2 +4.625 | the signers are shown after 0.8 seconds
+P1 +5.109 | sent cba737a55397df71b3899192b0f36236cdf74cf940c4f53d79a365f0c4d88d4e (3225 bytes)
+P1 +5.131 | sent 3b87596681ff7efd1953f3e5ed3245cdb8b5340df530d7bf94db7113eaa25f51 (3225 bytes)
+P1 +5.784 | finalized in slot 731267 fee 5000 compute 965315
+P1 +5.807 | finalized in slot 731267 fee 5000 compute 965315
+P1 +5.951 | sent 4fd5679ba02026dedfb5d581445a0c74fa8e06cb8b6ccdb78ec99d344fbadfad (297 bytes)
+P1 +5.954 | sent fa05943b85b4b2f41ebca957a56b9802d3720b7e931b9a8b0369b625fe318a12 (297 bytes)
+P1 +5.962 | sent 418bcf3b033377ed907b6fa6270f2f452e529baa4bbf3ac031f94dc2ac9c818b (297 bytes)
+P1 +5.983 | sent 8723f4ddd909547748a7792b9dcdd770fa5dbcdf250df03a029e940c14491c6a (297 bytes)
+P1 +5.997 | sent 4445131f6a9272d6dbe9e3cda3f15be80e4780ad317b50ee8c93f569f1de9e8d (297 bytes)
+P1 +5.999 | sent 2346defe5d73d66915f3f9a569e90ed5e29aad5e723f6e38de9fe36f5efa8195 (297 bytes)
+P1 +6.000 | sent 51739fb4ceb0b3eb37e82a16b2d4156872b3db0e75b4326cbda43d9619c7845d (297 bytes)
+P1 +6.003 | sent bac133e5c0c254eeeaefeb2088948c47c59e7acf12d42624f798ff54bc0cd9fc (297 bytes)
+P1 +6.007 | sent 499effc3b82bb24db88f2b402c998419ee17238e406034d224497cca4978ff97 (297 bytes)
+P1 +6.012 | sent a4e8f6c3e16daa93d5ef8edac1e39c33fb059b6e95829abf305976f4c692aa67 (297 bytes)
+P1 +6.617 | finalized in slot 731271 fee 5000 compute 1206464
+P1 +6.620 | finalized in slot 731271 fee 5000 compute 1201253
+P1 +6.623 | finalized in slot 731271 fee 5000 compute 1213362
+P1 +6.625 | finalized in slot 731271 fee 5000 compute 1176938
+P1 +6.631 | finalized in slot 731271 fee 5000 compute 1180041
+P1 +6.632 | finalized in slot 731271 fee 5000 compute 1209239
+P1 +6.634 | finalized in slot 731271 fee 5000 compute 1203864
+P1 +6.637 | finalized in slot 731271 fee 5000 compute 1216301
+P1 +6.650 | finalized in slot 731271 fee 5000 compute 1086091
+P1 +6.670 | finalized in slot 731271 fee 5000 compute 1089356
+P1 +6.671 | the signers are shown after 2.9 seconds
+P1 +7.713 | sent 36c81947d475bd97341accca3dc125080a6fc9fc3cde792a27060cf631de7944 (3644 bytes)
+P2 +8.107 | exit 0
+P1 +8.377 | finalized in slot 731280 fee 5000 compute 1131056
+P1 +8.397 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 xmss --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 falcon512 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:22:38Z
+P2 +1.156 | waiting for the other person on port 7000
+P2 +3.752 | the other person is connected
+P2 +4.195 | sent 3782ce4ef2f9ebab6267a5807069cab979b0796c46c7a7307ae4c0833b441b20 (1310 bytes)
+P2 +4.862 | finalized in slot 731305 fee 5000 compute 2662
+P2 +4.863 | the signers are shown after 0.9 seconds
+P1 +5.229 | sent d55e64aeabf93e7f24442fc0f8dbac25225bc217747048185385043bb45c75e9 (331 bytes)
+P1 +5.244 | sent 114b971aca99d14bc2792905a07aa23f21306640db314002ba8d1bcde97ea9c3 (3225 bytes)
+P1 +5.891 | finalized in slot 731310 fee 5000 compute 2168
+P1 +5.904 | finalized in slot 731310 fee 5000 compute 965315
+P1 +6.021 | sent 38e7acc3cfbad60b8a7828fca79dd3e0cadf050d617328bf7815924f2d1993f3 (297 bytes)
+P1 +6.046 | sent d8a10018185f0809b922bce3c15cd25b771017090b8a7262c08c64e44fc11088 (297 bytes)
+P1 +6.057 | sent b42416d2b3ec1f4d1fea3a50fe86dfbbb44bdca83f123e319333a83c63d17240 (297 bytes)
+P1 +6.070 | sent 43f42bede27c7c23ddb94b7f067a58c5e335605b944e814c7eea9d75a352e090 (297 bytes)
+P1 +6.071 | sent 660b628e8173b61bd0dc0606bee2ee1bb7ebffad214048dbdf8462d204a0b9dd (297 bytes)
+P1 +6.679 | finalized in slot 731314 fee 5000 compute 1201253
+P1 +6.688 | finalized in slot 731314 fee 5000 compute 1213362
+P1 +6.691 | finalized in slot 731314 fee 5000 compute 1206464
+P1 +6.708 | finalized in slot 731314 fee 5000 compute 1176938
+P1 +6.733 | finalized in slot 731314 fee 5000 compute 1086091
+P1 +6.734 | the signers are shown after 2.9 seconds
+P1 +7.719 | sent 65b8ba1658d5dc8716b26e63647a9f3e736c5f46a1ac884a4bc231792edd66e1 (2729 bytes)
+P2 +8.114 | exit 0
+P1 +8.390 | finalized in slot 731323 fee 5000 compute 645405
+P1 +8.405 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 xmss --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:22:45Z
+P2 +1.271 | waiting for the other person on port 7000
+P2 +3.107 | the other person is connected
+P2 +3.448 | sent e375cfc8526a4472737a17da8fc92873efab55c3af735ba712b03fec95a2292d (331 bytes)
+P2 +4.095 | finalized in slot 731345 fee 5000 compute 2168
+P2 +4.096 | the signers are shown after 0.8 seconds
+P1 +4.415 | sent 8d0e21323727d4e129b096acc874e237715bdea84bb831dbcc85994e2cf62d0d (1310 bytes)
+P1 +4.443 | sent 34e62a80f52a925c59ff422806452678fe09ac6da4acdf653386ded9d905a583 (1620 bytes)
+P1 +4.536 | finalized in slot 731349 fee 5000 compute 1115460
+P1 +5.054 | finalized in slot 731349 fee 5000 compute 2662
+P1 +5.054 | the signers are shown after 1.8 seconds
+P1 +5.755 | sent ef0ea2151353f63e8a9ab28e3a5b94b859c26f7b10fd598128475fabbeaaface (4910 bytes)
+P2 +6.170 | exit 0
+P1 +6.401 | finalized in slot 731356 fee 5000 compute 485356
+P1 +6.418 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 xmss --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mayo2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:22:51Z
+P2 +1.116 | waiting for the other person on port 7000
+P2 +4.485 | the other person is connected
+P2 +4.804 | sent e8103b4ed7af8665d1135c267c938d0d25ff258e56100f0d7abfd64999b7d3f6 (3225 bytes)
+P2 +5.440 | finalized in slot 731384 fee 5000 compute 965315
+P2 +5.620 | sent 859bf61c2860d1b1d18a5087ad82edb279eac3eb106b5520d30ebc23fc6573bb (297 bytes)
+P2 +5.623 | sent 51683658ad57648d45038f6abb17cd4127bf2982c5e8e3836e70408caba4dc76 (297 bytes)
+P2 +5.625 | sent 2288546ffeee49b03654629aed59220cb7138a54abfc1b71d62ca1a678596175 (297 bytes)
+P2 +5.629 | sent 158d4c6194794f3399118b626f75b79457cb5681a08f67df65a4c56e49cf4d15 (297 bytes)
+P2 +5.661 | sent 859d7bc53197e403100a26f12889da9140d801b85fa53332e1e06b1ffa1d520b (297 bytes)
+P2 +6.253 | finalized in slot 731388 fee 5000 compute 1213362
+P2 +6.255 | finalized in slot 731388 fee 5000 compute 1201253
+P2 +6.255 | finalized in slot 731388 fee 5000 compute 1176938
+P2 +6.263 | finalized in slot 731388 fee 5000 compute 1206464
+P2 +6.301 | finalized in slot 731389 fee 5000 compute 1086091
+P2 +6.302 | the signers are shown after 1.6 seconds
+P1 +6.897 | sent b3ae27548eaef734a2c8acf1f877cec19d376eaeaad4e8873575c8cbecbdcf77 (331 bytes)
+P1 +6.905 | sent 52cedd58ccbe120ece831669801a7e0e83f1f8853821c7b1e9436f4889b17b48 (3225 bytes)
+P1 +6.985 | finalized in slot 731394 fee 5000 compute 2168
+P1 +7.536 | finalized in slot 731395 fee 5000 compute 965315
+P1 +7.630 | sent 3e6844a06e702d34fcba13a4fe89e86cea3fd94dc5f4515a37b89f6325ecc1db (297 bytes)
+P1 +7.637 | sent 39cd83b8cae4b62cef29ff60bd31b1c83a9c55e0cb376c6b44630f52a8854f73 (297 bytes)
+P1 +7.645 | sent 5c34145aed6505a31114e31ea52b04b23bbeb2f7d4d388e6e80ab5f6cecacbc9 (297 bytes)
+P1 +7.668 | sent 712bcee396cfa8252a517e2134db9977f825fbd3479fddd385d176a667188e49 (297 bytes)
+P1 +7.698 | sent ad4ce00e1131773a8ec03e3620bd9a56ee8c6faa86794f05f09ed528a4a80045 (297 bytes)
+P1 +7.785 | finalized in slot 731398 fee 5000 compute 1086091
+P1 +8.289 | finalized in slot 731398 fee 5000 compute 1206464
+P1 +8.298 | finalized in slot 731398 fee 5000 compute 1176938
+P1 +8.305 | finalized in slot 731398 fee 5000 compute 1213362
+P1 +8.306 | finalized in slot 731398 fee 5000 compute 1201253
+P1 +8.306 | the signers are shown after 3.7 seconds
+P1 +9.215 | sent 83cc6c6424de8bba5c5f7a3790eaea8d5115eee65b95647a881e7062af88c84f (2270 bytes)
+P2 +9.645 | exit 0
+P1 +9.874 | finalized in slot 731406 fee 5000 compute 909166
+P1 +9.895 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 xmss --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 falcon512 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:23:02Z
+P2 +1.119 | waiting for the other person on port 7000
+P2 +3.430 | the other person is connected
+P2 +3.729 | sent 12aefac4e51c0b9fcdcc0ef15e2314287f8cc7e4c7fdb8b0ca461a303d435b17 (1310 bytes)
+P2 +4.372 | finalized in slot 731429 fee 5000 compute 2662
+P2 +4.374 | the signers are shown after 0.7 seconds
+P1 +4.700 | sent 98e3a97e5df944412487c44e595578d0090685435d4e87873962a7ebcaf5adc3 (331 bytes)
+P1 +4.724 | sent 3045d5d3d28d7eb94659c89ecaeaf441ce657c06a6bf0e69c61815b2a61b14d7 (331 bytes)
+P1 +5.343 | finalized in slot 731434 fee 5000 compute 2168
+P1 +5.360 | finalized in slot 731434 fee 5000 compute 2168
+P1 +5.360 | the signers are shown after 1.8 seconds
+P1 +5.947 | sent 7f802d5b454bd089eca4b1fb32cd1fb77e5e3743b17f9138eea0034550de8b5e (3504 bytes)
+P2 +6.345 | exit 0
+P1 +6.581 | finalized in slot 731440 fee 5000 compute 253733
+P1 +6.598 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 mldsa44 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 falcon512 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:23:08Z
+P2 +1.114 | waiting for the other person on port 7000
+P2 +3.195 | the other person is connected
+P2 +3.494 | sent 5c26e8db4dd0e37fd19f34855c4a36e4f4671e97033c4b896e11f8a974bddbe9 (1310 bytes)
+P2 +4.138 | finalized in slot 731462 fee 5000 compute 2662
+P2 +4.139 | the signers are shown after 0.7 seconds
+P1 +4.463 | sent 4c55154072cdc0ff449cfbe2348143ab7931538e918ff03d47b8724011796625 (1620 bytes)
+P1 +4.487 | sent 5820e59707e2fa7b5d29b8ff83bbae2b0698ce8545689ffe6e5b3d31788d22c1 (1620 bytes)
+P1 +5.127 | finalized in slot 731467 fee 5000 compute 1115311
+P1 +5.130 | finalized in slot 731467 fee 5000 compute 1115399
+P1 +5.131 | the signers are shown after 1.8 seconds
+P1 +5.874 | sent f1befb1b50bb8e96125e59a1b50c472ae3870ba351a0dd5a6c10c7311a633f6e (6284 bytes)
+P2 +6.283 | exit 0
+P1 +6.524 | finalized in slot 731474 fee 5000 compute 708514
+P1 +6.541 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:23:13Z
+P2 +1.187 | waiting for the other person on port 7000
+P2 +3.461 | the other person is connected
+P2 +3.765 | sent aff41996eb4c408814d503b69d8cd17f5ed0a5061a81f77efd720cd8bd857c71 (1620 bytes)
+P2 +3.859 | finalized in slot 731497 fee 5000 compute 1116589
+P2 +3.860 | the signers are shown after 0.2 seconds
+P1 +4.296 | sent b86e85116c5b51e7b13f0d00eecfa376a7e62f6cdf8629a4ecbcb2191ff6716e (1310 bytes)
+P1 +4.306 | sent d97e9b30044f55a5ac15ab22a9692a6f67cea8e90da2dca45214c92fac7bb289 (331 bytes)
+P1 +4.939 | finalized in slot 731500 fee 5000 compute 2662
+P1 +4.948 | finalized in slot 731500 fee 5000 compute 2168
+P1 +4.949 | the signers are shown after 1.4 seconds
+P1 +5.545 | sent 6b5afd947ba69fd1985a7b0a453e64d5baff7d89f4097e4926be920ae5c3f57c (4910 bytes)
+P2 +5.989 | exit 0
+P1 +6.188 | finalized in slot 731506 fee 5000 compute 485788
+P1 +6.201 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 mayo2 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mayo2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:23:20Z
+P2 +1.106 | waiting for the other person on port 7000
+P2 +3.767 | the other person is connected
+P2 +4.068 | sent dc65caa5400955f24b4e9f2850997429f6c3aa65e95f008adfdaa5c9f52ece48 (3225 bytes)
+P2 +4.704 | finalized in slot 731531 fee 5000 compute 965315
+P2 +4.886 | sent c316f4a6c451cf90998c8b399529217486785032065760b3c669a363fe283646 (297 bytes)
+P2 +4.891 | sent 2779fd116692a84a765a884fd9a33a05b69cb2169cc55d26e61448ed336d4d24 (297 bytes)
+P2 +4.896 | sent 49a926aa97d181c29ad6207db04758067ad1cbca6fe7b62dad535142050d442c (297 bytes)
+P2 +4.897 | sent 3e2588a52941a8138a7101f0fd5e057bfb8142039ce076841f4b5c28f01e258c (297 bytes)
+P2 +4.938 | sent f7790e3141aef5bc67148c5f82987feea70c6506ce26fc4386d8ad59a37b9380 (297 bytes)
+P2 +5.530 | finalized in slot 731535 fee 5000 compute 1176938
+P2 +5.535 | finalized in slot 731535 fee 5000 compute 1201253
+P2 +5.537 | finalized in slot 731535 fee 5000 compute 1206464
+P2 +5.540 | finalized in slot 731535 fee 5000 compute 1213362
+P2 +5.583 | finalized in slot 731535 fee 5000 compute 1086091
+P2 +5.583 | the signers are shown after 1.6 seconds
+P1 +6.223 | sent 437f2262f498c81c51a22c412d2029440ab9098e88963e86ed5e8fc224332f17 (331 bytes)
+P1 +6.228 | sent 4a25e9a8daf87d8445e5643dfa03ab7fbc6dde3ed930ea77814ea9f5e430f2be (3225 bytes)
+P1 +6.868 | finalized in slot 731542 fee 5000 compute 2168
+P1 +6.876 | finalized in slot 731542 fee 5000 compute 965315
+P1 +6.972 | sent cf3b6f66d560c305bbd42caf69cfa8f80e3683c47e4f65e666927c9cb17e6587 (297 bytes)
+P1 +6.978 | sent 10771c1ebaf0d8b35393f22f425f9a5e040571e7134bc6aac2d990278bee3fdb (297 bytes)
+P1 +6.982 | sent fccd413ca3b169069968f829cc9e65763d35c3cdf6b9f6398a589cf6135d4fea (297 bytes)
+P1 +7.006 | sent 2782f10d3c3863007b512bef82ff8e9c624094e94785b492653fa1828ca37198 (297 bytes)
+P1 +7.020 | sent 53e7e7d128a1e52d3c90a57c6719f278795c94d2eb560c35aabd3c994ba51a39 (297 bytes)
+P1 +7.618 | finalized in slot 731545 fee 5000 compute 1201253
+P1 +7.619 | finalized in slot 731545 fee 5000 compute 1213362
+P1 +7.628 | finalized in slot 731545 fee 5000 compute 1206464
+P1 +7.648 | finalized in slot 731545 fee 5000 compute 1176938
+P1 +7.672 | finalized in slot 731545 fee 5000 compute 1086091
+P1 +7.673 | the signers are shown after 3.8 seconds
+P1 +8.617 | sent f3678cd5dcefbacad4a40d5928844af2f0c23b9010890a647dc3b586e08ce8b3 (2302 bytes)
+P1 +8.727 | finalized in slot 731553 fee 5000 compute 912341
+P1 +8.750 | exit 0
+P2 +9.057 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 xmss --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:23:29Z
+P2 +1.122 | waiting for the other person on port 7000
+P2 +3.396 | the other person is connected
+P2 +3.717 | sent a67f389cf4210009d9bb88498c3f2d27ffd132a390363a82b62f046a60ec2e5d (1620 bytes)
+P2 +4.370 | finalized in slot 731575 fee 5000 compute 1115388
+P2 +4.370 | the signers are shown after 0.8 seconds
+P1 +4.813 | sent cb42623671d2147d2f1f353028334b18be897282f4a1bc84ed02bbb9a2c16ca6 (331 bytes)
+P1 +4.826 | sent 7f8ed5b6c02151722cd534d6888b254ff3fd33255f33f5e101b5957868e1b986 (1310 bytes)
+P1 +5.460 | finalized in slot 731581 fee 5000 compute 2168
+P1 +5.462 | finalized in slot 731581 fee 5000 compute 2662
+P1 +5.463 | the signers are shown after 2.0 seconds
+P1 +6.054 | sent 066fc3fff23d54f3cc40c13ee07e4b3387038970b7b68ef1e9d86febe45e258c (4910 bytes)
+P2 +6.516 | exit 0
+P1 +6.686 | finalized in slot 731587 fee 5000 compute 475940
+P1 +6.703 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 mldsa44 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mayo2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:23:36Z
+P2 +1.112 | waiting for the other person on port 7000
+P2 +3.176 | the other person is connected
+P2 +3.483 | sent b5d9149810fd3b9e531355bd99c2b2df9e7864f204ed6109834ae2a470efb90c (3225 bytes)
+P2 +4.126 | finalized in slot 731609 fee 5000 compute 965315
+P2 +4.312 | sent bc3ac6516c257f579493b93387fe7eec83c4d6326a3f424770ed2ef9e53e5293 (297 bytes)
+P2 +4.316 | sent 06ad4fcd60032d9547d8a6dd716236c3b52cf46eb36336fc62d07223b7e92b16 (297 bytes)
+P2 +4.320 | sent 0051999e578b7a61f94c2ff3fdf26f64196e7d188789f3b2c211423c9fa600d7 (297 bytes)
+P2 +4.345 | sent 5d9cd5bddc7dea031691882d638dfdae23aa03c0f39bb2054be0f0038060283b (297 bytes)
+P2 +4.346 | sent f7840a3130c59111576bbcf6d2e31508ad0f706fe20861e4f1065edb54ea0d63 (297 bytes)
+P2 +4.958 | finalized in slot 731613 fee 5000 compute 1206464
+P2 +4.959 | finalized in slot 731613 fee 5000 compute 1213362
+P2 +4.962 | finalized in slot 731613 fee 5000 compute 1201253
+P2 +4.992 | finalized in slot 731613 fee 5000 compute 1086091
+P2 +4.994 | finalized in slot 731613 fee 5000 compute 1176938
+P2 +4.994 | the signers are shown after 1.6 seconds
+P1 +5.622 | sent b16e2270c2074f8db256dfae8f0f96051a1d79b582040c6195cf2ef6528feb8d (1620 bytes)
+P1 +5.710 | finalized in slot 731619 fee 5000 compute 1115328
+P1 +5.953 | sent ddea1d298d0af7386d9d599a91713289a463e55befa56ff168fbf9daf52818fa (1620 bytes)
+P1 +6.584 | finalized in slot 731621 fee 5000 compute 1115411
+P1 +6.584 | the signers are shown after 3.3 seconds
+P1 +7.302 | sent 1e8726a462ccdfd75d4193031f22d0b96bab7a06c15a99ce355cf20bd155d009 (5793 bytes)
+P2 +7.779 | exit 0
+P1 +7.936 | finalized in slot 731628 fee 5000 compute 966529
+P1 +7.953 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 mayo2 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:23:42Z
+P2 +1.109 | waiting for the other person on port 7000
+P2 +3.087 | the other person is connected
+P2 +3.393 | sent 913a824f32ad6e9acd8893c12a91dde1cfda1a31033ab205201ce201d862fae0 (1620 bytes)
+P2 +4.039 | finalized in slot 731649 fee 5000 compute 1115261
+P2 +4.040 | the signers are shown after 0.7 seconds
+P1 +4.453 | sent 780e2848472e2c528d501e7ad940b9947a47f2530b4d1c96f695d866e68dd140 (3225 bytes)
+P1 +4.479 | sent da270549e7a3fac9c45dd801aa00f72e6798406dc4aff071d4cd1c75a0c57cef (1620 bytes)
+P1 +5.097 | finalized in slot 731655 fee 5000 compute 965315
+P1 +5.125 | finalized in slot 731655 fee 5000 compute 1115320
+P1 +5.200 | sent 6d484c05ada78baf777991fedc440b06e8f2a434e58d6ee2a81c8088c7b54fb4 (297 bytes)
+P1 +5.209 | sent 678e43ad30fd7bb0e05aee30938414b6f1a71e0c9d9a1d21d58c3d8c0ff87323 (297 bytes)
+P1 +5.225 | sent 05e425c2e9aa9826e1d7fd94c6268cee875d3447026683c3814e829f21605f99 (297 bytes)
+P1 +5.231 | sent e163d56eba071434b9c64a8acc0077b86ebe9982397d884ba4cf76062cc5786b (297 bytes)
+P1 +5.252 | sent 9c03fe2e1ec1b75d9e4c18d28421b3efaa9675a2c09bcee497baaf373eacdf4e (297 bytes)
+P1 +5.851 | finalized in slot 731658 fee 5000 compute 1201253
+P1 +5.862 | finalized in slot 731658 fee 5000 compute 1206464
+P1 +5.864 | finalized in slot 731658 fee 5000 compute 1213362
+P1 +5.874 | finalized in slot 731658 fee 5000 compute 1176938
+P1 +5.895 | finalized in slot 731659 fee 5000 compute 1086091
+P1 +5.896 | the signers are shown after 2.7 seconds
+P1 +6.867 | sent 7ccb95658bcff64091c690c8d4c6c859317a86621c6d529fab442edd76f9ca6a (5825 bytes)
+P2 +7.274 | exit 0
+P1 +7.512 | finalized in slot 731667 fee 5000 compute 966322
+P1 +7.529 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 xmss --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:23:50Z
+P2 +1.150 | waiting for the other person on port 7000
+P2 +3.150 | the other person is connected
+P2 +3.489 | sent 8174ad914a099d7a9864fd1a4d790fe5223d02e9c63ac2c49c1b3cfff3ca8241 (1620 bytes)
+P2 +4.132 | finalized in slot 731689 fee 5000 compute 1115407
+P2 +4.133 | the signers are shown after 0.8 seconds
+P1 +4.544 | sent ea05b85d56f1e8f37d3cb02a38c732968be9007981b316850d955055a3f9495a (331 bytes)
+P1 +4.548 | sent 02d61921e5b1029d50ef356a0cfbfefb381db62ca72eda3303f9b0b1d20cd648 (1620 bytes)
+P1 +5.180 | finalized in slot 731694 fee 5000 compute 1115216
+P1 +5.192 | finalized in slot 731694 fee 5000 compute 2168
+P1 +5.192 | the signers are shown after 1.9 seconds
+P1 +5.894 | sent 0a817406c781b4ca998f055ce3d5bf0af3f9cbb361dbf751d3617a88c2c5ea18 (6632 bytes)
+P2 +6.295 | exit 0
+P1 +6.545 | finalized in slot 731701 fee 5000 compute 571524
+P1 +6.562 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 falcon512 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:23:57Z
+P2 +1.055 | waiting for the other person on port 7000
+P2 +3.115 | the other person is connected
+P2 +3.433 | sent aa3fe627f71a2e4d47a22fb0f22dc304409382639e161ebd0b76bafd11bb7347 (1310 bytes)
+P2 +4.060 | finalized in slot 731722 fee 5000 compute 2662
+P2 +4.061 | the signers are shown after 0.7 seconds
+P1 +4.376 | sent 5bc112c65999ae2e5fbab6b9382f367366bb77952e145f313de8df6e30d81465 (1310 bytes)
+P1 +4.384 | sent aca769f9407be461f07156704e004f5488fbf3f785bac20651671218e55d9167 (1310 bytes)
+P1 +5.015 | finalized in slot 731727 fee 5000 compute 2662
+P1 +5.018 | finalized in slot 731727 fee 5000 compute 2662
+P1 +5.019 | the signers are shown after 1.8 seconds
+P1 +5.639 | sent 2bb8793a2adc8936642d8a312398b6df387353d43325c79d45858e758c4b2a00 (2712 bytes)
+P2 +6.036 | exit 0
+P1 +6.287 | finalized in slot 731733 fee 5000 compute 536044
+P1 +6.304 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 xmss --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 falcon512 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:24:04Z
+P2 +1.094 | waiting for the other person on port 7000
+P2 +3.546 | the other person is connected
+P2 +3.960 | sent 9cb12f748c5ebf5b3e88479ddb83d3b8132d73153057b404587604a5bbfb8396 (1310 bytes)
+P2 +4.046 | finalized in slot 731757 fee 5000 compute 2662
+P2 +4.046 | the signers are shown after 0.3 seconds
+P1 +4.376 | sent 908ca96df535e09777153464472f292c1ea9b07707cb032fec2a980f56e3dedd (331 bytes)
+P1 +4.387 | sent c3f6ae6ae4ba4df10e2ea11c1d269d6e85c20475269671510269d7a22bae0747 (331 bytes)
+P1 +4.470 | finalized in slot 731759 fee 5000 compute 2168
+P1 +4.487 | finalized in slot 731759 fee 5000 compute 2168
+P1 +4.487 | the signers are shown after 0.8 seconds
+P1 +5.074 | sent 82de7886cddbb3856f2c59f3d536b9b410a55fdca51e4b72729262ca6eeb534c (3536 bytes)
+P2 +5.455 | exit 0
+P1 +5.721 | finalized in slot 731763 fee 5000 compute 263104
+P1 +5.737 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 mldsa44 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 xmss --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:24:10Z
+P2 +1.438 | waiting for the other person on port 7000
+P2 +3.519 | the other person is connected
+P2 +3.946 | sent 1ef1fba9409999840706bfeaa2c638219723982e8dcacbbe35aa935b23e4baeb (331 bytes)
+P2 +4.589 | finalized in slot 731787 fee 5000 compute 2168
+P2 +4.590 | the signers are shown after 0.9 seconds
+P1 +4.940 | sent 02a34edb76916d91a2c1e3e0705f16bcb6eca1843366fbb9831bf1c94d41b2fe (1620 bytes)
+P1 +4.944 | sent 08705e12c39cde37d6b9f145b629726ce87d602ac255f342f5b28577118847bd (1620 bytes)
+P1 +5.585 | finalized in slot 731792 fee 5000 compute 1115348
+P1 +5.588 | finalized in slot 731792 fee 5000 compute 1115367
+P1 +5.589 | the signers are shown after 2.0 seconds
+P1 +6.285 | sent f324757724fe265f730e87eb986603f60769aa3b49139760a242330642acc199 (6600 bytes)
+P2 +6.694 | exit 0
+P1 +6.930 | finalized in slot 731799 fee 5000 compute 571988
+P1 +6.946 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 mayo2 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 xmss --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:24:15Z
+P2 +1.376 | waiting for the other person on port 7000
+P2 +3.522 | the other person is connected
+P2 +3.815 | sent 6bf4991aeafa906e8f9564a20fa47681a5f6d3fbc80ac9c0cc84571e3c483e48 (331 bytes)
+P2 +3.903 | finalized in slot 731822 fee 5000 compute 2168
+P2 +3.903 | the signers are shown after 0.2 seconds
+P1 +4.257 | sent d7bb1e4ced2fc2a4783ee16974befb82899bae5d429cf312aec00aa0b10edc2a (3225 bytes)
+P1 +4.262 | sent 6b2e192ccb55578793ced6ff4657cc56fbc1956f9d67792510cd5cd0046c3479 (1620 bytes)
+P1 +4.912 | finalized in slot 731825 fee 5000 compute 1115516
+P1 +4.914 | finalized in slot 731825 fee 5000 compute 965315
+P1 +5.030 | sent eaceec17aedcb317ab23b83bfef58019fe756338de0d96b0ad38f5b37000fbc8 (297 bytes)
+P1 +5.067 | sent 6612477baf7e86262903ee50264abeaa08959430afc0a60e214d469f759c3778 (297 bytes)
+P1 +5.072 | sent 5871a693b2565b37d8f5317e93290df3ff451d92affc9221c6c9192cadd6c47c (297 bytes)
+P1 +5.074 | sent b39544272c220d25cae34262205825bd818e97f50bc82a4ffaad4ee4b2efa488 (297 bytes)
+P1 +5.084 | sent d304acfd32d21d28a05b57bd49261a07927f63228c3421cc749e4f139b905ea3 (297 bytes)
+P1 +5.685 | finalized in slot 731829 fee 5000 compute 1201253
+P1 +5.715 | finalized in slot 731829 fee 5000 compute 1206464
+P1 +5.715 | finalized in slot 731829 fee 5000 compute 1213362
+P1 +5.716 | finalized in slot 731829 fee 5000 compute 1176938
+P1 +5.730 | finalized in slot 731829 fee 5000 compute 1086091
+P1 +5.731 | the signers are shown after 2.1 seconds
+P1 +6.632 | sent a59d31f0daea64696742bdd328a2ec395e1b68c776d165695f78290793918d49 (4483 bytes)
+P2 +6.990 | exit 0
+P1 +7.278 | finalized in slot 731837 fee 5000 compute 738223
+P1 +7.295 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:24:23Z
+P2 +1.225 | waiting for the other person on port 7000
+P2 +3.351 | the other person is connected
+P2 +3.668 | sent 96b95ae792ac5704fcbd8bee87351a40123162dffce4e0c45df813b8c26eef7e (1620 bytes)
+P2 +4.325 | finalized in slot 731859 fee 5000 compute 1115405
+P2 +4.325 | the signers are shown after 0.8 seconds
+P1 +4.782 | sent 8a219a7c700eace3d46cbab6d86be830bb7fb3616703d82842d4351ba04b1750 (1310 bytes)
+P1 +4.782 | sent 379127a11f73072fd50fc9741074e07ee3f8d5fc3e8efa25e8a861395e4288a0 (1620 bytes)
+P1 +5.433 | finalized in slot 731865 fee 5000 compute 1115437
+P1 +5.444 | finalized in slot 731865 fee 5000 compute 2662
+P1 +5.444 | the signers are shown after 2.0 seconds
+P1 +6.232 | sent 6e3806ab811134f798e3966cfcfa8ea6f5b4b7bdf19198f3e3b916e3352fd8c4 (6220 bytes)
+P2 +6.638 | exit 0
+P1 +6.903 | finalized in slot 731872 fee 5000 compute 708251
+P1 +6.919 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:24:30Z
+P2 +1.156 | waiting for the other person on port 7000
+P2 +3.287 | the other person is connected
+P2 +3.600 | sent 7bf9f2f003091c7119360afc768bcec06c1450311b0cca44c82ee6c35b20097b (1620 bytes)
+P2 +4.252 | finalized in slot 731895 fee 5000 compute 1115300
+P2 +4.253 | the signers are shown after 0.8 seconds
+P1 +4.695 | sent 0a259d9cfcb23328928f5efc8b2cf8217b9a818fc59dae170d039bd0927ed191 (1310 bytes)
+P1 +4.699 | sent 326bd53bb7f14a35126bc3ff878a7a58e03d9f800f1dbe22016863d186dfb687 (1620 bytes)
+P1 +5.367 | finalized in slot 731900 fee 5000 compute 1115295
+P1 +5.372 | finalized in slot 731900 fee 5000 compute 2662
+P1 +5.372 | the signers are shown after 2.0 seconds
+P1 +6.148 | sent a291dfbfae24fc7a37c742074dff266e0d9e99dbdb5a1d7245558981cbb5e774 (6220 bytes)
+P2 +6.559 | exit 0
+P1 +6.800 | finalized in slot 731907 fee 5000 compute 697397
+P1 +6.817 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 mldsa44 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:24:37Z
+P2 +1.101 | waiting for the other person on port 7000
+P2 +3.184 | the other person is connected
+P2 +3.481 | sent c0bcd3d1027535ef36e9a2a486d7cc95517e95b81a6cb23590cd9faa81962c6f (1620 bytes)
+P2 +4.108 | finalized in slot 731929 fee 5000 compute 1115306
+P2 +4.109 | the signers are shown after 0.7 seconds
+P1 +4.539 | sent 381a956355d38accfbb3a382a5a8155f616d30afb135465c9e52599766736cfd (1620 bytes)
+P1 +4.559 | sent f763b8b314c74c50c4c55f5fbb0c22935b063dabddc2e459b3d4308bacd4d03a (1310 bytes)
+P1 +5.200 | finalized in slot 731934 fee 5000 compute 1115301
+P1 +5.213 | finalized in slot 731934 fee 5000 compute 2662
+P1 +5.214 | the signers are shown after 1.9 seconds
+P1 +5.923 | sent 9fd9b0c3266bad617e7fe1a614e085d283b883114a2a52541612d5e009d37340 (6252 bytes)
+P2 +6.320 | exit 0
+P1 +6.574 | finalized in slot 731941 fee 5000 compute 707523
+P1 +6.590 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mayo2 --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:24:42Z
+P2 +1.137 | waiting for the other person on port 7000
+P2 +3.258 | the other person is connected
+P2 +3.692 | sent 94326501ce1f718c1e024ad5458e28969d1c8055d09b94d65686136090310571 (3225 bytes)
+P2 +4.340 | finalized in slot 731964 fee 5000 compute 965315
+P2 +4.532 | sent c6817e2ef75ec1e1f7db446626a8303ca670245d69f2a6ec2c31da2b0be1a2e8 (297 bytes)
+P2 +4.533 | sent a091da76f8a8614f838f2879771bb2226805fbd47473f7c03e294e105ad695b9 (297 bytes)
+P2 +4.540 | sent a26b6b0464dbb9110ed9df76b27625c6e9f901aabab6967a3ffa29f46df42e0f (297 bytes)
+P2 +4.541 | sent 30c7539ac945a5e5c024927d680b6a7993fb0006cf7e32fe8b5cdd50d415d1ec (297 bytes)
+P2 +4.565 | sent 622868f349c47df27a1164e71cce74889257eac92bf3337b4981dc78bcf5da18 (297 bytes)
+P2 +4.638 | finalized in slot 731968 fee 5000 compute 1176938
+P2 +4.648 | finalized in slot 731968 fee 5000 compute 1206464
+P2 +5.177 | finalized in slot 731968 fee 5000 compute 1201253
+P2 +5.185 | finalized in slot 731968 fee 5000 compute 1213362
+P2 +5.216 | finalized in slot 731969 fee 5000 compute 1086091
+P2 +5.217 | the signers are shown after 1.8 seconds
+P1 +5.849 | sent 6fb038804b8f9937602ab98d92fa8f4a66182b06ecc414e60a602b705e1abefb (1310 bytes)
+P1 +6.163 | sent 2a150fcbf406cc3df88881cf325e15acab4c68ac30e8289d324ad6ee4e652650 (1310 bytes)
+P1 +6.483 | finalized in slot 731975 fee 5000 compute 2662
+P1 +6.794 | finalized in slot 731977 fee 5000 compute 2662
+P1 +6.795 | the signers are shown after 3.4 seconds
+P1 +7.418 | sent b1506232112e77eef1b6774c9c301d6a365a8dfda7e57b509dd04396ce1d3c9f (2317 bytes)
+P2 +7.995 | exit 0
+P1 +8.053 | finalized in slot 731983 fee 5000 compute 776991
+P1 +8.069 | exit 0
+== vt tunnel manual 1000000 --people 2 --person1 xmss --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 xmss --as 2 --listen 7000 --to <payer 1> 2026-12-25T06:24:50Z
+P2 +1.357 | waiting for the other person on port 7000
+P2 +3.729 | the other person is connected
+P2 +4.188 | sent 7d7685b3a2305477163468d26fbb12e3fba193042e014dba4a8470c3b5dabc27 (331 bytes)
+P2 +4.815 | finalized in slot 732008 fee 5000 compute 2168
+P2 +4.815 | the signers are shown after 0.9 seconds
+P1 +5.130 | sent a8a10ac9bc8c4789dd8b7e3ca1269ebfe9d268377c8621be8f4279d732db3e0c (331 bytes)
+P1 +5.168 | sent 336f1ee731ad2d85b884d4be5878a31a9f55fbde64518fd80e9520e06bb56470 (3225 bytes)
+P1 +5.795 | finalized in slot 732013 fee 5000 compute 2168
+P1 +5.816 | finalized in slot 732013 fee 5000 compute 965315
+P1 +5.907 | sent c7fd99a08349469214a10cd437e044fca84a5ad68fe29e61ab55d0f5cc8325f8 (297 bytes)
+P1 +5.914 | sent b5e83050ea3dfc69ca547c7f2de9d563850825f42e85a8f0efda61d0168cde0f (297 bytes)
+P1 +5.922 | sent d04a94b5e2b86c76ac0da112e51461ee6dc57c0c52f4258f8a5c4c323112c886 (297 bytes)
+P1 +5.946 | sent c998c5724be31557192ebce5be0d32102f93b7562e0349c810a5adcb36a1152e (297 bytes)
+P1 +5.955 | sent 844ef84533b86ef04d62035778b2ca8d44e43084bb181e15a2eb37647b03e898 (297 bytes)
+P1 +6.547 | finalized in slot 732017 fee 5000 compute 1201253
+P1 +6.554 | finalized in slot 732017 fee 5000 compute 1206464
+P1 +6.571 | finalized in slot 732017 fee 5000 compute 1176938
+P1 +6.579 | finalized in slot 732017 fee 5000 compute 1213362
+P1 +6.615 | finalized in slot 732017 fee 5000 compute 1086091
+P1 +6.616 | the signers are shown after 2.8 seconds
+P1 +7.487 | sent 8869ab32ecb54d5b9e7dd9c42905cd3f2eaa365a3c6a617511c6a5a802aed91c (3109 bytes)
+P1 +7.588 | finalized in slot 732024 fee 5000 compute 510094
+P1 +7.605 | exit 0
+P2 +7.883 | exit 0

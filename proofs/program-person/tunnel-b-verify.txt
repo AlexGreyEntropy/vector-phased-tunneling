@@ -1,0 +1,13 @@
+start 2026-12-25T17:16:41Z
+transactions 42, failing any check 0, commands that sent nothing 4, own moves 0, words of the program read back 11
+landed: {"moment": 4, "manual": 7, "recover": 0}; lamports paid out by the tunnel 15500000; keys shown by verifier: {"falcon512": 1, "mayo2": 12, "mldsa44": 2, "program": 11, "xmss": 2}
+the tunnel's transactions: 976 to 3157 bytes, 51488 to 443857 compute units
+refused: moment 2000001: the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 l
+tunnel 8CAs5HVEvvXnSqhsgfmaKQPXTwtjaTY2tjF9TzpaYUqn: owner is Vector True, stored after 35137989 (last landed round 35137989), key 4 unchanged True, 26098320 lamports
+the program person's stored chain end is 988 steps from the seed worked out from the demo's address (1000 at the start)
+program account 0 EQxPfUoc54QmtYHzP4qU3ixjB93YtPNbCCcritgXTJ4m: owner is Vector True, verifier is the program key True, holds its key, the demo's address and the byte, 1900080 lamports
+program account 1 2JB1Bw3bKAt696gMtnwNfd6FFejFuiKZBy7AR3sJnZAh: owner is Vector True, verifier is the program key True, holds its key, the demo's address and the byte, 1901080 lamports
+program account 2 GFhRMPWm26QBit8L1y2N5ZexzRQHVxSy4eRA3BHsy3bH: owner is Vector True, verifier is the program key True, holds its key, the demo's address and the byte, 1900080 lamports
+program account 3 5xbC2copSQzYXRVGmU1hHWuzvQJbGm1EaaVgJGaFy2a8: owner is Vector True, verifier is the program key True, holds its key, the demo's address and the byte, 1900080 lamports
+what the ledger holds: 0 wrong
+exit 0 end 2026-12-25T17:16:48Z

@@ -1,0 +1,20 @@
+start 2026-12-25T17:16:27Z
+transactions 86, failing any check 0, commands that sent nothing 4, own moves 15, words of the program read back 8
+landed: {"moment": 6, "manual": 2, "recover": 0}; lamports paid out by the tunnel 10000000; keys shown by verifier: {"falcon512": 3, "mayo2": 36, "mldsa44": 8, "program": 5, "xmss": 8}
+the tunnel's transactions: 1445 to 3942 bytes, 313117 to 706194 compute units
+refused: moment 2000001: the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 l
+refused: manual 2000001: the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 l
+refused: recover : the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 l
+refused: manual 1500000: the transaction did not land: An account's data contents was invalid
+refused: manual 1500000: the transaction did not land: An account's data contents was invalid
+refused: manual 1500000: the transaction did not land: An account's data contents was invalid
+refused: manual 1500000: the transaction did not land: An account's data contents was invalid
+refused: manual 1500000: the transaction did not land: An account's data contents was invalid
+tunnel B5w2Hoir7TZEM4VjV7gAvtCgLtfJgz13EPhggFaxwadU: owner is Vector True, stored after 35137929 (last landed round 35137929), key 4 unchanged True, 35989200 lamports
+the program person's stored chain end is 982 steps from the seed worked out from the demo's address (1000 at the start)
+program account 0 EQxPfUoc54QmtYHzP4qU3ixjB93YtPNbCCcritgXTJ4m: owner is Vector True, verifier is the program key True, holds its key, the demo's address and the byte, 1900080 lamports
+program account 1 2JB1Bw3bKAt696gMtnwNfd6FFejFuiKZBy7AR3sJnZAh: owner is Vector True, verifier is the program key True, holds its key, the demo's address and the byte, 1901080 lamports
+program account 2 GFhRMPWm26QBit8L1y2N5ZexzRQHVxSy4eRA3BHsy3bH: owner is Vector True, verifier is the program key True, holds its key, the demo's address and the byte, 1900080 lamports
+program account 3 5xbC2copSQzYXRVGmU1hHWuzvQJbGm1EaaVgJGaFy2a8: owner is Vector True, verifier is the program key True, holds its key, the demo's address and the byte, 1900080 lamports
+what the ledger holds: 0 wrong
+exit 0 end 2026-12-25T17:16:41Z

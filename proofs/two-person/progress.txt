@@ -1,0 +1,5 @@
+2026-12-29T19:00:35Z phase two starts
+2026-12-29T19:00:35Z payer 2 holds 44540309280 lamports before: two processes (start 44540309280, spent so far 0 of the approved 14541121600)
+2026-12-29T19:01:06Z two-person1 exit 0 (is not encrypted; is not encrypted; is not encrypted; is not encrypted; is not encrypted; is not encrypted; round 35255830 opens for person 2; step 2 of 3 landed in slot 2789342, 0 slots after its window opened; step 3 of 3 landed in slot 2789370, 0 slots after its window opened; from the first round to finalized: 10.5 seconds)
+2026-12-29T19:01:06Z two-person2 exit 0 (is not encrypted; is not encrypted; is not encrypted; is not encrypted; round 35255830 opens for person 2; step 1 of 3 landed; step 2 of 3 landed; step 3 of 3 landed)
+2026-12-29T19:01:06Z phase two done

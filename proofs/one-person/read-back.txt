@@ -1,0 +1,13 @@
+== every transaction that a sent or landed line names in create.txt, fund.txt and moment.txt, asked from Edgenet by its id at finalized, 2026-12-29T14:55:17Z
+a7285a2b89b8ec59823393e774630c2953b83da23d9233a89a9f3145862f309f slot 2711397 version 2 no error fee 5000 compute 10020, paid by payer 2: True, signatures 1, instructions ['Vector'], payer 2 change -3916520
+2ebe3dba8ae792300a8f040e2a63d732b59e76f638f8cd89368e89894366598d slot 2711402 version 2 no error fee 5000 compute 150, paid by payer 2: True, signatures 1, instructions ['System program'], payer 2 change -1005000
+36f04d54aaa9b1102493ce53db630b492b3d7e5c844e209a0f5bc98e9d94f7d9 slot 2711588 version 2 no error fee 5000 compute 973587, paid by payer 2: True, signatures 1, instructions ['Vector', 'Vector'], payer 2 change -143213960
+31281dbd77a35436f6c0656ee3566fcec1ad71daf5499e23aeb74b7152f30628 slot 2711590 version 2 no error fee 5000 compute 1203864, paid by payer 2: True, signatures 1, instructions ['Vector', 'Vector'], payer 2 change -142545800
+ac0be2fe25061ae893a307f35605f5d4e73d7fa57140fbbbf5e571366f3e67d0 slot 2711590 version 2 no error fee 5000 compute 1209239, paid by payer 2: True, signatures 1, instructions ['Vector', 'Vector'], payer 2 change -142545800
+06ebea75df2cc1741f9b05eb46202715bc1b96197b419e37b84ddd7880a98d2f slot 2711590 version 2 no error fee 5000 compute 1216301, paid by payer 2: True, signatures 1, instructions ['Vector', 'Vector'], payer 2 change -142545800
+138d60facec730f2544b29857b78ebe6c257378570d4bcfcc19244b7c3745a28 slot 2711590 version 2 no error fee 5000 compute 1089356, paid by payer 2: True, signatures 1, instructions ['Vector', 'Vector'], payer 2 change -141877640
+cdbc401f6dea31b0d4844b4b6c8c60e6796950f11a8b1b401795ac3255e823a7 slot 2711590 version 2 no error fee 5000 compute 1180041, paid by payer 2: True, signatures 1, instructions ['Vector', 'Vector'], payer 2 change -142545800
+79579f4f7a6486e1281f889c42156e0289b8813308120e8f4460a4d52e740628 slot 2711596 version 2 no error fee 5000 compute 698588, paid by payer 2: True, signatures 1, instructions ['MAYO-2 verifier', 'Tunnel verifier of the moments in three steps', 'Vector', 'Vector'], payer 2 change -5000
+e1459926bab4cf7107d5c0c467b9a70d2a9615cc92729e865786561259abd715 slot 2711613 version 2 no error fee 5000 compute 269704, paid by payer 2: True, signatures 1, instructions ['Tunnel verifier of the moments in three steps', 'Vector', 'Vector'], payer 2 change 995000
+transactions 10, failing any check 0
+payer 2: 45399515600 lamports at the start, 44540309280 at the end, 859206320 less; the changes of the transactions add up to -859206320

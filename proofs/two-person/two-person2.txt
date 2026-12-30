@@ -1,0 +1,32 @@
+== vt tunnel moment 1000000 --people 2 --as 2 --to <payer 2> 2026-12-29T19:00:35Z
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+round 35255824 does not open the tunnel
+round 35255825 does not open the tunnel
+round 35255826 does not open the tunnel
+round 35255827 does not open the tunnel
+round 35255828 does not open the tunnel
+round 35255829 does not open the tunnel
+round 35255830 opens for person 2
+person 2 draws account 2 (mayo2)
+sent 7fcf5b7e98d449ac6e532a3a27f7f7d8cc95ef663ca482d009ceb3e95f6225c5 (3225 bytes)
+finalized in slot 2789319 fee 5000 compute 965315
+sent e41f98ac9c4e24582d4f61dba05f60648a320dc22e383f6627af53e74a12f57c (297 bytes)
+sent 95265215599f6e369b4bfd32d08fdd1e1b888db5729b1653a9319d216714c0a6 (297 bytes)
+sent 642d18389ec25d93379385ad31eba4922a9c87ceab5166b69ce99e048c816cb8 (297 bytes)
+sent e75a909f40b371dd3973c62794412b85e3f9877a6658bd0e561cbe72fd710896 (297 bytes)
+sent 969df1e9dc6ab7c9a554523ea4f2a3b6d0890901fa66ac2237400a1edc866290 (297 bytes)
+finalized in slot 2789321 fee 5000 compute 1201253
+finalized in slot 2789321 fee 5000 compute 1213362
+finalized in slot 2789321 fee 5000 compute 1176938
+finalized in slot 2789321 fee 5000 compute 1206464
+finalized in slot 2789321 fee 5000 compute 1086091
+the signers are shown after 1.2 seconds
+sent 8b8647ebdedba1f30946c6043ddbafc8151b9645ac7e6aa0053088635d135731 (1238 bytes)
+finalized in slot 2789326 fee 5000 compute 694289
+step 1 of 3 landed
+step 2 of 3 landed
+step 3 of 3 landed
+exit 0 2026-12-29T19:01:06Z

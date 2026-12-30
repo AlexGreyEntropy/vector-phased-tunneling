@@ -1,0 +1,397 @@
+2026-12-25T05:47:28Z PHASE setup begins
+2026-12-25T05:47:28Z payer 2 holds 8.5757258 SOL
+2026-12-25T05:47:28Z payer 1 holds 7.49831416 SOL
+2026-12-25T05:47:30Z machine 1: container vt-m1, address 172.17.0.2, folders: <keys>/m-person1-2026-12-24 -> /keys/p1; <keys>/m-key4-2026-12-24 -> /keys/k4; <keys>/m-recovery-2026-12-24 -> /keys/rec; <payer 1 folder> -> /keys/payer; <run>/bin -> /opt/vt;
+2026-12-25T05:47:31Z machine 2: container vt-m2, address 172.17.0.3, folders: <keys>/m-person2-2026-12-24 -> /keys/p2; <keys>/m-payer2-2026-12-24 -> /keys/payer; <run>/bin -> /opt/vt;
+2026-12-25T05:47:31Z vt binary sha256 e1a4ab58d65c298979fa8799bd694fe0601d4ecccb35a3f1b17d9cc20c1b170d
+2026-12-25T05:47:31Z PHASE setup ends
+2026-12-25T05:47:31Z PHASE rekey begins
+2026-12-25T05:47:31Z before: tunnel2.join is 160 bytes on person 1's machine, a link key file exists on machine 1: False, on machine 2: False
+2026-12-25T05:47:31Z create --with the 160-byte join file of 2026-12-24: exit 1, said 'invalid data': True
+2026-12-25T05:47:33Z a two-machine command without a link key: exit 1, last line: error: No such file or directory (os error 2)
+2026-12-25T05:47:33Z the join file on person 2's machine: mode 0o644 before, as the vt of 2026-12-24 wrote it, and 0o600 after join wrote it again with the link key
+2026-12-25T05:47:33Z tunnel2.join (192 bytes) given to person 1; its first 160 bytes are the join file of 2026-12-24: True
+2026-12-25T05:47:34Z both machines hold the same link key of 32 bytes: True, file modes ['0o600', '0o600']; the tunnel's identity file is unchanged: True
+2026-12-25T05:47:34Z join run once more writes the same join file: True, mode 0o600
+2026-12-25T05:47:35Z tunnel funded with 300000000 lamports more
+2026-12-25T05:47:35Z PHASE rekey ends
+2026-12-25T05:47:35Z PHASE delay:0 begins
+2026-12-25T05:47:40Z delay 0 ms each way set. A connect from machine 1 to machine 2 took (microseconds): 2213 2374 1989 2238 2577. A connect to Edgenet took: 58993 54064 58132. tc on machine 1: qdisc noqueue 0: root refcnt 2  |  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0)  |  backlog 0b 0p requeues 0
+2026-12-25T05:47:40Z PHASE delay:0 ends
+2026-12-25T05:47:40Z PHASE manual:d0 begins
+2026-12-25T05:47:46Z manual-d0 mldsa44+mayo2 landed, 1 of 16 pairs
+2026-12-25T05:47:52Z manual-d0 mldsa44+xmss landed, 2 of 16 pairs
+2026-12-25T05:48:01Z manual-d0 mayo2+mayo2 landed, 3 of 16 pairs
+2026-12-25T05:48:08Z manual-d0 mldsa44+mldsa44 landed, 4 of 16 pairs
+2026-12-25T05:48:12Z manual-d0 falcon512+mldsa44 landed, 5 of 16 pairs
+2026-12-25T05:48:20Z manual-d0 falcon512+mayo2 landed, 6 of 16 pairs
+2026-12-25T05:48:26Z manual-d0 falcon512+xmss landed, 7 of 16 pairs
+2026-12-25T05:48:34Z manual-d0 mayo2+xmss landed, 8 of 16 pairs
+2026-12-25T05:48:41Z manual-d0 xmss+mldsa44 landed, 9 of 16 pairs
+2026-12-25T05:48:47Z manual-d0 xmss+mayo2 landed, 10 of 16 pairs
+2026-12-25T05:48:54Z manual-d0 mayo2+mldsa44 landed, 11 of 16 pairs
+2026-12-25T05:49:01Z manual-d0 xmss+xmss landed, 12 of 16 pairs
+2026-12-25T05:49:07Z manual-d0 falcon512+mldsa44 landed, 12 of 16 pairs
+2026-12-25T05:49:12Z manual-d0 mayo2+xmss landed, 12 of 16 pairs
+2026-12-25T05:49:20Z manual-d0 mldsa44+mayo2 landed, 12 of 16 pairs
+2026-12-25T05:49:27Z manual-d0 mldsa44+mldsa44 landed, 12 of 16 pairs
+2026-12-25T05:49:33Z manual-d0 xmss+xmss landed, 12 of 16 pairs
+2026-12-25T05:49:39Z manual-d0 xmss+mldsa44 landed, 12 of 16 pairs
+2026-12-25T05:49:45Z manual-d0 mayo2+xmss landed, 12 of 16 pairs
+2026-12-25T05:49:51Z manual-d0 xmss+mldsa44 landed, 12 of 16 pairs
+2026-12-25T05:49:59Z manual-d0 falcon512+mayo2 landed, 12 of 16 pairs
+2026-12-25T05:50:06Z manual-d0 mldsa44+xmss landed, 12 of 16 pairs
+2026-12-25T05:50:12Z manual-d0 xmss+mldsa44 landed, 12 of 16 pairs
+2026-12-25T05:50:17Z manual-d0 mayo2+mldsa44 landed, 12 of 16 pairs
+2026-12-25T05:50:23Z manual-d0 mldsa44+falcon512 landed, 13 of 16 pairs
+2026-12-25T05:50:29Z manual-d0 falcon512+mldsa44 landed, 13 of 16 pairs
+2026-12-25T05:50:36Z manual-d0 xmss+mayo2 landed, 13 of 16 pairs
+2026-12-25T05:50:43Z manual-d0 falcon512+mldsa44 landed, 13 of 16 pairs
+2026-12-25T05:50:49Z manual-d0 xmss+mayo2 landed, 13 of 16 pairs
+2026-12-25T05:50:56Z manual-d0 xmss+xmss landed, 13 of 16 pairs
+2026-12-25T05:51:03Z manual-d0 mayo2+xmss landed, 13 of 16 pairs
+2026-12-25T05:51:10Z manual-d0 mayo2+xmss landed, 13 of 16 pairs
+2026-12-25T05:51:15Z manual-d0 xmss+xmss landed, 13 of 16 pairs
+2026-12-25T05:51:21Z manual-d0 falcon512+falcon512 landed, 14 of 16 pairs
+2026-12-25T05:51:27Z manual-d0 mayo2+falcon512 landed, 15 of 16 pairs
+2026-12-25T05:51:34Z manual-d0 xmss+falcon512 landed, 16 of 16 pairs
+2026-12-25T05:51:34Z manual-d0: 16 of 16 pairs landed in 36 runs
+2026-12-25T05:51:34Z PHASE manual:d0 ends
+2026-12-25T05:51:34Z PHASE moment:d0 begins
+2026-12-25T05:51:50Z moment-d0 run 1 mayo2+mayo2 landed, round to finalized 4.2 s on machine 1, 1 of 16 pairs
+2026-12-25T05:52:15Z moment-d0 run 2 xmss+mldsa44 landed, round to finalized 2.9 s on machine 1, 2 of 16 pairs
+2026-12-25T05:52:49Z moment-d0 run 3 mldsa44+mldsa44 landed, round to finalized 3.2 s on machine 1, 3 of 16 pairs
+2026-12-25T05:53:09Z moment-d0 run 4 falcon512+mayo2 landed, round to finalized 4.0 s on machine 1, 4 of 16 pairs
+2026-12-25T05:53:39Z moment-d0 run 5 mayo2+mldsa44 landed, round to finalized 3.8 s on machine 1, 5 of 16 pairs
+2026-12-25T05:54:32Z moment-d0 run 6 mldsa44+xmss landed, round to finalized 3.1 s on machine 1, 6 of 16 pairs
+2026-12-25T05:54:41Z moment-d0 run 7 xmss+xmss landed, round to finalized 2.3 s on machine 1, 7 of 16 pairs
+2026-12-25T05:54:52Z moment-d0 run 8 mldsa44+xmss landed, round to finalized 2.6 s on machine 1, 7 of 16 pairs
+2026-12-25T05:55:01Z moment-d0 run 9 xmss+falcon512 landed, round to finalized 2.5 s on machine 1, 8 of 16 pairs
+2026-12-25T05:55:52Z moment-d0 run 10 mldsa44+falcon512 landed, round to finalized 3.2 s on machine 1, 9 of 16 pairs
+2026-12-25T05:56:12Z moment-d0 run 11 mayo2+mldsa44 landed, round to finalized 3.7 s on machine 1, 9 of 16 pairs
+2026-12-25T05:56:23Z moment-d0 run 12 falcon512+mayo2 landed, round to finalized 4.0 s on machine 1, 9 of 16 pairs
+2026-12-25T05:56:52Z moment-d0 run 13 falcon512+falcon512 landed, round to finalized 2.9 s on machine 1, 10 of 16 pairs
+2026-12-25T05:57:06Z moment-d0 run 14 falcon512+mayo2 landed, round to finalized 4.1 s on machine 1, 10 of 16 pairs
+2026-12-25T05:57:49Z moment-d0 run 15 xmss+mayo2 landed, round to finalized 4.0 s on machine 1, 11 of 16 pairs
+2026-12-25T05:58:05Z moment-d0 run 16 mayo2+mldsa44 landed, round to finalized 3.0 s on machine 1, 11 of 16 pairs
+2026-12-25T05:58:11Z moment-d0 run 17 falcon512+xmss landed, round to finalized 2.8 s on machine 1, 12 of 16 pairs
+2026-12-25T06:00:34Z moment-d0 run 18 mldsa44+mldsa44 landed, round to finalized 3.2 s on machine 1, 12 of 16 pairs
+2026-12-25T06:01:29Z moment-d0 run 19 xmss+mldsa44 landed, round to finalized 3.2 s on machine 1, 12 of 16 pairs
+2026-12-25T06:01:55Z moment-d0 run 20 xmss+xmss landed, round to finalized 3.1 s on machine 1, 12 of 16 pairs
+2026-12-25T06:02:05Z moment-d0 run 21 xmss+xmss landed, round to finalized 3.0 s on machine 1, 12 of 16 pairs
+2026-12-25T06:02:31Z moment-d0 run 22 falcon512+mldsa44 landed, round to finalized 2.9 s on machine 1, 13 of 16 pairs
+2026-12-25T06:02:42Z moment-d0 run 23 mayo2+mldsa44 landed, round to finalized 3.5 s on machine 1, 13 of 16 pairs
+2026-12-25T06:03:36Z moment-d0 run 24 mayo2+mayo2 landed, round to finalized 4.4 s on machine 1, 13 of 16 pairs
+2026-12-25T06:04:34Z moment-d0 run 25 xmss+falcon512 landed, round to finalized 3.1 s on machine 1, 13 of 16 pairs
+2026-12-25T06:04:42Z moment-d0 run 26 falcon512+mayo2 landed, round to finalized 4.3 s on machine 1, 13 of 16 pairs
+2026-12-25T06:05:53Z moment-d0 run 27 mldsa44+xmss landed, round to finalized 3.1 s on machine 1, 13 of 16 pairs
+2026-12-25T06:05:58Z moment-d0 run 28 falcon512+falcon512 landed, round to finalized 2.9 s on machine 1, 13 of 16 pairs
+2026-12-25T06:06:39Z moment-d0 run 29 mayo2+falcon512 landed, round to finalized 4.1 s on machine 1, 14 of 16 pairs
+2026-12-25T06:06:45Z moment-d0 run 30 mldsa44+xmss landed, round to finalized 3.2 s on machine 1, 14 of 16 pairs
+2026-12-25T06:06:56Z moment-d0 run 31 xmss+mayo2 landed, round to finalized 4.1 s on machine 1, 14 of 16 pairs
+2026-12-25T06:07:17Z moment-d0 run 32 xmss+xmss landed, round to finalized 3.0 s on machine 1, 14 of 16 pairs
+2026-12-25T06:07:58Z moment-d0 run 33 mldsa44+falcon512 landed, round to finalized 2.7 s on machine 1, 14 of 16 pairs
+2026-12-25T06:08:50Z moment-d0 run 34 xmss+xmss landed, round to finalized 3.2 s on machine 1, 14 of 16 pairs
+2026-12-25T06:09:01Z moment-d0 run 35 xmss+xmss landed, round to finalized 3.1 s on machine 1, 14 of 16 pairs
+2026-12-25T06:09:31Z moment-d0 run 36 falcon512+mldsa44 landed, round to finalized 2.9 s on machine 1, 14 of 16 pairs
+2026-12-25T06:11:20Z moment-d0 run 37 mldsa44+falcon512 landed, round to finalized 3.2 s on machine 1, 14 of 16 pairs
+2026-12-25T06:11:42Z moment-d0 run 38 mayo2+mldsa44 landed, round to finalized 4.4 s on machine 1, 14 of 16 pairs
+2026-12-25T06:11:51Z moment-d0 run 39 falcon512+mayo2 landed, round to finalized 4.1 s on machine 1, 14 of 16 pairs
+2026-12-25T06:14:18Z moment-d0 run 40 xmss+mayo2 landed, round to finalized 4.2 s on machine 1, 14 of 16 pairs
+2026-12-25T06:15:47Z moment-d0 run 41 falcon512+mayo2 landed, round to finalized 4.1 s on machine 1, 14 of 16 pairs
+2026-12-25T06:16:54Z moment-d0 run 42 xmss+mayo2 landed, round to finalized 3.9 s on machine 1, 14 of 16 pairs
+2026-12-25T06:17:34Z moment-d0 run 43 mldsa44+mldsa44 landed, round to finalized 3.1 s on machine 1, 14 of 16 pairs
+2026-12-25T06:17:54Z moment-d0 run 44 mldsa44+mayo2 landed, round to finalized 3.9 s on machine 1, 15 of 16 pairs
+2026-12-25T06:19:14Z moment-d0 run 45 mldsa44+mldsa44 landed, round to finalized 3.3 s on machine 1, 15 of 16 pairs
+2026-12-25T06:19:57Z moment-d0 run 46 mldsa44+mayo2 landed, round to finalized 3.9 s on machine 1, 15 of 16 pairs
+2026-12-25T06:20:27Z moment-d0 run 47 mayo2+mldsa44 landed, round to finalized 3.7 s on machine 1, 15 of 16 pairs
+2026-12-25T06:20:40Z moment-d0 run 48 xmss+falcon512 landed, round to finalized 3.0 s on machine 1, 15 of 16 pairs
+2026-12-25T06:21:41Z moment-d0 run 49 mayo2+xmss landed, round to finalized 4.1 s on machine 1, 16 of 16 pairs
+2026-12-25T06:21:41Z moment-d0: 16 of 16 pairs in 49 runs, 0 did not land: {"falcon512+falcon512": 2, "falcon512+mayo2": 6, "falcon512+mldsa44": 2, "falcon512+xmss": 1, "mayo2+falcon512": 1, "mayo2+mayo2": 2, "mayo2+mldsa44": 6, "mayo2+xmss": 1, "mldsa44+falcon512": 3, "mldsa44+mayo2": 2, "mldsa44+mldsa44": 4, "mldsa44+xmss": 4, "xmss+falcon512": 3, "xmss+mayo2": 4, "xmss+mldsa44": 2, "xmss+xmss": 6}
+2026-12-25T06:21:41Z PHASE moment:d0 ends
+2026-12-25T06:21:41Z PHASE recover:d0w begins
+2026-12-25T06:21:45Z recover-d0w: person 2's side was started with another address: exits 1 1; it printed the new key 4 person 1 asked for and 'not confirmed, nothing was sent': True; it sent nothing: True; person 1's side moved its own accounts: 0
+2026-12-25T06:21:54Z recover-d0w: xmss+mayo2 exits 0 0, both sides say key 4 is now BRzk92kxtSxzEmeJtYJSApc7H9ibnSG3qQJ1YfgFjgcg: True
+2026-12-25T06:21:54Z PHASE recover:d0w ends
+2026-12-25T06:21:54Z PHASE delay:100 begins
+2026-12-25T06:22:02Z delay 100 ms each way set. A connect from machine 1 to machine 2 took (microseconds): 207615 205310 205323 205822 205742. A connect to Edgenet took: 54380 53894 50943. tc on machine 1: qdisc prio 1: root refcnt 9 bands 4 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 |  Sent 2826 bytes 39 pkt (dropped 0, overlimits 0 requeues 0)  |  backlog 0b 0p requeues 0 | qdisc netem 40: parent 1:4 limit 1000 delay 100ms |  Sent 1360 bytes 20 pkt (dropped 0, overlimits 0 requeues 0)  |  backlog 0b 0p requeues 0
+2026-12-25T06:22:02Z PHASE delay:100 ends
+2026-12-25T06:22:02Z PHASE manual:d100 begins
+2026-12-25T06:22:07Z manual-d100 mayo2+falcon512 landed, 1 of 16 pairs
+2026-12-25T06:22:15Z manual-d100 mldsa44+mldsa44 landed, 2 of 16 pairs
+2026-12-25T06:22:21Z manual-d100 falcon512+falcon512 landed, 3 of 16 pairs
+2026-12-25T06:22:29Z manual-d100 falcon512+mayo2 landed, 4 of 16 pairs
+2026-12-25T06:22:38Z manual-d100 mayo2+mldsa44 landed, 5 of 16 pairs
+2026-12-25T06:22:44Z manual-d100 xmss+falcon512 landed, 6 of 16 pairs
+2026-12-25T06:22:51Z manual-d100 falcon512+xmss landed, 7 of 16 pairs
+2026-12-25T06:23:01Z manual-d100 xmss+mayo2 landed, 8 of 16 pairs
+2026-12-25T06:23:08Z manual-d100 xmss+falcon512 landed, 8 of 16 pairs
+2026-12-25T06:23:13Z manual-d100 mldsa44+falcon512 landed, 9 of 16 pairs
+2026-12-25T06:23:20Z manual-d100 falcon512+mldsa44 landed, 10 of 16 pairs
+2026-12-25T06:23:29Z manual-d100 mayo2+mayo2 landed, 11 of 16 pairs
+2026-12-25T06:23:36Z manual-d100 xmss+mldsa44 landed, 12 of 16 pairs
+2026-12-25T06:23:42Z manual-d100 mldsa44+mayo2 landed, 13 of 16 pairs
+2026-12-25T06:23:50Z manual-d100 mayo2+mldsa44 landed, 13 of 16 pairs
+2026-12-25T06:23:57Z manual-d100 xmss+mldsa44 landed, 13 of 16 pairs
+2026-12-25T06:24:03Z manual-d100 falcon512+falcon512 landed, 13 of 16 pairs
+2026-12-25T06:24:09Z manual-d100 xmss+falcon512 landed, 13 of 16 pairs
+2026-12-25T06:24:15Z manual-d100 mldsa44+xmss landed, 14 of 16 pairs
+2026-12-25T06:24:22Z manual-d100 mayo2+xmss landed, 15 of 16 pairs
+2026-12-25T06:24:30Z manual-d100 falcon512+mldsa44 landed, 15 of 16 pairs
+2026-12-25T06:24:37Z manual-d100 falcon512+mldsa44 landed, 15 of 16 pairs
+2026-12-25T06:24:42Z manual-d100 mldsa44+mldsa44 landed, 15 of 16 pairs
+2026-12-25T06:24:50Z manual-d100 falcon512+mayo2 landed, 15 of 16 pairs
+2026-12-25T06:24:58Z manual-d100 xmss+xmss landed, 16 of 16 pairs
+2026-12-25T06:24:58Z manual-d100: 16 of 16 pairs landed in 25 runs
+2026-12-25T06:24:58Z PHASE manual:d100 ends
+2026-12-25T06:24:58Z PHASE moment:d100 begins
+2026-12-25T06:27:07Z moment-d100 run 1 xmss+mayo2 landed, round to finalized 4.7 s on machine 1, 1 of 16 pairs
+2026-12-25T06:28:36Z moment-d100 run 2 xmss+falcon512 landed, round to finalized 3.5 s on machine 1, 2 of 16 pairs
+2026-12-25T06:28:43Z moment-d100 run 3 mldsa44+xmss landed, round to finalized 3.4 s on machine 1, 3 of 16 pairs
+2026-12-25T06:28:53Z moment-d100 run 4 mldsa44+mldsa44 landed, round to finalized 3.4 s on machine 1, 4 of 16 pairs
+2026-12-25T06:29:03Z moment-d100 run 5 mldsa44+falcon512 landed, round to finalized 3.3 s on machine 1, 5 of 16 pairs
+2026-12-25T06:29:15Z moment-d100 run 6 mayo2+xmss landed, round to finalized 4.9 s on machine 1, 6 of 16 pairs
+2026-12-25T06:29:23Z moment-d100 run 7 xmss+mldsa44 landed, round to finalized 3.4 s on machine 1, 7 of 16 pairs
+2026-12-25T06:30:36Z moment-d100 run 8 xmss+xmss landed, round to finalized 3.4 s on machine 1, 8 of 16 pairs
+2026-12-25T06:31:23Z moment-d100 run 9 falcon512+xmss landed, round to finalized 3.5 s on machine 1, 9 of 16 pairs
+2026-12-25T06:31:48Z moment-d100 run 10 mldsa44+mayo2 landed, round to finalized 4.3 s on machine 1, 10 of 16 pairs
+2026-12-25T06:31:54Z moment-d100 run 11 xmss+mldsa44 landed, round to finalized 3.4 s on machine 1, 10 of 16 pairs
+2026-12-25T06:32:02Z moment-d100 run 12 mldsa44+falcon512 landed, round to finalized 3.4 s on machine 1, 10 of 16 pairs
+2026-12-25T06:32:23Z moment-d100 run 13 mayo2+mayo2 landed, round to finalized 4.4 s on machine 1, 11 of 16 pairs
+2026-12-25T06:33:00Z moment-d100 run 14 mldsa44+mayo2 landed, round to finalized 4.6 s on machine 1, 11 of 16 pairs
+2026-12-25T06:34:39Z moment-d100 run 15 falcon512+mayo2 landed, round to finalized 4.5 s on machine 1, 12 of 16 pairs
+2026-12-25T06:35:39Z moment-d100 run 16 falcon512+falcon512 landed, round to finalized 3.4 s on machine 1, 13 of 16 pairs
+2026-12-25T06:36:16Z moment-d100 run 17 mayo2+mayo2 landed, round to finalized 4.5 s on machine 1, 13 of 16 pairs
+2026-12-25T06:38:05Z moment-d100 run 18 falcon512+falcon512 landed, round to finalized 3.4 s on machine 1, 13 of 16 pairs
+2026-12-25T06:38:48Z moment-d100 run 19 mldsa44+xmss landed, round to finalized 3.4 s on machine 1, 13 of 16 pairs
+2026-12-25T06:39:09Z moment-d100 run 20 mayo2+falcon512 landed, round to finalized 4.6 s on machine 1, 14 of 16 pairs
+2026-12-25T06:40:38Z moment-d100 run 21 mldsa44+mldsa44 landed, round to finalized 3.5 s on machine 1, 14 of 16 pairs
+2026-12-25T06:41:21Z moment-d100 run 22 xmss+mldsa44 landed, round to finalized 3.6 s on machine 1, 14 of 16 pairs
+2026-12-25T06:41:44Z moment-d100 run 23 mldsa44+falcon512 landed, round to finalized 3.2 s on machine 1, 14 of 16 pairs
+2026-12-25T06:42:41Z moment-d100 run 24 falcon512+falcon512 landed, round to finalized 3.3 s on machine 1, 14 of 16 pairs
+2026-12-25T06:42:54Z moment-d100 run 25 falcon512+xmss landed, round to finalized 2.7 s on machine 1, 14 of 16 pairs
+2026-12-25T06:43:45Z moment-d100 run 26 xmss+xmss landed, round to finalized 3.4 s on machine 1, 14 of 16 pairs
+2026-12-25T06:44:18Z moment-d100 run 27 mayo2+mayo2 landed, round to finalized 4.5 s on machine 1, 14 of 16 pairs
+2026-12-25T06:45:38Z moment-d100 run 28 mayo2+mayo2 landed, round to finalized 5.4 s on machine 1, 14 of 16 pairs
+2026-12-25T06:45:43Z moment-d100 run 29 falcon512+xmss landed, round to finalized 3.7 s on machine 1, 14 of 16 pairs
+2026-12-25T06:45:50Z moment-d100 run 30 xmss+falcon512 landed, round to finalized 2.8 s on machine 1, 14 of 16 pairs
+2026-12-25T06:48:34Z moment-d100 run 31 mayo2+falcon512 landed, round to finalized 4.6 s on machine 1, 14 of 16 pairs
+2026-12-25T06:49:45Z moment-d100 run 32 mayo2+mayo2 landed, round to finalized 5.1 s on machine 1, 14 of 16 pairs
+2026-12-25T06:52:03Z moment-d100 run 33 mldsa44+mayo2 landed, round to finalized 4.3 s on machine 1, 14 of 16 pairs
+2026-12-25T06:52:13Z moment-d100 run 34 falcon512+falcon512 landed, round to finalized 3.1 s on machine 1, 14 of 16 pairs
+2026-12-25T06:53:51Z moment-d100 run 35 mayo2+mayo2 landed, round to finalized 4.5 s on machine 1, 14 of 16 pairs
+2026-12-25T06:54:43Z moment-d100 run 36 falcon512+xmss landed, round to finalized 3.4 s on machine 1, 14 of 16 pairs
+2026-12-25T06:55:02Z moment-d100 run 37 falcon512+falcon512 landed, round to finalized 3.2 s on machine 1, 14 of 16 pairs
+2026-12-25T06:55:09Z moment-d100 run 38 xmss+xmss landed, round to finalized 2.7 s on machine 1, 14 of 16 pairs
+2026-12-25T06:56:09Z moment-d100 run 39 mayo2+falcon512 landed, round to finalized 4.1 s on machine 1, 14 of 16 pairs
+2026-12-25T06:59:06Z moment-d100 run 40 falcon512+mayo2 landed, round to finalized 4.6 s on machine 1, 14 of 16 pairs
+2026-12-25T06:59:17Z moment-d100 run 41 mayo2+mldsa44 landed, round to finalized 4.4 s on machine 1, 15 of 16 pairs
+2026-12-25T06:59:38Z moment-d100 run 42 falcon512+falcon512 landed, round to finalized 3.2 s on machine 1, 15 of 16 pairs
+2026-12-25T07:00:21Z moment-d100 run 43 mldsa44+mayo2 landed, round to finalized 4.9 s on machine 1, 15 of 16 pairs
+2026-12-25T07:01:02Z moment-d100 run 44 xmss+falcon512 landed, round to finalized 3.6 s on machine 1, 15 of 16 pairs
+2026-12-25T07:01:12Z moment-d100 run 45 xmss+falcon512 landed, round to finalized 3.3 s on machine 1, 15 of 16 pairs
+2026-12-25T07:01:29Z moment-d100 run 46 mldsa44+falcon512 landed, round to finalized 3.3 s on machine 1, 15 of 16 pairs
+2026-12-25T07:04:48Z moment-d100 run 47 mldsa44+falcon512 landed, round to finalized 3.5 s on machine 1, 15 of 16 pairs
+2026-12-25T07:04:52Z moment-d100 run 48 xmss+mldsa44 landed, round to finalized 2.7 s on machine 1, 15 of 16 pairs
+2026-12-25T07:05:36Z moment-d100 run 49 mayo2+mayo2 landed, round to finalized 4.6 s on machine 1, 15 of 16 pairs
+2026-12-25T07:06:18Z moment-d100 run 50 mldsa44+falcon512 landed, round to finalized 3.4 s on machine 1, 15 of 16 pairs
+2026-12-25T07:06:52Z moment-d100 run 51 mldsa44+mldsa44 landed, round to finalized 3.5 s on machine 1, 15 of 16 pairs
+2026-12-25T07:07:15Z moment-d100 run 52 xmss+mldsa44 landed, round to finalized 2.7 s on machine 1, 15 of 16 pairs
+2026-12-25T07:07:48Z moment-d100 run 53 falcon512+xmss landed, round to finalized 3.4 s on machine 1, 15 of 16 pairs
+2026-12-25T07:08:22Z moment-d100 run 54 mldsa44+mayo2 landed, round to finalized 4.2 s on machine 1, 15 of 16 pairs
+2026-12-25T07:08:52Z moment-d100 run 55 xmss+mayo2 landed, round to finalized 4.5 s on machine 1, 15 of 16 pairs
+2026-12-25T07:09:38Z moment-d100 run 56 mldsa44+falcon512 landed, round to finalized 2.9 s on machine 1, 15 of 16 pairs
+2026-12-25T07:09:53Z moment-d100 run 57 mayo2+xmss landed, round to finalized 3.9 s on machine 1, 15 of 16 pairs
+2026-12-25T07:10:23Z moment-d100 run 58 xmss+mayo2 landed, round to finalized 4.4 s on machine 1, 15 of 16 pairs
+2026-12-25T07:13:38Z moment-d100 run 59 xmss+falcon512 landed, round to finalized 3.5 s on machine 1, 15 of 16 pairs
+2026-12-25T07:14:33Z moment-d100 run 60 mldsa44+mayo2 landed, round to finalized 4.4 s on machine 1, 15 of 16 pairs
+2026-12-25T07:14:59Z moment-d100 run 61 mayo2+mayo2 landed, round to finalized 4.3 s on machine 1, 15 of 16 pairs
+2026-12-25T07:17:35Z moment-d100 run 62 falcon512+falcon512 landed, round to finalized 3.4 s on machine 1, 15 of 16 pairs
+2026-12-25T07:19:35Z moment-d100 run 63 falcon512+falcon512 landed, round to finalized 3.4 s on machine 1, 15 of 16 pairs
+2026-12-25T07:21:08Z moment-d100 run 64 xmss+mldsa44 landed, round to finalized 3.4 s on machine 1, 15 of 16 pairs
+2026-12-25T07:21:28Z moment-d100 run 65 xmss+mayo2 landed, round to finalized 4.4 s on machine 1, 15 of 16 pairs
+2026-12-25T07:21:54Z moment-d100 run 66 mldsa44+falcon512 landed, round to finalized 3.4 s on machine 1, 15 of 16 pairs
+2026-12-25T07:22:04Z moment-d100 run 67 falcon512+falcon512 landed, round to finalized 3.2 s on machine 1, 15 of 16 pairs
+2026-12-25T07:22:25Z moment-d100 run 68 xmss+mayo2 landed, round to finalized 4.4 s on machine 1, 15 of 16 pairs
+2026-12-25T07:25:48Z moment-d100 run 69 xmss+mayo2 landed, round to finalized 4.6 s on machine 1, 15 of 16 pairs
+2026-12-25T07:26:10Z moment-d100 run 70 falcon512+xmss landed, round to finalized 2.9 s on machine 1, 15 of 16 pairs
+2026-12-25T07:26:17Z moment-d100 run 71 mldsa44+xmss landed, round to finalized 2.8 s on machine 1, 15 of 16 pairs
+2026-12-25T07:26:27Z moment-d100 run 72 mldsa44+mldsa44 landed, round to finalized 3.4 s on machine 1, 15 of 16 pairs
+2026-12-25T07:26:48Z moment-d100 run 73 mayo2+xmss landed, round to finalized 4.5 s on machine 1, 15 of 16 pairs
+2026-12-25T07:28:34Z moment-d100 run 74 xmss+mldsa44 landed, round to finalized 3.5 s on machine 1, 15 of 16 pairs
+2026-12-25T07:30:33Z moment-d100 run 75 xmss+falcon512 landed, round to finalized 3.5 s on machine 1, 15 of 16 pairs
+2026-12-25T07:30:51Z moment-d100 run 76 xmss+mayo2 landed, round to finalized 3.8 s on machine 1, 15 of 16 pairs
+2026-12-25T07:31:09Z moment-d100 run 77 falcon512+mayo2 landed, round to finalized 4.3 s on machine 1, 15 of 16 pairs
+2026-12-25T07:33:18Z moment-d100 run 78 mayo2+mldsa44 landed, round to finalized 4.3 s on machine 1, 15 of 16 pairs
+2026-12-25T07:33:38Z moment-d100 run 79 mayo2+xmss landed, round to finalized 4.5 s on machine 1, 15 of 16 pairs
+2026-12-25T07:37:04Z moment-d100 run 80 falcon512+mayo2 landed, round to finalized 4.0 s on machine 1, 15 of 16 pairs
+2026-12-25T07:37:35Z moment-d100 run 81 mayo2+falcon512 landed, round to finalized 4.5 s on machine 1, 15 of 16 pairs
+2026-12-25T07:38:02Z moment-d100 run 82 falcon512+falcon512 landed, round to finalized 3.2 s on machine 1, 15 of 16 pairs
+2026-12-25T07:38:18Z moment-d100 run 83 mayo2+mldsa44 landed, round to finalized 4.4 s on machine 1, 15 of 16 pairs
+2026-12-25T07:38:56Z moment-d100 run 84 xmss+xmss landed, round to finalized 3.5 s on machine 1, 15 of 16 pairs
+2026-12-25T07:39:25Z moment-d100 run 85 falcon512+mayo2 landed, round to finalized 4.5 s on machine 1, 15 of 16 pairs
+2026-12-25T07:40:14Z moment-d100 run 86 mldsa44+xmss landed, round to finalized 3.6 s on machine 1, 15 of 16 pairs
+2026-12-25T07:40:31Z moment-d100 run 87 mayo2+falcon512 landed, round to finalized 4.4 s on machine 1, 15 of 16 pairs
+2026-12-25T07:43:02Z moment-d100 run 88 xmss+falcon512 landed, round to finalized 3.4 s on machine 1, 15 of 16 pairs
+2026-12-25T07:43:37Z moment-d100 run 89 xmss+mldsa44 landed, round to finalized 3.5 s on machine 1, 15 of 16 pairs
+2026-12-25T07:44:45Z moment-d100 run 90 xmss+mayo2 landed, round to finalized 4.4 s on machine 1, 15 of 16 pairs
+2026-12-25T07:45:10Z moment-d100 run 91 falcon512+falcon512 landed, round to finalized 3.3 s on machine 1, 15 of 16 pairs
+2026-12-25T07:46:31Z moment-d100 run 92 falcon512+mayo2 landed, round to finalized 4.5 s on machine 1, 15 of 16 pairs
+2026-12-25T07:47:27Z moment-d100 run 93 mayo2+mayo2 landed, round to finalized 4.6 s on machine 1, 15 of 16 pairs
+2026-12-25T07:47:59Z moment-d100 run 94 falcon512+xmss landed, round to finalized 2.7 s on machine 1, 15 of 16 pairs
+2026-12-25T07:49:09Z moment-d100 run 95 falcon512+falcon512 landed, round to finalized 3.6 s on machine 1, 15 of 16 pairs
+2026-12-25T07:49:30Z moment-d100 run 96 mayo2+mldsa44 landed, round to finalized 4.3 s on machine 1, 15 of 16 pairs
+2026-12-25T07:50:54Z moment-d100 run 97 mayo2+xmss landed, round to finalized 4.9 s on machine 1, 15 of 16 pairs
+2026-12-25T07:53:30Z moment-d100 run 98 falcon512+mldsa44 landed, round to finalized 3.5 s on machine 1, 16 of 16 pairs
+2026-12-25T07:53:30Z moment-d100: 16 of 16 pairs in 98 runs, 0 did not land: {"falcon512+falcon512": 12, "falcon512+mayo2": 6, "falcon512+mldsa44": 1, "falcon512+xmss": 7, "mayo2+falcon512": 5, "mayo2+mayo2": 9, "mayo2+mldsa44": 4, "mayo2+xmss": 5, "mldsa44+falcon512": 8, "mldsa44+mayo2": 6, "mldsa44+mldsa44": 4, "mldsa44+xmss": 4, "xmss+falcon512": 7, "xmss+mayo2": 8, "xmss+mldsa44": 8, "xmss+xmss": 4}
+2026-12-25T07:53:30Z PHASE moment:d100 ends
+2026-12-25T07:53:30Z PHASE recover:d100 begins
+2026-12-25T07:53:36Z recover-d100: xmss+mldsa44 exits 0 0, both sides say key 4 is now 5SrSwN7ETi8hhLRpaBYUa659Q7N9LWMkP4Z47Dpuj9DS: True
+2026-12-25T07:53:36Z PHASE recover:d100 ends
+2026-12-25T07:58:35Z PHASE delay:300 begins
+2026-12-25T07:58:43Z delay 300 ms each way set. A connect from machine 1 to machine 2 took (microseconds): 622150 619906 605849 601563 601439. A connect to Edgenet took: 50778 43633 49919. tc on machine 1: qdisc prio 1: root refcnt 9 bands 4 priomap 1 2 2 2 1 2 0 0 1 1 1 1 1 1 1 1 |  Sent 2344 bytes 34 pkt (dropped 0, overlimits 0 requeues 0)  |  backlog 66b 1p requeues 0 | qdisc netem 40: parent 1:4 limit 1000 delay 300ms |  Sent 1294 bytes 19 pkt (dropped 0, overlimits 0 requeues 0)  |  backlog 66b 1p requeues 0
+2026-12-25T07:58:43Z PHASE delay:300 ends
+2026-12-25T07:58:43Z PHASE manual:d300 begins
+2026-12-25T07:58:51Z manual-d300 mldsa44+mldsa44 landed, 1 of 16 pairs
+2026-12-25T07:59:01Z manual-d300 falcon512+mayo2 landed, 2 of 16 pairs
+2026-12-25T07:59:11Z manual-d300 mayo2+falcon512 landed, 3 of 16 pairs
+2026-12-25T07:59:18Z manual-d300 mldsa44+falcon512 landed, 4 of 16 pairs
+2026-12-25T07:59:30Z manual-d300 mayo2+mayo2 landed, 5 of 16 pairs
+2026-12-25T07:59:38Z manual-d300 falcon512+xmss landed, 6 of 16 pairs
+2026-12-25T07:59:46Z manual-d300 mayo2+xmss landed, 7 of 16 pairs
+2026-12-25T07:59:54Z manual-d300 falcon512+mldsa44 landed, 8 of 16 pairs
+2026-12-25T08:00:03Z manual-d300 xmss+mldsa44 landed, 9 of 16 pairs
+2026-12-25T08:00:12Z manual-d300 mldsa44+mayo2 landed, 10 of 16 pairs
+2026-12-25T08:00:18Z manual-d300 mldsa44+xmss landed, 11 of 16 pairs
+2026-12-25T08:00:26Z manual-d300 falcon512+falcon512 landed, 12 of 16 pairs
+2026-12-25T08:00:35Z manual-d300 xmss+falcon512 landed, 13 of 16 pairs
+2026-12-25T08:00:44Z manual-d300 xmss+mayo2 landed, 14 of 16 pairs
+2026-12-25T08:00:51Z manual-d300 xmss+xmss landed, 15 of 16 pairs
+2026-12-25T08:01:00Z manual-d300 mldsa44+falcon512 landed, 15 of 16 pairs
+2026-12-25T08:01:09Z manual-d300 mayo2+xmss landed, 15 of 16 pairs
+2026-12-25T08:01:17Z manual-d300 xmss+mayo2 landed, 15 of 16 pairs
+2026-12-25T08:01:26Z manual-d300 xmss+falcon512 landed, 15 of 16 pairs
+2026-12-25T08:01:34Z manual-d300 falcon512+falcon512 landed, 15 of 16 pairs
+2026-12-25T08:01:43Z manual-d300 mldsa44+mldsa44 landed, 15 of 16 pairs
+2026-12-25T08:01:50Z manual-d300 xmss+xmss landed, 15 of 16 pairs
+2026-12-25T08:01:58Z manual-d300 xmss+falcon512 landed, 15 of 16 pairs
+2026-12-25T08:02:08Z manual-d300 falcon512+mayo2 landed, 15 of 16 pairs
+2026-12-25T08:02:15Z manual-d300 mayo2+xmss landed, 15 of 16 pairs
+2026-12-25T08:02:24Z manual-d300 mldsa44+mayo2 landed, 15 of 16 pairs
+2026-12-25T08:02:32Z manual-d300 falcon512+falcon512 landed, 15 of 16 pairs
+2026-12-25T08:02:41Z manual-d300 xmss+mldsa44 landed, 15 of 16 pairs
+2026-12-25T08:02:48Z manual-d300 mldsa44+mayo2 landed, 15 of 16 pairs
+2026-12-25T08:02:58Z manual-d300 mldsa44+mayo2 landed, 15 of 16 pairs
+2026-12-25T08:03:11Z manual-d300 falcon512+mayo2 landed, 15 of 16 pairs
+2026-12-25T08:03:18Z manual-d300 falcon512+mayo2 landed, 15 of 16 pairs
+2026-12-25T08:03:27Z manual-d300 mldsa44+xmss landed, 15 of 16 pairs
+2026-12-25T08:03:34Z manual-d300 xmss+falcon512 landed, 15 of 16 pairs
+2026-12-25T08:03:44Z manual-d300 xmss+mayo2 landed, 15 of 16 pairs
+2026-12-25T08:03:50Z manual-d300 falcon512+xmss landed, 15 of 16 pairs
+2026-12-25T08:04:00Z manual-d300 falcon512+falcon512 landed, 15 of 16 pairs
+2026-12-25T08:04:13Z manual-d300 falcon512+mayo2 landed, 15 of 16 pairs
+2026-12-25T08:04:19Z manual-d300 xmss+falcon512 landed, 15 of 16 pairs
+2026-12-25T08:04:30Z manual-d300 falcon512+mayo2 landed, 15 of 16 pairs
+2026-12-25T08:04:38Z manual-d300 xmss+falcon512 landed, 15 of 16 pairs
+2026-12-25T08:04:46Z manual-d300 mldsa44+falcon512 landed, 15 of 16 pairs
+2026-12-25T08:04:53Z manual-d300 xmss+falcon512 landed, 15 of 16 pairs
+2026-12-25T08:05:02Z manual-d300 falcon512+mayo2 landed, 15 of 16 pairs
+2026-12-25T08:05:10Z manual-d300 xmss+mldsa44 landed, 15 of 16 pairs
+2026-12-25T08:05:17Z manual-d300 falcon512+xmss landed, 15 of 16 pairs
+2026-12-25T08:05:25Z manual-d300 falcon512+mldsa44 landed, 15 of 16 pairs
+2026-12-25T08:05:34Z manual-d300 mldsa44+mldsa44 landed, 15 of 16 pairs
+2026-12-25T08:05:42Z manual-d300 falcon512+falcon512 landed, 15 of 16 pairs
+2026-12-25T08:05:49Z manual-d300 xmss+mldsa44 landed, 15 of 16 pairs
+2026-12-25T08:06:02Z manual-d300 falcon512+mayo2 landed, 15 of 16 pairs
+2026-12-25T08:06:11Z manual-d300 falcon512+mldsa44 landed, 15 of 16 pairs
+2026-12-25T08:06:18Z manual-d300 xmss+mldsa44 landed, 15 of 16 pairs
+2026-12-25T08:06:28Z manual-d300 mayo2+mayo2 landed, 15 of 16 pairs
+2026-12-25T08:06:38Z manual-d300 mayo2+xmss landed, 15 of 16 pairs
+2026-12-25T08:06:46Z manual-d300 mldsa44+falcon512 landed, 15 of 16 pairs
+2026-12-25T08:06:52Z manual-d300 mayo2+xmss landed, 15 of 16 pairs
+2026-12-25T08:07:01Z manual-d300 mayo2+falcon512 landed, 15 of 16 pairs
+2026-12-25T08:07:10Z manual-d300 xmss+falcon512 landed, 15 of 16 pairs
+2026-12-25T08:07:17Z manual-d300 mayo2+mldsa44 landed, 16 of 16 pairs
+2026-12-25T08:07:17Z manual-d300: 16 of 16 pairs landed in 60 runs
+2026-12-25T08:07:17Z PHASE manual:d300 ends
+2026-12-25T08:07:17Z PHASE moment:d300 begins
+2026-12-25T08:09:21Z moment-d300 run 1 xmss+mldsa44 landed, round to finalized 4.6 s on machine 1, 1 of 16 pairs
+2026-12-25T08:09:43Z moment-d300 run 2 falcon512+mayo2 landed, round to finalized 4.6 s on machine 1, 2 of 16 pairs
+2026-12-25T08:10:43Z moment-d300 run 3 xmss+falcon512 landed, round to finalized 4.1 s on machine 1, 3 of 16 pairs
+2026-12-25T08:11:58Z moment-d300 run 4 xmss+xmss landed, round to finalized 4.3 s on machine 1, 4 of 16 pairs
+2026-12-25T08:13:16Z moment-d300 run 5 xmss+mayo2 landed, round to finalized 5.1 s on machine 1, 5 of 16 pairs
+2026-12-25T08:14:33Z moment-d300 run 6 xmss+mayo2 landed, round to finalized 4.7 s on machine 1, 5 of 16 pairs
+2026-12-25T08:14:41Z moment-d300 run 7 mayo2+xmss landed, round to finalized 4.4 s on machine 1, 6 of 16 pairs
+2026-12-25T08:15:28Z moment-d300 run 8 xmss+mayo2 landed, round to finalized 5.3 s on machine 1, 6 of 16 pairs
+2026-12-25T08:15:52Z moment-d300 run 9 mayo2+xmss landed, round to finalized 5.1 s on machine 1, 6 of 16 pairs
+2026-12-25T08:16:01Z moment-d300 run 10 mayo2+xmss landed, round to finalized 4.6 s on machine 1, 6 of 16 pairs
+2026-12-25T08:16:43Z moment-d300 run 11 mayo2+mayo2 landed, round to finalized 5.7 s on machine 1, 7 of 16 pairs
+2026-12-25T08:17:12Z moment-d300 run 12 falcon512+mayo2 landed, round to finalized 4.6 s on machine 1, 7 of 16 pairs
+2026-12-25T08:18:54Z moment-d300 run 13 mldsa44+mldsa44 landed, round to finalized 4.3 s on machine 1, 8 of 16 pairs
+2026-12-25T08:19:44Z moment-d300 run 14 falcon512+mldsa44 landed, round to finalized 4.2 s on machine 1, 9 of 16 pairs
+2026-12-25T08:21:21Z moment-d300 run 15 mldsa44+xmss landed, round to finalized 4.2 s on machine 1, 10 of 16 pairs
+2026-12-25T08:21:31Z moment-d300 run 16 mayo2+mldsa44 landed, round to finalized 4.7 s on machine 1, 11 of 16 pairs
+2026-12-25T08:21:57Z moment-d300 run 17 xmss+mayo2 landed, round to finalized 4.7 s on machine 1, 11 of 16 pairs
+2026-12-25T08:24:08Z moment-d300 run 18 falcon512+xmss landed, round to finalized 4.3 s on machine 1, 12 of 16 pairs
+2026-12-25T08:24:42Z moment-d300 run 19 mayo2+xmss landed, round to finalized 5.2 s on machine 1, 12 of 16 pairs
+2026-12-25T08:24:58Z moment-d300 run 20 mayo2+falcon512 landed, round to finalized 5.2 s on machine 1, 13 of 16 pairs
+2026-12-25T08:26:08Z moment-d300 run 21 xmss+falcon512 landed, round to finalized 4.2 s on machine 1, 13 of 16 pairs
+2026-12-25T08:26:32Z moment-d300 run 22 mayo2+mayo2 landed, round to finalized 5.4 s on machine 1, 13 of 16 pairs
+2026-12-25T08:27:22Z moment-d300 run 23 mayo2+mayo2 landed, round to finalized 5.5 s on machine 1, 13 of 16 pairs
+2026-12-25T08:27:39Z moment-d300 run 24 mayo2+mldsa44 landed, round to finalized 5.0 s on machine 1, 13 of 16 pairs
+2026-12-25T08:28:49Z moment-d300 run 25 mldsa44+mayo2 landed, round to finalized 5.3 s on machine 1, 14 of 16 pairs
+2026-12-25T08:29:46Z moment-d300 run 26 mayo2+mldsa44 landed, round to finalized 5.4 s on machine 1, 14 of 16 pairs
+2026-12-25T08:30:14Z moment-d300 run 27 mayo2+mayo2 landed, round to finalized 7.5 s on machine 1, 14 of 16 pairs
+2026-12-25T08:31:37Z moment-d300 run 28 xmss+mldsa44 landed, round to finalized 4.3 s on machine 1, 14 of 16 pairs
+2026-12-25T08:31:48Z moment-d300 run 29 xmss+falcon512 landed, round to finalized 4.1 s on machine 1, 14 of 16 pairs
+2026-12-25T08:32:14Z moment-d300 run 30 mldsa44+mldsa44 landed, round to finalized 4.1 s on machine 1, 14 of 16 pairs
+2026-12-25T08:32:38Z moment-d300 run 31 falcon512+mayo2 landed, round to finalized 5.4 s on machine 1, 14 of 16 pairs
+2026-12-25T08:33:04Z moment-d300 run 32 falcon512+mayo2 landed, round to finalized 4.6 s on machine 1, 14 of 16 pairs
+2026-12-25T08:33:22Z moment-d300 run 33 xmss+mayo2 landed, round to finalized 5.1 s on machine 1, 14 of 16 pairs
+2026-12-25T08:33:30Z moment-d300 run 34 mldsa44+mldsa44 landed, round to finalized 4.2 s on machine 1, 14 of 16 pairs
+2026-12-25T08:33:51Z moment-d300 run 35 mayo2+xmss landed, round to finalized 4.8 s on machine 1, 14 of 16 pairs
+2026-12-25T08:34:05Z moment-d300 run 36 mayo2+xmss landed, round to finalized 5.2 s on machine 1, 14 of 16 pairs
+2026-12-25T08:34:21Z moment-d300 run 37 falcon512+xmss landed, round to finalized 4.1 s on machine 1, 14 of 16 pairs
+2026-12-25T08:34:49Z moment-d300 run 38 mayo2+mldsa44 landed, round to finalized 5.3 s on machine 1, 14 of 16 pairs
+2026-12-25T08:35:04Z moment-d300 run 39 falcon512+falcon512 landed, round to finalized 4.2 s on machine 1, 15 of 16 pairs
+2026-12-25T08:35:34Z moment-d300 run 40 mldsa44+mldsa44 landed, round to finalized 4.2 s on machine 1, 15 of 16 pairs
+2026-12-25T08:36:12Z moment-d300 run 41 mayo2+falcon512 landed, round to finalized 5.6 s on machine 1, 15 of 16 pairs
+2026-12-25T08:36:37Z moment-d300 run 42 falcon512+mldsa44 landed, round to finalized 4.2 s on machine 1, 15 of 16 pairs
+2026-12-25T08:36:57Z moment-d300 run 43 mldsa44+falcon512 landed, round to finalized 4.1 s on machine 1, 16 of 16 pairs
+2026-12-25T08:36:57Z moment-d300: 16 of 16 pairs in 43 runs, 0 did not land: {"falcon512+falcon512": 1, "falcon512+mayo2": 4, "falcon512+mldsa44": 2, "falcon512+xmss": 2, "mayo2+falcon512": 2, "mayo2+mayo2": 4, "mayo2+mldsa44": 4, "mayo2+xmss": 6, "mldsa44+falcon512": 1, "mldsa44+mayo2": 1, "mldsa44+mldsa44": 4, "mldsa44+xmss": 1, "xmss+falcon512": 3, "xmss+mayo2": 5, "xmss+mldsa44": 2, "xmss+xmss": 1}
+2026-12-25T08:36:57Z PHASE moment:d300 ends
+2026-12-25T08:36:57Z PHASE recover:d300 begins
+2026-12-25T08:37:06Z recover-d300: mayo2+mldsa44 exits 0 0, both sides say key 4 is now J9Gy6tPtjEiwsgiJa5wArx89ZRhrARQhdVCfwx7Y72Rx: True
+2026-12-25T08:37:06Z PHASE recover:d300 ends
+2026-12-25T10:21:17Z PHASE fund:30000000 begins
+2026-12-25T10:21:18Z tunnel funded with 30000000 lamports more, it holds 39489200
+2026-12-25T10:21:18Z PHASE fund:30000000 ends
+2026-12-25T10:26:04Z PHASE delay:0 begins
+2026-12-25T10:26:09Z delay 0 ms each way set. A connect from machine 1 to machine 2 took (microseconds): 795 507 522 528 672. A connect to Edgenet took: 52069 48419 48460. tc on machine 1: qdisc noqueue 0: root refcnt 2  |  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0)  |  backlog 0b 0p requeues 0
+2026-12-25T10:26:09Z PHASE delay:0 ends
+2026-12-25T10:26:09Z PHASE refusals begins
+2026-12-25T10:26:15Z refusal another amount: exits 1 1; person 2 said it: True; person 2 exit 1: True; person 1 failed: True; person 2 sent nothing: True => AS EXPECTED
+2026-12-25T10:26:18Z refusal another receiver: exits 1 1; person 2 said it: True; person 2 exit 1: True; person 2 sent nothing: True => AS EXPECTED
+2026-12-25T10:26:23Z refusal value1: exits 1 1; person 2 said it: True; both exit 1: True; no withdraw landed: True => AS EXPECTED
+2026-12-25T10:26:50Z refusal value2: exits 1 1; person 1 said it: True; both exit 1: True; no withdraw landed: True => AS EXPECTED
+2026-12-25T10:27:27Z refusal move2-account: exits 1 1; person 1 said it: True; both exit 1: True; no withdraw landed: True => AS EXPECTED
+2026-12-25T10:28:05Z refusal move1-account: exits 1 1; person 2 said it: True; both exit 1: True; no withdraw landed: True => AS EXPECTED
+2026-12-25T10:31:05Z refusal move2-hash: exits 1 1; person 1: the transaction did not land: True; both exit 1: True; person 1 moved its own account: True; person 2 moved its own account: True => AS EXPECTED
+2026-12-25T10:31:43Z refusal signature: exits 1 1; person 1: the transaction did not land: True; both exit 1: True; person 1 moved its own account: True; person 2 moved its own account: True => AS EXPECTED
+2026-12-25T10:32:36Z refusal silent at a moment: exits 1 1; person 1 said 9 seconds: True; person 1 exit 1: True => AS EXPECTED
+2026-12-25T10:34:35Z refusal silent on the manual path: exits 1 1; person 1 said 120 seconds: True; person 1 exit 1: True; person 1 showed no key: True; person 1 had no account to move: True => AS EXPECTED
+2026-12-25T10:36:28Z refusal nobody connects: exits None 1; person 2 said 120 seconds: True; person 2 exit 1: True => AS EXPECTED
+2026-12-25T10:37:06Z refusal one bit changed on the line at a moment: exits 1 1; person 2 said invalid data: True; both exit 1: True; person 2 showed no key: True; person 1 showed no key: True => AS EXPECTED
+2026-12-25T10:37:11Z refusal one bit changed on the line on the manual path: exits 1 1; person 2 said invalid data: True; both exit 1: True; person 2 showed no key: True; person 1 showed no key: True => AS EXPECTED
+2026-12-25T10:37:17Z refusal a run through a relay that changes nothing: exits 0 0; it landed: True; the relay kept person 1's first bytes: True => AS EXPECTED
+2026-12-25T10:37:19Z refusal a stranger that says no fresh bytes: exits None 1; person 2 said invalid data: True; person 2 exit 1: True; person 2 showed no key: True => AS EXPECTED
+2026-12-25T10:37:22Z refusal a stranger without the link key: exits None 1; person 2 said invalid data: True; person 2 exit 1: True; person 2 showed no key: True => AS EXPECTED
+2026-12-25T10:37:24Z refusal the first bytes of an earlier run sent again: exits None 1; person 2 said invalid data: True; person 2 exit 1: True; person 2 showed no key: True => AS EXPECTED
+2026-12-25T10:37:36Z refusal a last valid slot 100000 slots ahead (mldsa44+mldsa44, key 4 mldsa44): exits 1 1; person 2 said invalid data: True; both exit 1: True; person 2 moved its own account: True; person 1 moved its own accounts: True; the tunnel paid nothing: True => AS EXPECTED
+2026-12-25T10:37:47Z refusal a transaction that never expires, without a one-time key (falcon512+mldsa44, key 4 mayo2): exits 1 1; person 2 said invalid data: True; both exit 1: True; person 2 moved its own account: True; person 1 moved its own accounts: True; the tunnel paid nothing: True => AS EXPECTED
+2026-12-25T10:38:02Z refusal a last valid slot that ends, with an XMSS key (xmss+xmss, key 4 mayo2): exits 1 1; person 2 said invalid data: True; both exit 1: True; person 2 moved its own account: True; the tunnel paid nothing: True => AS EXPECTED
+2026-12-25T10:39:29Z refusal a round passed on 15 seconds late: exits 1 1; person 1 said 9 seconds: True; person 2 said the round does not open the tunnel: True; both exit 1: True; person 2 showed no key: True; person 1 showed no key: True => AS EXPECTED
+2026-12-25T10:39:29Z PHASE refusals ends
+2026-12-25T10:39:29Z PHASE teardown begins
+2026-12-25T10:39:30Z containers removed, left: []
+2026-12-25T10:39:30Z PHASE teardown ends

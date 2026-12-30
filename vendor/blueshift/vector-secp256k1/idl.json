@@ -1,0 +1,55 @@
+{
+  "kind": "rootNode",
+  "standard": "codama",
+  "version": "1.8.0",
+  "program": {
+    "kind": "programNode",
+    "name": "vectorSecp256K1",
+    "publicKey": "HtkyeHb94mDqzQqNBaVwfVm5f8eGmfFqg6tpVyy6Vwv1",
+    "version": "0.1.0-rc.2",
+    "instructions": [
+      {
+        "kind": "instructionNode",
+        "name": "verify",
+        "accounts": [
+          {
+            "kind": "instructionAccountNode",
+            "name": "vector",
+            "isWritable": false,
+            "isSigner": false,
+            "docs": [
+              "The vector account, which stores the key"
+            ]
+          },
+          {
+            "kind": "instructionAccountNode",
+            "name": "digest",
+            "isWritable": false,
+            "isSigner": false,
+            "docs": [
+              "The digest, as an address: no account is there"
+            ]
+          }
+        ],
+        "arguments": [
+          {
+            "kind": "instructionArgumentNode",
+            "name": "signature",
+            "type": {
+              "kind": "arrayTypeNode",
+              "item": {
+                "kind": "numberTypeNode",
+                "format": "u8",
+                "endian": "le"
+              },
+              "count": {
+                "kind": "fixedCountNode",
+                "value": 64
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

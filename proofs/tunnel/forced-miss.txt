@@ -1,0 +1,83 @@
+== vt tunnel moment 1000000 --people 2 2026-12-25T15:40:21Z
+round 35136619 does not open the tunnel
+round 35136620 does not open the tunnel
+round 35136621 does not open the tunnel
+round 35136622 does not open the tunnel
+round 35136623 does not open the tunnel
+round 35136624 does not open the tunnel
+round 35136625 does not open the tunnel
+round 35136626 does not open the tunnel
+round 35136627 does not open the tunnel
+round 35136628 does not open the tunnel
+round 35136629 does not open the tunnel
+round 35136630 does not open the tunnel
+round 35136631 does not open the tunnel
+round 35136632 does not open the tunnel
+round 35136633 does not open the tunnel
+round 35136634 does not open the tunnel
+round 35136635 does not open the tunnel
+round 35136636 does not open the tunnel
+round 35136637 does not open the tunnel
+round 35136638 does not open the tunnel
+round 35136639 does not open the tunnel
+round 35136640 does not open the tunnel
+round 35136641 does not open the tunnel
+round 35136642 does not open the tunnel
+round 35136643 does not open the tunnel
+round 35136644 does not open the tunnel
+round 35136645 does not open the tunnel
+round 35136646 does not open the tunnel
+round 35136647 does not open the tunnel
+round 35136648 does not open the tunnel
+round 35136649 does not open the tunnel
+round 35136650 does not open the tunnel
+round 35136651 does not open the tunnel
+round 35136652 opens the tunnel
+person 1 draws account 1 (mayo2)
+person 2 draws account 0 (falcon512)
+sent 0788c7ddf72e630f3c465e83ad47b62b5489a99c740ea42278fb70ac6bf1883e (3225 bytes)
+sent 53941daede11a08dd39964f03f148802e9052b789340c14c9ed897ef3a8a9449 (1310 bytes)
+finalized in slot 907869 fee 5000 compute 2662
+finalized in slot 907869 fee 5000 compute 965315
+sent 96a6096766a2965c93026e860b7857402568bf24e81c22f3d17ef4c1b7705fc8 (297 bytes)
+sent 352a249c84695ed834505cf80a8ab20da9deea894bad11060e157e1678752a27 (297 bytes)
+sent 2eab83b144536bdb2912b6cfaf663d8da981814eba7ce8d263ac8f505f587083 (297 bytes)
+sent 81e5564d7219d8c39abdad1ed4f03834e593b6992c1e1706668a9301baab1a7e (297 bytes)
+sent aa42631538f8baf75b7611560c77e3a3b78bd9dbc5ea9a1a0fde26def2ce648b (297 bytes)
+finalized in slot 907873 fee 5000 compute 1206464
+finalized in slot 907873 fee 5000 compute 1201253
+finalized in slot 907873 fee 5000 compute 1213362
+finalized in slot 907873 fee 5000 compute 1176938
+finalized in slot 907873 fee 5000 compute 1086091
+the signers are shown after 1.7 seconds
+-- paused by the driver 2026-12-25T15:42:05Z
+-- resumed by the driver 2026-12-25T15:42:17Z
+the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 2: custom program error: 0x104; 9 log messages:
+  Program H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b invoke [1]
+  Program H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b consumed 425596 of 1400000 compute units
+  Program H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b success
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg invoke [1]
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg consumed 163280 of 974404 compute units
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg success
+  Program AQQAXqyooJ3UCJtPsgKSjqvownXcFFdPKeBj8Uqfj45N invoke [1]
+  Program AQQAXqyooJ3UCJtPsgKSjqvownXcFFdPKeBj8Uqfj45N consumed 2704 of 811124 compute units
+  Program AQQAXqyooJ3UCJtPsgKSjqvownXcFFdPKeBj8Uqfj45N failed: custom program error: 0x104
+
+sent 2d773862c386d09784f7e651991d2594902d6c92f70ee0a96285311148168184 (687 bytes)
+finalized in slot 907952 fee 5000 compute 434232
+4nSBeBR6FPp38oYXPTuANaACwjM7VNUTexB2VX42NcSy moved to a new key, the key that was shown signs for nothing more
+sent 53f5f55db77708617db8d975fb18c8e03015cfbe47c3f0f369a9846c2fe253cc (1114 bytes)
+finalized in slot 907956 fee 5000 compute 167401
+CYoeAm7ofX8V7qogXDaqbNbGtkxzpHsj7eNWXrKPhvSo moved to a new key, the key that was shown signs for nothing more
+error: RPC response error -32002: Transaction simulation failed: Error processing Instruction 2: custom program error: 0x104; 9 log messages:
+  Program H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b invoke [1]
+  Program H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b consumed 425596 of 1400000 compute units
+  Program H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b success
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg invoke [1]
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg consumed 163280 of 974404 compute units
+  Program 45eGzTEFPMYP7FW44Td9CzUL5GRpsWnJD7gXt9JgcpYg success
+  Program AQQAXqyooJ3UCJtPsgKSjqvownXcFFdPKeBj8Uqfj45N invoke [1]
+  Program AQQAXqyooJ3UCJtPsgKSjqvownXcFFdPKeBj8Uqfj45N consumed 2704 of 811124 compute units
+  Program AQQAXqyooJ3UCJtPsgKSjqvownXcFFdPKeBj8Uqfj45N failed: custom program error: 0x104
+
+exit 1

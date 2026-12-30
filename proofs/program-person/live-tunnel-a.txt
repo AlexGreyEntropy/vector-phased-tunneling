@@ -1,0 +1,29 @@
+== cargo test --release --locked -p vector-tunneling-client --test live_tunnel -- --ignored --test-threads 1 --nocapture live_a_person_with_keys_cannot_go_around_the_demo_program_by_moving_the_tunnel 2026-12-25T17:02:32Z
+    Finished `release` profile [optimized] target(s) in 1.71s
+     Running tests/live_tunnel.rs (<target>/release/deps/live_tunnel-92db29d224724f67)
+
+running 1 test
+test live_a_person_with_keys_cannot_go_around_the_demo_program_by_moving_the_tunnel ... round 35138295 draws accounts [2, 3]
+landed 45f96104a761a6032949a8697b152da92892f89fd15689754e30405328035737 (1620 bytes)
+Fov2nKGgkNKfuCFgXHoPh2s9FX1KUkQJUftJcJ7VUpLW shows its key 4 (mldsa44)
+at a moment: with the move of the tunnel, then without it
+simulated: {"InstructionError":[0,{"Custom":1}]}
+simulated: null
+landed a83775adb5af0d44995391908a0a62078907c59454fecdb9019ca28cfdb61ca8 (2868 bytes)
+Fov2nKGgkNKfuCFgXHoPh2s9FX1KUkQJUftJcJ7VUpLW moved to its next key
+landed 2d9421b7845e806a7ea568c14d74e21cf8e7ff81c2fff5db625a8eb5dbabeb2e (331 bytes)
+46mGbgk7oP9gC77AGeW6maztAn31L8BN2Kfz9kWUKLCm shows its key 28 (xmss)
+landed a5ec111ba79ddc651a0b22c448b92d98ec5980d0ebe262144fab33b5145a75a8 (331 bytes)
+6MmcqELtSCUMTc8Ug4QWSsq7R3HUMLwKuW7LXGuxaXkY shows its key 19 (xmss)
+on the manual path: with the move of the tunnel, then without it
+simulated: {"InstructionError":[0,{"Custom":1}]}
+simulated: null
+landed 7634763810a8226b865c51acba43b851d84d45b2c1d8c10f2030dcd769748bb8 (1462 bytes)
+46mGbgk7oP9gC77AGeW6maztAn31L8BN2Kfz9kWUKLCm moved to its next key
+landed 2ef271724c50ca6674ee26311db1c1a91ae91adbd7a2ac6b192b148f82acf92d (1494 bytes)
+6MmcqELtSCUMTc8Ug4QWSsq7R3HUMLwKuW7LXGuxaXkY moved to its next key
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 113.80s
+
+exit 0 end 2026-12-25T17:04:19Z

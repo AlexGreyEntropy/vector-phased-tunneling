@@ -1,0 +1,37 @@
+== vt tunnel manual 1000000 --people 2 --person1 mayo2 --person2 mldsa44 2026-12-28T00:31:09Z
+the tunnel pays 1000000 lamports to <payer 2>
+type its first 8 characters to go on:
+-- the driver typed the first 8 characters back 2026-12-28T00:31:12Z
+<keys>/stepped-2026-12-26/key4/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+sent d885f336c1ad218a28bbdf60d3885608260767d90a8c30e8e72e9c4f6881a6d2 (3225 bytes)
+sent e39c9a8bb4fdd52cdcf81eb963bae8498c52dae42ecab62b7fd68a0f1d1448ae (1620 bytes)
+sent cdc15ecd99617679a17c394eca0c39e8626fd008ac5a44415d75a45a4376cf78 (331 bytes)
+finalized in slot 1984161 fee 5000 compute 965315
+finalized in slot 1984161 fee 5000 compute 1115828
+finalized in slot 1984161 fee 5000 compute 2168
+sent 97a5d0ef4608a9c0ca82ca98342efa17fccc74bfe7cc9051e61f56e08a3ebab2 (297 bytes)
+sent 58b6ba4872f04bc0c955fa65dda736948c34cbc21ea8cbfddf2bef3c5abb0d09 (297 bytes)
+sent 69b52eb5c94bf33d0046ff5bbb7beb32058656492012cc0fea95bc3a84b7069c (297 bytes)
+sent 51d2115373d4057e9123cdec349cde25cc864c02211951ef5a3fa452fdfe64e7 (297 bytes)
+sent 59a86caa770a923eafebe8cd0ff7e62315948463a69f0949827c3487875c4c3a (297 bytes)
+finalized in slot 1984164 fee 5000 compute 1213362
+finalized in slot 1984164 fee 5000 compute 1176938
+finalized in slot 1984164 fee 5000 compute 1206464
+finalized in slot 1984164 fee 5000 compute 1201253
+finalized in slot 1984165 fee 5000 compute 1086091
+the signers are shown after 1.6 seconds
+sent 56f5b734d36f1d324cfec6f44cb17a61c7ac285e7eded10b5c62bc715fc9c8af (4483 bytes)
+finalized in slot 1984170 fee 5000 compute 739033
+exit 0 2026-12-28T00:31:17Z

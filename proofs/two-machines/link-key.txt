@@ -1,0 +1,20 @@
+== vt tunnel create --people 2 --with /keys/p1/tunnel2.join (person 1's machine) 2026-12-25T05:47:31Z
+P1 +0.365 | error: invalid data
+P1 +0.374 | exit 1
+== vt tunnel manual 1000000 --people 2 --person2 mayo2 --as 2 --listen 7000 --to <payer 1> (person 2's machine) 2026-12-25T05:47:31Z
+P2 +1.753 | error: No such file or directory (os error 2)
+P2 +1.761 | exit 1
+== vt tunnel join --people 2 (person 2's machine) 2026-12-25T05:47:33Z
+P2 +0.383 | wrote /keys/p2/tunnel2.join, give it to person 1
+P2 +0.390 | exit 0
+== vt tunnel create --people 2 --with /keys/p1/tunnel2.join (person 1's machine) 2026-12-25T05:47:33Z
+P1 +0.371 | tunnel account 9kaP7PxiMtkkpLf46yPs9Hu1rfxQkhoK8R3qAfavDUoe
+P1 +0.556 | it is already created
+P1 +0.571 | exit 0
+== vt tunnel join --people 2 (person 2's machine) 2026-12-25T05:47:34Z
+P2 +0.411 | wrote /keys/p2/tunnel2.join, give it to person 1
+P2 +0.418 | exit 0
+== vt tunnel fund 300000000 --people 2 (person 1's machine) 2026-12-25T05:47:34Z
+P1 +0.540 | sent 9ab4e7d6d13e5eb3d9dc00ec62deb22a6959c76e0c9ca41f92b71d7c24c7d3df (229 bytes)
+P1 +0.641 | finalized in slot 720225 fee 5000 compute 150
+P1 +0.655 | exit 0

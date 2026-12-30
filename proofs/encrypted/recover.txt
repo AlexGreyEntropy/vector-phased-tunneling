@@ -1,0 +1,29 @@
+== vt tunnel recover --people 2 --person1 mldsa44 --person2 mldsa44 2026-12-28T00:31:17Z
+<keys>/stepped-2026-12-26/key4/<file> is not encrypted
+the new key 4 is EQhWHDugtESEn2GWV3Rcq9y8LBcjnUgENSdRhb1HLRue
+type its first 8 characters to go on:
+-- the driver typed the first 8 characters back 2026-12-28T00:31:20Z
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person1/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/recovery/<file> is not encrypted
+<keys>/stepped-2026-12-26/recovery/<file> is not encrypted
+sent e8c6fdd6d55a7d77bfa6080cdceb08144c4c570f2edc5533b9a60e1a87d156ac (1620 bytes)
+sent 017a58de4e5e233e7196df2a820da7fdfe864b4d1ed0b256281a3c5e79b6b085 (1620 bytes)
+sent 4218ed8cba6a08ff8a0d6087567519404feafbeb8f5e1f8ef3e2927a66203093 (1620 bytes)
+finalized in slot 1984198 fee 5000 compute 1115297
+finalized in slot 1984198 fee 5000 compute 1115385
+finalized in slot 1984198 fee 5000 compute 1115392
+the signers are shown after 0.9 seconds
+sent d9d263e0ba637d37ea7760691c815fe80f79fe7dfeeb3bcfc02267702de4f2de (7991 bytes)
+finalized in slot 1984203 fee 5000 compute 792486
+key 4 is now EQhWHDugtESEn2GWV3Rcq9y8LBcjnUgENSdRhb1HLRue
+exit 0 2026-12-28T00:31:23Z

@@ -1,0 +1,551 @@
+== vt tunnel manual 2000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 xmss --as 2 --listen 7000 --to <payer 1> 2026-12-25T10:26:10Z
+P2 +1.723 | waiting for the other person on port 7000
+P2 +3.823 | the other person is connected
+P2 +3.824 | error: the other person asks for 2000000 lamports to <payer 1>, nothing was signed
+P1 +3.829 | the transaction did not land: connection aborted
+P2 +3.832 | exit 1
+P1 +4.078 | error: connection aborted
+P1 +4.093 | exit 1
+== vt tunnel manual 1000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 xmss --as 2 --listen 7000 --to cGfHiC6Kgg3FpFZvgwGcswsCRtp4aBP2fzuXRQPizuN 2026-12-25T10:26:16Z
+P2 +1.690 | waiting for the other person on port 7000
+P2 +3.529 | the other person is connected
+P2 +3.530 | error: the other person asks for 1000000 lamports to <payer 1>, nothing was signed
+P1 +3.533 | the transaction did not land: connection aborted
+P2 +3.541 | exit 1
+P1 +3.705 | error: connection aborted
+P1 +3.715 | exit 1
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.1:7100 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> [relay: value1] 2026-12-25T10:26:18Z
+P2 +1.202 | waiting for the other person on port 7000
+P2 +2.876 | the other person is connected
+P1 +3.882 | round 35130338 does not open the tunnel
+P1 +4.812 | round 35130339 opens the tunnel
+P- +4.821 | -- relay changed one bit of person 1's chain value and made its check again with the link key
+P2 +5.743 | round 35130339 opens the tunnel
+P2 +5.746 | error: the other person's chain value does not reach the stored end, nothing was signed
+P1 +5.747 | error: connection aborted
+P2 +5.761 | exit 1
+P1 +5.764 | exit 1
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.1:7100 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> [relay: value2] 2026-12-25T10:26:23Z
+P2 +1.211 | waiting for the other person on port 7000
+P2 +2.764 | the other person is connected
+P1 +3.642 | round 35130340 does not open the tunnel
+P1 +5.300 | round 35130341 does not open the tunnel
+P1 +8.399 | round 35130342 does not open the tunnel
+P1 +12.224 | round 35130343 does not open the tunnel
+P1 +15.321 | round 35130344 does not open the tunnel
+P1 +18.409 | round 35130345 does not open the tunnel
+P1 +21.479 | round 35130346 does not open the tunnel
+P1 +25.262 | round 35130347 opens the tunnel
+P2 +26.179 | round 35130347 opens the tunnel
+P- +26.184 | -- relay changed one bit of person 2's chain value and made its check again with the link key
+P1 +26.186 | error: the other person's chain value does not reach the stored end, nothing was signed
+P1 +26.203 | exit 1
+P2 +26.235 | person 2 draws account 2 (mayo2)
+P2 +26.335 | sent 47b5d9aca35ba48260f8bf03a7ba7b1924d07462638c5d73fd30907c65af8a50 (3225 bytes)
+P2 +26.971 | finalized in slot 808365 fee 5000 compute 965315
+P2 +27.162 | sent a3d9457d32dd5c6dc03094c73802c8e07488689b7c14bac9ba5b6ef2c4fff676 (297 bytes)
+P2 +27.169 | sent a54f85004a9576396d2a68dd62713e2c268c90ac3e30340994b96b469f7e0a1f (297 bytes)
+P2 +27.173 | sent 41ac06ec9cb3e0ed3e95b16b9fa08ca8ef4d4a4da10fe02edfe80d799d89f11f (297 bytes)
+P2 +27.184 | sent 1180ff8bac2fa5e9dc1ec581fe67158a29afaade6ff0a1424ac327a55dd84127 (297 bytes)
+P2 +27.219 | sent 0eeb4af7895fd4e870fc9a76ea50439403c9491b8538cedef1659f6fc17f3839 (297 bytes)
+P2 +27.808 | finalized in slot 808369 fee 5000 compute 1201253
+P2 +27.817 | finalized in slot 808369 fee 5000 compute 1206464
+P2 +27.820 | finalized in slot 808369 fee 5000 compute 1213362
+P2 +27.835 | finalized in slot 808369 fee 5000 compute 1176938
+P2 +27.856 | finalized in slot 808369 fee 5000 compute 1086091
+P2 +27.856 | the signers are shown after 1.6 seconds
+P2 +28.038 | the transaction did not land: connection aborted
+P2 +28.316 | sent da42adb98e52f50589d5d3ad2c288377c3fdacb891f0116d1a912ba38edfa427 (655 bytes)
+P2 +28.948 | finalized in slot 808374 fee 5000 compute 430775
+P2 +28.949 | 7YcMMS2QVoreo9RsP9KeRLXxPycjhYpoJ8UWcT1Uov1K moved to a new key, the key that was shown signs for nothing more
+P2 +28.949 | error: connection aborted
+P2 +28.957 | exit 1
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.1:7100 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> [relay: move2-account] 2026-12-25T10:26:50Z
+P2 +1.049 | waiting for the other person on port 7000
+P2 +2.679 | the other person is connected
+P1 +3.547 | round 35130349 does not open the tunnel
+P1 +5.196 | round 35130350 does not open the tunnel
+P1 +9.004 | round 35130351 does not open the tunnel
+P1 +12.131 | round 35130352 does not open the tunnel
+P1 +15.266 | round 35130353 does not open the tunnel
+P1 +18.357 | round 35130354 does not open the tunnel
+P1 +22.165 | round 35130355 does not open the tunnel
+P1 +25.272 | round 35130356 does not open the tunnel
+P1 +28.340 | round 35130357 does not open the tunnel
+P1 +31.412 | round 35130358 does not open the tunnel
+P1 +34.481 | round 35130359 opens the tunnel
+P2 +35.557 | round 35130359 opens the tunnel
+P2 +35.942 | person 2 draws account 0 (xmss)
+P1 +35.968 | person 1 draws account 1 (xmss)
+P2 +36.044 | sent 519fcb24c3a8cbda3c88b0e747e3ef0cad71d57ba681a5773cb04ddf7d1b5794 (331 bytes)
+P1 +36.075 | sent 4537b3e4c1578ddf69500ed6c29ee4821df1d4c1fc930c3d312e4efe601dd027 (331 bytes)
+P2 +36.693 | finalized in slot 808554 fee 5000 compute 2168
+P2 +36.694 | the signers are shown after 0.8 seconds
+P1 +36.722 | finalized in slot 808554 fee 5000 compute 2168
+P1 +36.723 | the signers are shown after 0.8 seconds
+P- +36.742 | -- relay changed the account of person 2's move and made its check again with the link key
+P1 +36.770 | the transaction did not land: the other person's move is not a move of its drawn account, nothing was signed
+P1 +37.101 | sent 271e94325dc3d9f63edebcb975f68db1c672957e84a26388090c74e0b0d19516 (1494 bytes)
+P1 +37.766 | finalized in slot 808559 fee 5000 compute 40973
+P1 +37.769 | 9xXqFwzjboNUBVE52N1hkXRTGgLK4NS9E48Lu557zHPZ moved to a new key, the key that was shown signs for nothing more
+P1 +37.770 | error: the other person's move is not a move of its drawn account, nothing was signed
+P2 +37.772 | the transaction did not land: connection aborted
+P1 +37.786 | exit 1
+P2 +38.137 | sent 9a365b3475c0ca19c1bf7ce6ae8acb2bd5abb7fdf2a5ee682cf93d99ec6a8ea7 (1494 bytes)
+P2 +38.789 | finalized in slot 808564 fee 5000 compute 40977
+P2 +38.790 | 5XX3bJzwvSfmpzU6mWraw7a48a1oyGnrFwkUC2wxm8De moved to a new key, the key that was shown signs for nothing more
+P2 +38.790 | error: connection aborted
+P2 +38.806 | exit 1
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.1:7100 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> [relay: move1-account] 2026-12-25T10:27:27Z
+P2 +1.064 | waiting for the other person on port 7000
+P2 +2.471 | the other person is connected
+P1 +3.351 | round 35130361 does not open the tunnel
+P1 +5.754 | round 35130362 does not open the tunnel
+P1 +8.890 | round 35130363 does not open the tunnel
+P1 +11.981 | round 35130364 does not open the tunnel
+P1 +15.060 | round 35130365 does not open the tunnel
+P1 +18.134 | round 35130366 does not open the tunnel
+P1 +21.925 | round 35130367 does not open the tunnel
+P1 +25.001 | round 35130368 does not open the tunnel
+P1 +28.085 | round 35130369 does not open the tunnel
+P1 +31.178 | round 35130370 does not open the tunnel
+P1 +34.270 | round 35130371 opens the tunnel
+P2 +35.305 | round 35130371 opens the tunnel
+P2 +35.368 | person 2 draws account 0 (mldsa44)
+P2 +35.607 | sent fbeac9f0b367f23d11ffbd41628e4dd7a6fe996c020eb1a62237df730efc7633 (1620 bytes)
+P2 +35.698 | finalized in slot 808741 fee 5000 compute 1115916
+P2 +35.698 | the signers are shown after 0.3 seconds
+P1 +35.736 | person 1 draws account 3 (mayo2)
+P1 +35.952 | sent 10e03e65a1ab7d3865997bcc6fc58f46eb7dc470d8f5ed63ce083e0076f884c1 (3225 bytes)
+P1 +36.612 | finalized in slot 808743 fee 5000 compute 965315
+P1 +36.792 | sent 2eef8d1b9a2fbdf19c831f1937618b4db46f72c46fa35f41a596933b3888d115 (297 bytes)
+P1 +36.803 | sent 411e867ddcfa9ea876bd9dd37c9176e98fd5f152ba5b7d729828714c0203d052 (297 bytes)
+P1 +36.817 | sent 82a0489e6ec1e88b7f2a4d488eb9a1404f9f3382cb1cafb0b2663a686db5201e (297 bytes)
+P1 +36.837 | sent 32ec4e77009120601d92f0306aee1681eda94e530b4883b98981655e1f8b7aaa (297 bytes)
+P1 +36.842 | sent 4962813015df6f84e6ff5ddc5ee6fe7fe287e049ad965d0bb9f02142fb6790d8 (297 bytes)
+P1 +37.452 | finalized in slot 808747 fee 5000 compute 1213362
+P1 +37.460 | finalized in slot 808747 fee 5000 compute 1201253
+P1 +37.463 | finalized in slot 808747 fee 5000 compute 1206464
+P1 +37.495 | finalized in slot 808747 fee 5000 compute 1086091
+P1 +37.502 | finalized in slot 808747 fee 5000 compute 1176938
+P1 +37.503 | the signers are shown after 1.8 seconds
+P- +37.840 | -- relay changed the account of person 1's move and made its check again with the link key
+P2 +37.842 | the transaction did not land: the other person's move is not a move of its drawn account, nothing was signed
+P2 +38.372 | sent a1b2079613d2188e0e8ff6aafa17fe4af28704e03c3d12337d7d2deb03c95ae5 (2868 bytes)
+P2 +39.012 | finalized in slot 808755 fee 5000 compute 263192
+P2 +39.014 | 5XX3bJzwvSfmpzU6mWraw7a48a1oyGnrFwkUC2wxm8De moved to a new key, the key that was shown signs for nothing more
+P2 +39.015 | error: the other person's move is not a move of its drawn account, nothing was signed
+P1 +39.016 | the transaction did not land: connection aborted
+P2 +39.031 | exit 1
+P1 +40.164 | sent 04bdcb0af2a86bb9904784beed340c2e1469d4efc05e8f3af8d050fb71519d93 (687 bytes)
+P1 +40.273 | error: connection aborted
+P1 +40.274 | finalized in slot 808763 fee 5000 compute 432664
+P1 +40.274 | 2dmJ7hJCPQzDe2WWJgCwuxsVyxDnRH3ftDYimwQ9GQp3 moved to a new key, the key that was shown signs for nothing more
+P1 +40.286 | exit 1
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.1:7100 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> [relay: move2-hash] 2026-12-25T10:28:05Z
+P2 +1.106 | waiting for the other person on port 7000
+P2 +2.677 | the other person is connected
+P1 +3.559 | round 35130373 does not open the tunnel
+P1 +3.787 | round 35130374 does not open the tunnel
+P1 +7.577 | round 35130375 does not open the tunnel
+P1 +10.647 | round 35130376 does not open the tunnel
+P1 +13.716 | round 35130377 does not open the tunnel
+P1 +16.794 | round 35130378 does not open the tunnel
+P1 +19.859 | round 35130379 does not open the tunnel
+P1 +23.658 | round 35130380 does not open the tunnel
+P1 +26.756 | round 35130381 does not open the tunnel
+P1 +29.878 | round 35130382 does not open the tunnel
+P1 +32.977 | round 35130383 does not open the tunnel
+P1 +36.784 | round 35130384 does not open the tunnel
+P1 +39.880 | round 35130385 does not open the tunnel
+P1 +42.958 | round 35130386 does not open the tunnel
+P1 +46.028 | round 35130387 does not open the tunnel
+P1 +49.099 | round 35130388 does not open the tunnel
+P1 +52.176 | round 35130389 does not open the tunnel
+P1 +55.974 | round 35130390 does not open the tunnel
+P1 +59.060 | round 35130391 does not open the tunnel
+P1 +62.154 | round 35130392 does not open the tunnel
+P1 +65.249 | round 35130393 does not open the tunnel
+P1 +68.344 | round 35130394 does not open the tunnel
+P1 +72.160 | round 35130395 does not open the tunnel
+P1 +75.247 | round 35130396 does not open the tunnel
+P1 +78.335 | round 35130397 does not open the tunnel
+P1 +81.458 | round 35130398 does not open the tunnel
+P1 +85.261 | round 35130399 does not open the tunnel
+P1 +88.339 | round 35130400 does not open the tunnel
+P1 +91.432 | round 35130401 does not open the tunnel
+P1 +94.527 | round 35130402 does not open the tunnel
+P1 +97.630 | round 35130403 does not open the tunnel
+P1 +101.484 | round 35130404 does not open the tunnel
+P1 +104.559 | round 35130405 does not open the tunnel
+P1 +107.650 | round 35130406 does not open the tunnel
+P1 +110.722 | round 35130407 does not open the tunnel
+P1 +113.788 | round 35130408 does not open the tunnel
+P1 +117.568 | round 35130409 does not open the tunnel
+P1 +120.634 | round 35130410 does not open the tunnel
+P1 +123.760 | round 35130411 does not open the tunnel
+P1 +126.876 | round 35130412 does not open the tunnel
+P1 +129.979 | round 35130413 does not open the tunnel
+P1 +133.790 | round 35130414 does not open the tunnel
+P1 +136.884 | round 35130415 does not open the tunnel
+P1 +139.956 | round 35130416 does not open the tunnel
+P1 +143.034 | round 35130417 does not open the tunnel
+P1 +146.105 | round 35130418 does not open the tunnel
+P1 +149.201 | round 35130419 does not open the tunnel
+P1 +153.044 | round 35130420 does not open the tunnel
+P1 +156.143 | round 35130421 does not open the tunnel
+P1 +159.255 | round 35130422 does not open the tunnel
+P1 +162.345 | round 35130423 does not open the tunnel
+P1 +165.427 | round 35130424 does not open the tunnel
+P1 +169.223 | round 35130425 does not open the tunnel
+P1 +172.308 | round 35130426 does not open the tunnel
+P1 +175.390 | round 35130427 does not open the tunnel
+P1 +178.474 | round 35130428 does not open the tunnel
+P1 +181.557 | round 35130429 opens the tunnel
+P2 +182.644 | round 35130429 opens the tunnel
+P2 +182.839 | person 2 draws account 3 (mldsa44)
+P2 +182.935 | sent b289c355b563ebc289f1af524a974c543fec159f63ff7d79b0f9f4de3da6c878 (1620 bytes)
+P1 +183.027 | person 1 draws account 3 (xmss)
+P1 +183.194 | sent 91be44163b0760e9962997d447102dd96d3c9053201b5c54b072acfdc3ecb6d2 (331 bytes)
+P1 +183.279 | finalized in slot 809658 fee 5000 compute 2168
+P1 +183.280 | the signers are shown after 0.3 seconds
+P2 +183.565 | finalized in slot 809657 fee 5000 compute 1115382
+P2 +183.566 | the signers are shown after 0.7 seconds
+P- +183.648 | -- relay changed one bit of the next key in person 2's move and made its check again with the link key
+P1 +183.962 | the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 1: missing required signature for instruction; 6 log messages:
+P1 +183.963 |   Program CpCwrDnyi2kuLa1vdcPboiLUTbFEgb5hVci3WgbDYBau invoke [1]
+P1 +183.963 |   Program CpCwrDnyi2kuLa1vdcPboiLUTbFEgb5hVci3WgbDYBau consumed 36790 of 1400000 compute units
+P1 +183.963 |   Program CpCwrDnyi2kuLa1vdcPboiLUTbFEgb5hVci3WgbDYBau success
+P1 +183.963 |   Program 2BEWmav38mpWhuP3sHR2ADsv1FXL34vs7iqbn34Caky4 invoke [1]
+P1 +183.963 |   Program 2BEWmav38mpWhuP3sHR2ADsv1FXL34vs7iqbn34Caky4 consumed 259076 of 1363210 compute units
+P1 +183.963 |   Program 2BEWmav38mpWhuP3sHR2ADsv1FXL34vs7iqbn34Caky4 failed: missing required signature for instruction
+P1 +183.964 | 
+P1 +184.498 | sent ff1924db6a27acd8f64769eb62379be8deb9ecc451b168b202b7e224eb0ec1ba (1462 bytes)
+P1 +185.124 | finalized in slot 809665 fee 5000 compute 40978
+P1 +185.124 | 2dmJ7hJCPQzDe2WWJgCwuxsVyxDnRH3ftDYimwQ9GQp3 moved to a new key, the key that was shown signs for nothing more
+P1 +185.125 | error: RPC response error -32002: Transaction simulation failed: Error processing Instruction 1: missing required signature for instruction; 6 log messages:
+P1 +185.125 |   Program CpCwrDnyi2kuLa1vdcPboiLUTbFEgb5hVci3WgbDYBau invoke [1]
+P1 +185.126 |   Program CpCwrDnyi2kuLa1vdcPboiLUTbFEgb5hVci3WgbDYBau consumed 36790 of 1400000 compute units
+P1 +185.126 |   Program CpCwrDnyi2kuLa1vdcPboiLUTbFEgb5hVci3WgbDYBau success
+P1 +185.126 |   Program 2BEWmav38mpWhuP3sHR2ADsv1FXL34vs7iqbn34Caky4 invoke [1]
+P1 +185.127 |   Program 2BEWmav38mpWhuP3sHR2ADsv1FXL34vs7iqbn34Caky4 consumed 259076 of 1363210 compute units
+P1 +185.127 |   Program 2BEWmav38mpWhuP3sHR2ADsv1FXL34vs7iqbn34Caky4 failed: missing required signature for instruction
+P1 +185.128 | 
+P1 +185.133 | exit 1
+P2 +193.325 | the transaction did not land: the other person did not answer in 9 seconds
+P2 +193.682 | sent 7bc416443d9a2706d50a227a21fa5e19c335d7a44664eb68cee71d7362abd763 (2868 bytes)
+P2 +194.018 | error: the other person did not answer in 9 seconds
+P2 +194.019 | finalized in slot 809710 fee 5000 compute 263054
+P2 +194.019 | E6scUqRwmoghMNSMjEgu9EtiAaAYxz6mGuNLkaAGcEKx moved to a new key, the key that was shown signs for nothing more
+P2 +194.036 | exit 1
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.1:7100 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> [relay: signature] 2026-12-25T10:31:05Z
+P2 +1.190 | waiting for the other person on port 7000
+P2 +2.541 | the other person is connected
+P1 +3.433 | round 35130433 does not open the tunnel
+P1 +4.375 | round 35130434 does not open the tunnel
+P1 +7.466 | round 35130435 does not open the tunnel
+P1 +10.564 | round 35130436 does not open the tunnel
+P1 +13.654 | round 35130437 does not open the tunnel
+P1 +16.740 | round 35130438 does not open the tunnel
+P1 +19.826 | round 35130439 does not open the tunnel
+P1 +23.637 | round 35130440 does not open the tunnel
+P1 +26.748 | round 35130441 opens the tunnel
+P2 +27.706 | round 35130441 opens the tunnel
+P1 +27.772 | person 1 draws account 1 (falcon512)
+P2 +27.918 | person 2 draws account 3 (mayo2)
+P1 +28.017 | sent ae93a23c95714fded7bbcf8a77f5192f48b1286596d5714e5d5d950fac313118 (1310 bytes)
+P2 +28.121 | sent 18ccabe4e3921d00e644aa313332791532a61b64ae619aa7629f9945efb8ce91 (3225 bytes)
+P1 +28.681 | finalized in slot 809848 fee 5000 compute 2662
+P1 +28.682 | the signers are shown after 0.9 seconds
+P2 +28.784 | finalized in slot 809849 fee 5000 compute 965315
+P2 +28.972 | sent 83cfce6c582ff3d492a2af889be15f13f0e87c146a7772c70d363866159e1cef (297 bytes)
+P2 +28.975 | sent 09b0a6d795737015ac92f5b8642e04c26cd9dfdf2a947ce367fd1a7855d6db7f (297 bytes)
+P2 +28.991 | sent 39dbaf3f49445443389ca89ea2270db2abc5e15505b06216df9e9bd2706102ab (297 bytes)
+P2 +29.005 | sent 9561a09af684e40e62a02302cc66d59c26feed716b4f38a0a9768b20310b9667 (297 bytes)
+P2 +29.012 | sent 3167fc69ed1dc6a1062bd2083f4a435cb184178f155df3aed980fe0788e21aec (297 bytes)
+P2 +29.654 | finalized in slot 809853 fee 5000 compute 1213362
+P2 +29.655 | finalized in slot 809853 fee 5000 compute 1206464
+P2 +29.656 | finalized in slot 809853 fee 5000 compute 1201253
+P2 +29.662 | finalized in slot 809853 fee 5000 compute 1086091
+P2 +29.663 | finalized in slot 809853 fee 5000 compute 1176938
+P2 +29.664 | the signers are shown after 1.7 seconds
+P- +30.325 | -- relay changed one bit of person 2's signature and made its check again with the link key
+P1 +30.434 | the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: missing required signature for instruction; 3 log messages:
+P1 +30.435 |   Program H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b invoke [1]
+P1 +30.436 |   Program H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b consumed 428038 of 1400000 compute units
+P1 +30.437 |   Program H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b failed: missing required signature for instruction
+P1 +30.437 | 
+P1 +30.947 | sent a3f969366b74ee61719dd342ec3c24a00c4fbda27fc28f55aa0293a6b5b06959 (1114 bytes)
+P1 +31.048 | error: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: missing required signature for instruction; 3 log messages:
+P1 +31.048 |   Program H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b invoke [1]
+P1 +31.049 |   Program H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b consumed 428038 of 1400000 compute units
+P1 +31.050 |   Program H5H3UEvZwYGYvgTqiat9UvSQNn3Q69bB3bEdqVUGKh4b failed: missing required signature for instruction
+P1 +31.050 | 
+P1 +31.051 | finalized in slot 809862 fee 5000 compute 177239
+P1 +31.051 | 9xXqFwzjboNUBVE52N1hkXRTGgLK4NS9E48Lu557zHPZ moved to a new key, the key that was shown signs for nothing more
+P1 +31.061 | exit 1
+P2 +39.599 | the transaction did not land: the other person did not answer in 9 seconds
+P2 +40.275 | sent 6a2dc5689414a2f3680c67e5eea69fbe178f37676f6c904b5ae2f0f44a8155ca (687 bytes)
+P2 +40.942 | finalized in slot 809908 fee 5000 compute 430261
+P2 +40.943 | E6scUqRwmoghMNSMjEgu9EtiAaAYxz6mGuNLkaAGcEKx moved to a new key, the key that was shown signs for nothing more
+P2 +40.943 | error: the other person did not answer in 9 seconds
+P2 +40.954 | exit 1
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.1:7100 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> [relay: drop2] 2026-12-25T10:31:43Z
+P2 +1.107 | waiting for the other person on port 7000
+P2 +2.487 | the other person is connected
+P1 +3.363 | round 35130446 does not open the tunnel
+P1 +5.021 | round 35130447 does not open the tunnel
+P1 +8.117 | round 35130448 does not open the tunnel
+P1 +11.198 | round 35130449 does not open the tunnel
+P1 +14.988 | round 35130450 does not open the tunnel
+P1 +18.093 | round 35130451 does not open the tunnel
+P1 +21.222 | round 35130452 does not open the tunnel
+P1 +24.331 | round 35130453 does not open the tunnel
+P1 +27.420 | round 35130454 does not open the tunnel
+P1 +31.224 | round 35130455 does not open the tunnel
+P1 +34.316 | round 35130456 does not open the tunnel
+P1 +37.405 | round 35130457 does not open the tunnel
+P1 +40.492 | round 35130458 does not open the tunnel
+P1 +43.596 | round 35130459 does not open the tunnel
+P1 +47.409 | round 35130460 opens the tunnel
+P2 +48.565 | round 35130460 opens the tunnel
+P- +48.569 | -- relay holds back a message of kind 1 from person 2 and every one after it
+P2 +48.630 | person 2 draws account 2 (mayo2)
+P2 +48.743 | sent 7d53a92b887f4fc588178522170cb307b4b8d275cc789a064f26a0a93de6eec4 (3225 bytes)
+P2 +49.399 | finalized in slot 810150 fee 5000 compute 965315
+P2 +49.583 | sent d11ee41ecd32fab144709eba50d914e2e9414b8852c04e56f6eab269ee6543e3 (297 bytes)
+P2 +49.585 | sent cdb0dedb085431ef7423118e7317c3534a28bdce2c792ea2c80c3e1cfa1fc91e (297 bytes)
+P2 +49.592 | sent 68d007e4fc17028b6ede470df053957b7505c75751ca278909a37efb8cc74caf (297 bytes)
+P2 +49.603 | sent 6b0ce91bab23d65d0c14c0216e4da7f3bc90b858cf1ac9def620b6c5ba10ccdc (297 bytes)
+P2 +49.631 | sent 43310de54bd2dd46010eba377276e6cc667e14592b4b98b8cab3fabed5eaa178 (297 bytes)
+P2 +50.225 | finalized in slot 810154 fee 5000 compute 1213362
+P2 +50.229 | finalized in slot 810154 fee 5000 compute 1206464
+P2 +50.235 | finalized in slot 810154 fee 5000 compute 1176938
+P2 +50.242 | finalized in slot 810154 fee 5000 compute 1201253
+P2 +50.278 | finalized in slot 810154 fee 5000 compute 1086091
+P2 +50.279 | the signers are shown after 1.6 seconds
+P1 +56.487 | error: the other person did not answer in 9 seconds
+P2 +56.487 | the transaction did not land: connection aborted
+P1 +56.499 | exit 1
+P2 +56.932 | sent 0429a142d3a8b4964881cd8745112f05b9d5bb51888c3dc439b77aaa3f02bc8c (687 bytes)
+P2 +57.579 | finalized in slot 810190 fee 5000 compute 427327
+P2 +57.580 | 7YcMMS2QVoreo9RsP9KeRLXxPycjhYpoJ8UWcT1Uov1K moved to a new key, the key that was shown signs for nothing more
+P2 +57.581 | error: connection aborted
+P2 +57.595 | exit 1
+== vt tunnel manual 1000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 xmss --as 2 --listen 7000 --to <payer 1> 2026-12-25T10:32:38Z
+P2 +1.717 | waiting for the other person on port 7000
+P2 +3.695 | the other person is connected
+P2 +3.795 | sent 946be7f84b89c558baa4dbd88b71989ab84c753eca69c1ed776dfcb63c86092c (331 bytes)
+P2 +3.892 | finalized in slot 810219 fee 5000 compute 2168
+P2 +3.892 | the signers are shown after 0.2 seconds
+P- +3.939 | -- machine 2 frozen by the driver
+P1 +124.446 | the transaction did not land: the other person did not answer in 120 seconds
+P1 +124.801 | error: the other person did not answer in 120 seconds
+P1 +124.814 | exit 1
+P2 +125.112 | the transaction did not land: AccountNotFound: pubkey=5XX3bJzwvSfmpzU6mWraw7a48a1oyGnrFwkUC2wxm8De: error sending request for url (https://edgenet.solana.com/)
+P- +125.125 | -- machine 2 running again
+P2 +125.610 | sent d61a89fbba62841406de1ee0ad04063f3aef147e813576f16a08f4a16c3b0dfd (1494 bytes)
+P2 +126.239 | finalized in slot 810814 fee 5000 compute 40979
+P2 +126.240 | 5XX3bJzwvSfmpzU6mWraw7a48a1oyGnrFwkUC2wxm8De moved to a new key, the key that was shown signs for nothing more
+P2 +126.240 | error: AccountNotFound: pubkey=5XX3bJzwvSfmpzU6mWraw7a48a1oyGnrFwkUC2wxm8De: error sending request for url (https://edgenet.solana.com/)
+P2 +126.252 | exit 1
+== vt --as 1 --connect 172.17.0.3:7000 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T10:34:36Z
+P2 +1.438 | waiting for the other person on port 7000
+P2 +121.453 | error: the other person did not answer in 120 seconds
+P2 +121.474 | exit 1
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.1:7100 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> [relay: check-bit] 2026-12-25T10:36:28Z
+P2 +1.110 | waiting for the other person on port 7000
+P2 +2.721 | the other person is connected
+P1 +3.646 | round 35130541 does not open the tunnel
+P1 +3.869 | round 35130542 does not open the tunnel
+P1 +7.659 | round 35130543 does not open the tunnel
+P1 +10.734 | round 35130544 does not open the tunnel
+P1 +13.811 | round 35130545 does not open the tunnel
+P1 +16.887 | round 35130546 does not open the tunnel
+P1 +20.686 | round 35130547 does not open the tunnel
+P1 +23.769 | round 35130548 does not open the tunnel
+P1 +26.850 | round 35130549 does not open the tunnel
+P1 +29.932 | round 35130550 does not open the tunnel
+P1 +33.010 | round 35130551 does not open the tunnel
+P1 +36.813 | round 35130552 does not open the tunnel
+P1 +39.911 | round 35130553 opens the tunnel
+P- +39.917 | -- relay changed one bit of person 1's first message and left its check as it was
+P2 +39.920 | error: invalid data
+P1 +39.922 | error: connection aborted
+P2 +39.938 | exit 1
+P1 +39.941 | exit 1
+== vt tunnel manual 1000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.1:7100 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> [relay: check-bit] 2026-12-25T10:37:07Z
+P2 +1.544 | waiting for the other person on port 7000
+P- +3.643 | -- relay changed one bit of person 1's first message and left its check as it was
+P2 +3.644 | the other person is connected
+P2 +3.645 | error: invalid data
+P1 +3.646 | the transaction did not land: connection aborted
+P2 +3.654 | exit 1
+P1 +3.935 | error: connection aborted
+P1 +3.945 | exit 1
+== vt tunnel manual 1000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.1:7100 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> [relay: record] 2026-12-25T10:37:12Z
+P2 +1.726 | waiting for the other person on port 7000
+P2 +4.112 | the other person is connected
+P2 +4.224 | sent b54c1307e04bf1e1795340c9b0107719417f8e529043fc52a3637f3f60ee788b (1620 bytes)
+P2 +4.885 | finalized in slot 811664 fee 5000 compute 1115280
+P2 +4.886 | the signers are shown after 0.8 seconds
+P1 +5.240 | sent dc0191af3d62bd0e042f0da64b969866320b4289fa17ff8bd61ab87ca1d7fffb (1310 bytes)
+P1 +5.260 | sent 4bb688b44a1afd49e5aae048de523cf529debdce7313587ce546506a8405424f (331 bytes)
+P1 +5.895 | finalized in slot 811669 fee 5000 compute 2662
+P1 +5.901 | finalized in slot 811669 fee 5000 compute 2168
+P1 +5.901 | the signers are shown after 1.8 seconds
+P1 +6.296 | sent 987b362a611047ea21601e9043e8daf381d54ef179db5655e71e8105d7684aab (4878 bytes)
+P2 +6.870 | exit 0
+P1 +6.931 | finalized in slot 811674 fee 5000 compute 485098
+P1 +6.945 | exit 0
+== vt [a stranger that says no fresh bytes] || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T10:37:18Z
+P2 +1.583 | waiting for the other person on port 7000
+P- +1.808 | -- the stranger sends a first message as it crossed before the link had a key
+P2 +1.826 | error: invalid data
+P2 +1.834 | exit 1
+== vt [a stranger without the link key] || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T10:37:20Z
+P2 +1.550 | waiting for the other person on port 7000
+P- +1.814 | -- the stranger says fresh bytes, then sends a first message with a check made under a key of its own
+P2 +1.815 | the other person is connected
+P2 +1.816 | error: invalid data
+P2 +1.823 | exit 1
+== vt [the first bytes of an earlier run sent again] || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> 2026-12-25T10:37:22Z
+P2 +1.578 | waiting for the other person on port 7000
+P- +1.830 | -- the stranger sends the 187 bytes person 1's side sent first in the run before
+P2 +1.842 | error: invalid data
+P2 +1.842 | the other person is connected
+P2 +1.849 | exit 1
+== vt tunnel manual 1000000 --people 2 --person1 mldsa44 --as 1 --connect 172.17.0.1:7100 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> [relay: valid] 2026-12-25T10:37:27Z
+P2 +1.664 | waiting for the other person on port 7000
+P2 +3.585 | the other person is connected
+P2 +3.692 | sent 95ed9a6264900228ba6c71f50c1692d2a88ec0ae50ed439b55995cb3adcfa19c (1620 bytes)
+P2 +4.346 | finalized in slot 811744 fee 5000 compute 1115493
+P2 +4.346 | the signers are shown after 0.8 seconds
+P1 +4.688 | sent 13c4138037986680a7097d9d2930280e48467b3daa4e3808e7d17b29cb594585 (1620 bytes)
+P1 +4.702 | sent 1bdec490704245e812f9be54c4a6522ceb8c4df1990ee98f370101b2c00552c4 (1620 bytes)
+P1 +4.785 | finalized in slot 811748 fee 5000 compute 1115253
+P1 +5.353 | finalized in slot 811749 fee 5000 compute 1115351
+P1 +5.354 | the signers are shown after 1.8 seconds
+P- +5.546 | -- relay changed the last valid slot in person 1's message to 911713 and made its check again with the link key
+P2 +5.750 | the transaction did not land: invalid data
+P2 +6.019 | sent 0571fa93a871712e153e590d738b22695dac3965eb7adb68b839a148c2c298c7 (2836 bytes)
+P1 +6.670 | the transaction did not land: connection aborted
+P2 +6.673 | finalized in slot 811755 fee 5000 compute 263274
+P2 +6.673 | 5XX3bJzwvSfmpzU6mWraw7a48a1oyGnrFwkUC2wxm8De moved to a new key, the key that was shown signs for nothing more
+P2 +6.674 | error: invalid data
+P2 +6.681 | exit 1
+P1 +6.970 | sent 17ae6e3a343776bb6f9d945ac2500f2c9bfcb16368b99c6d208238ef3dbd96e1 (2868 bytes)
+P1 +7.616 | finalized in slot 811759 fee 5000 compute 263363
+P1 +7.617 | 7MDFHbAAjEmpbhthjoH41r6S5P7dGe8WkBwzoXMKcsNx moved to a new key, the key that was shown signs for nothing more
+P1 +7.909 | sent 178be50f60ed11f16b13bc3310c7f0a6cbe5d4161ff94bdf69c543f9ef4061b6 (2868 bytes)
+P1 +8.558 | error: connection aborted
+P1 +8.559 | finalized in slot 811764 fee 5000 compute 263163
+P1 +8.560 | J9Gy6tPtjEiwsgiJa5wArx89ZRhrARQhdVCfwx7Y72Rx moved to a new key, the key that was shown signs for nothing more
+P1 +8.574 | exit 1
+== vt tunnel manual 1000000 --people 2 --person1 falcon512 --as 1 --connect 172.17.0.1:7100 || tunnel manual 1000000 --people 2 --person2 mldsa44 --as 2 --listen 7000 --to <payer 1> [relay: valid] 2026-12-25T10:37:39Z
+P2 +1.597 | waiting for the other person on port 7000
+P2 +3.736 | the other person is connected
+P2 +3.931 | sent e80ea1f35c6856c2bd95fc4d530593db459eff6650d35f080fb3d51735fb45a3 (1620 bytes)
+P2 +4.586 | finalized in slot 811803 fee 5000 compute 1115219
+P2 +4.587 | the signers are shown after 0.8 seconds
+P1 +4.957 | sent 49b90dfe52aeaa395c986092a322c14e98a8a2d540e254614301b8fa7e83f73d (1310 bytes)
+P1 +4.969 | sent 993ac64c86d2e4bd872905461ca8fc6983aa0445c9cb9493083aca57cd9cca9c (3225 bytes)
+P1 +5.615 | finalized in slot 811808 fee 5000 compute 2662
+P1 +5.622 | finalized in slot 811808 fee 5000 compute 965315
+P1 +5.738 | sent b5ff12650aa897dd45156d801862a9c59e96d0ddd4fe6b1f77ee3aeb3f5bfa72 (297 bytes)
+P1 +5.755 | sent 2af0b193ed48694553dd177b44799c7aa1cde551b2650449da6378e0e5e2cf6a (297 bytes)
+P1 +5.779 | sent 1ad836e0e82baab6544aae386284ba04ccd9850073af5bc432c068d5f0f814af (297 bytes)
+P1 +5.780 | sent 2cea1de818362e6dec4a370468c08abbe75bc0f49459a6d0a7373f8be72c2875 (297 bytes)
+P1 +5.783 | sent 42f36971c989c8a0a84007cb931dd42f5e2634c01453e135015a7ae6301a1a3d (297 bytes)
+P1 +6.391 | finalized in slot 811812 fee 5000 compute 1206464
+P1 +6.392 | finalized in slot 811812 fee 5000 compute 1201253
+P1 +6.424 | finalized in slot 811812 fee 5000 compute 1176938
+P1 +6.424 | finalized in slot 811812 fee 5000 compute 1086091
+P1 +6.425 | finalized in slot 811812 fee 5000 compute 1213362
+P1 +6.425 | the signers are shown after 2.7 seconds
+P- +6.711 | -- relay changed the last valid slot in person 1's message to 18446744073709551615 and made its check again with the link key
+P2 +7.293 | the transaction did not land: invalid data
+P2 +7.763 | sent 80864a3592d58cc98d18d3e4edbaa7962965f6e92416f02f005b559ef9ad1f95 (2868 bytes)
+P2 +8.412 | error: invalid data
+P2 +8.414 | finalized in slot 811822 fee 5000 compute 263233
+P2 +8.415 | 5XX3bJzwvSfmpzU6mWraw7a48a1oyGnrFwkUC2wxm8De moved to a new key, the key that was shown signs for nothing more
+P1 +8.419 | the transaction did not land: connection aborted
+P2 +8.425 | exit 1
+P1 +8.660 | sent 9d148b4624ee97b5fe008253712e2e327b2b131af71dad374f64e8052de91a2d (1114 bytes)
+P1 +9.303 | finalized in slot 811826 fee 5000 compute 167455
+P1 +9.304 | 7MDFHbAAjEmpbhthjoH41r6S5P7dGe8WkBwzoXMKcsNx moved to a new key, the key that was shown signs for nothing more
+P1 +9.990 | sent 37e8de34a8fb4e34838bf6874e882ccd0e5ab01fa1e86ce5ef31f39e3685ef9c (655 bytes)
+P1 +10.640 | finalized in slot 811833 fee 5000 compute 428669
+P1 +10.640 | J9Gy6tPtjEiwsgiJa5wArx89ZRhrARQhdVCfwx7Y72Rx moved to a new key, the key that was shown signs for nothing more
+P1 +10.641 | error: connection aborted
+P1 +10.654 | exit 1
+== vt tunnel manual 1000000 --people 2 --person1 xmss --as 1 --connect 172.17.0.1:7100 || tunnel manual 1000000 --people 2 --person2 xmss --as 2 --listen 7000 --to <payer 1> [relay: valid] 2026-12-25T10:37:52Z
+P2 +2.005 | waiting for the other person on port 7000
+P2 +3.943 | the other person is connected
+P2 +4.058 | sent 6e0be58ae3073353fb5310219f1b8bcd062763385b6c947d535daf32d82a02a5 (331 bytes)
+P2 +4.712 | finalized in slot 811879 fee 5000 compute 2168
+P2 +4.713 | the signers are shown after 0.8 seconds
+P1 +4.939 | sent 66d2ba076db1400291039af1906aca51f28184ab6056c2673df8d3b0f9b3a61e (331 bytes)
+P1 +4.972 | sent 91e698444fa593d5556de7fae1970da6e91529374b9d18cbc1e9c09d54a6a6f0 (3225 bytes)
+P1 +5.584 | finalized in slot 811884 fee 5000 compute 2168
+P1 +5.609 | finalized in slot 811884 fee 5000 compute 965315
+P1 +5.708 | sent cf8d818e3515a51ab71f1cd90c82c1739043788a19e479d7a747203677d1e2c1 (297 bytes)
+P1 +5.718 | sent 39237e75918ba02a232246b6e0ab40958813423b93060754e09c2e9b0af29fce (297 bytes)
+P1 +5.727 | sent 9faec0e946b16af131328ca50bfe770d462cb9bef44641207144b3942d6cb628 (297 bytes)
+P1 +5.746 | sent 4ed9b599536cc2717f839806bb2c02cf480811216cbb38b05592eeae5a03d5c0 (297 bytes)
+P1 +5.767 | sent e1a2b7d6ad512db28d9887d5e1f2b3c661d35ed0724090886e7eb43a4e5ec2b1 (297 bytes)
+P1 +6.357 | finalized in slot 811887 fee 5000 compute 1206464
+P1 +6.362 | finalized in slot 811887 fee 5000 compute 1213362
+P1 +6.372 | finalized in slot 811887 fee 5000 compute 1201253
+P1 +6.373 | finalized in slot 811888 fee 5000 compute 1176938
+P1 +6.412 | finalized in slot 811888 fee 5000 compute 1086091
+P1 +6.412 | the signers are shown after 2.5 seconds
+P- +6.669 | -- relay changed the last valid slot in person 1's message to 812156 and made its check again with the link key
+P2 +6.970 | the transaction did not land: invalid data
+P2 +7.309 | sent f1c54dc03d2739f1165c8070fc7bdd33e56ad649a70647cae76ef2a8aa0e9f1f (1494 bytes)
+P2 +7.960 | finalized in slot 811895 fee 5000 compute 40975
+P2 +7.962 | 5XX3bJzwvSfmpzU6mWraw7a48a1oyGnrFwkUC2wxm8De moved to a new key, the key that was shown signs for nothing more
+P2 +7.962 | error: invalid data
+P1 +7.963 | the transaction did not land: connection aborted
+P2 +7.974 | exit 1
+P1 +8.323 | sent 1f04ea19ceda98c739b84a63dd2e490310312aa86f3166bd6f8c6dc29aad6af7 (1494 bytes)
+P1 +8.975 | finalized in slot 811900 fee 5000 compute 40982
+P1 +8.976 | 9xXqFwzjboNUBVE52N1hkXRTGgLK4NS9E48Lu557zHPZ moved to a new key, the key that was shown signs for nothing more
+P1 +9.390 | sent 565cd0873119c6a4035607b26637468034d0a2bd47d996e7dc939c20d9d9adbe (687 bytes)
+P1 +9.766 | finalized in slot 811905 fee 5000 compute 433773
+P1 +9.768 | J9Gy6tPtjEiwsgiJa5wArx89ZRhrARQhdVCfwx7Y72Rx moved to a new key, the key that was shown signs for nothing more
+P1 +9.769 | error: connection aborted
+P1 +9.789 | exit 1
+== vt tunnel moment 1000000 --people 2 --as 1 --connect 172.17.0.1:7100 || tunnel moment 1000000 --people 2 --as 2 --listen 7000 --to <payer 1> [relay: hold1] 2026-12-25T10:38:02Z
+P2 +1.067 | waiting for the other person on port 7000
+P2 +2.273 | the other person is connected
+P1 +3.182 | round 35130572 does not open the tunnel
+P1 +3.410 | round 35130573 does not open the tunnel
+P1 +7.238 | round 35130574 does not open the tunnel
+P1 +10.324 | round 35130575 does not open the tunnel
+P1 +13.422 | round 35130576 does not open the tunnel
+P1 +16.516 | round 35130577 does not open the tunnel
+P1 +19.610 | round 35130578 does not open the tunnel
+P1 +23.414 | round 35130579 does not open the tunnel
+P1 +26.502 | round 35130580 does not open the tunnel
+P1 +29.593 | round 35130581 does not open the tunnel
+P1 +32.687 | round 35130582 does not open the tunnel
+P1 +35.782 | round 35130583 does not open the tunnel
+P1 +39.620 | round 35130584 does not open the tunnel
+P1 +42.729 | round 35130585 does not open the tunnel
+P1 +45.823 | round 35130586 does not open the tunnel
+P1 +48.924 | round 35130587 does not open the tunnel
+P1 +52.021 | round 35130588 does not open the tunnel
+P1 +55.850 | round 35130589 does not open the tunnel
+P1 +58.927 | round 35130590 does not open the tunnel
+P1 +62.008 | round 35130591 does not open the tunnel
+P1 +65.113 | round 35130592 does not open the tunnel
+P1 +68.230 | round 35130593 does not open the tunnel
+P1 +72.048 | round 35130594 does not open the tunnel
+P1 +75.139 | round 35130595 does not open the tunnel
+P1 +78.230 | round 35130596 opens the tunnel
+P- +78.233 | -- relay holds person 1's first message back for 15 seconds, then passes it on unchanged
+P1 +87.466 | error: the other person did not answer in 9 seconds
+P1 +87.503 | exit 1
+P2 +94.355 | error: round 35130596 does not open the tunnel
+P2 +94.371 | exit 1

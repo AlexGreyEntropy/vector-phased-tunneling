@@ -1,0 +1,33 @@
+== vt tunnel manual 1000000 --people 1 --person1 xmss 2026-12-25T16:37:44Z
+sent b64028cd76fb691bf61a15a1df9aa7167472b7cf7b52ae7666f5916dba14d0a6 (331 bytes)
+sent 3e7c5f713ace23821889681a0c551055613a5b14fc5eb2da9e3c6960200ed6a0 (331 bytes)
+finalized in slot 925460 fee 5000 compute 2168
+finalized in slot 925460 fee 5000 compute 2168
+the signers are shown after 0.8 seconds
+-- killed by the driver 2026-12-25T16:37:47Z
+exit -9
+== vt tunnel manual 1000000 --people 1 --person1 xmss 2026-12-25T16:37:47Z
+sent 931965c430e42bd2988d87f5ca5e7c1cc85bbb27530af17be0a5273bd3ba1c85 (1494 bytes)
+finalized in slot 925466 fee 5000 compute 40973
+43raaT2FAm6MoZcV6CSftESxCduvazmqJ8oGs9VraoAU moved to a new key, the key that was shown signs for nothing more
+sent c7016706dfde5571c7e977b42cc79c50ba50f9118521917460ce8dc1efd97205 (1494 bytes)
+finalized in slot 925472 fee 5000 compute 40981
+471y3SBY5ZVaTitWeMu5gnRKv8iUbTkNjVGNnAZXywuK moved to a new key, the key that was shown signs for nothing more
+sent 919c127422b651369494efc3defc1084a3abe658643eeec7455e674995bfde77 (331 bytes)
+sent 519b749f0a25f206341a2991c30c6e0127bff099d6af1033f9f2daeb9de1eadc (3225 bytes)
+finalized in slot 925478 fee 5000 compute 2168
+finalized in slot 925478 fee 5000 compute 965315
+sent 3678c9b177c1cc13fcfe7811ac843fac1e863aa378432cb94956c7f4344dc010 (297 bytes)
+sent d02250fc911ddd9d2fc214338ad0a1432e5387c4f01fb9cbd20419a88324ef16 (297 bytes)
+sent bd195d5e92f5ff2b9f7c76a2972f8ebc89960a44b5e1441bc83a674fbe0bfef2 (297 bytes)
+sent 22baff06b9bbba4d06f07d0cf3dd77622769b94c7fab01e08b3242cdcf69fc3a (297 bytes)
+sent 3609efa9df441eb338b61601bf8f20dee68d38d978308fae5b67a61105b453ca (297 bytes)
+finalized in slot 925482 fee 5000 compute 1180041
+finalized in slot 925482 fee 5000 compute 1203864
+finalized in slot 925482 fee 5000 compute 1216301
+finalized in slot 925482 fee 5000 compute 1089356
+finalized in slot 925482 fee 5000 compute 1209239
+the signers are shown after 1.7 seconds
+sent 8ca6130b24109380591fbdd329158cbad5085711d5ecd00c3978433a845c9abd (1912 bytes)
+finalized in slot 925487 fee 5000 compute 479669
+exit 0

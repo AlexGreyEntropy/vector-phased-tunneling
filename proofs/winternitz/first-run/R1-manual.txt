@@ -1,0 +1,3 @@
+== vt tunnel manual 1000000 --people 2 --person1 xmss --person2 falcon512 2026-12-27T03:59:17Z
+error: an XMSS account cannot sign beside a Winternitz key, since its leaf changes the signed message on every try: name another scheme
+exit 1 2026-12-27T03:59:17Z

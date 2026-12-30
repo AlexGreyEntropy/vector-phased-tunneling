@@ -1,0 +1,23 @@
+== cargo test --release --locked -p vector-tunneling-client --test live_tunnel -- --ignored --test-threads 1 --nocapture live_two_programs_must_each_say_the_word_for_its_own_account 2026-12-25T22:27:59Z
+   Compiling vector-tunneling-client v0.1.0 (client)
+    Finished `release` profile [optimized] target(s) in 1m 14s
+     Running tests/live_tunnel.rs (<target>/release/deps/live_tunnel-92db29d224724f67)
+
+running 1 test
+test live_two_programs_must_each_say_the_word_for_its_own_account ... landed 37b09566d17a17e649b1876fbfeae3edeb90c66eb81f17311d13d340b4f8b99c (319 bytes)
+landed 4215a88403e67aeaa6dab1ba48d85170465a5a1bd00db1a90cb25efde5c52393 (319 bytes)
+landed 554554fcf0e9d41ec9a7a2bbc1301d98cb30637d7a781cb79461d863397c5f7b (319 bytes)
+landed ee5e90bb0fe2d747e2d0475d1ddd8c2a8146546bd04ff66977a6f4ddaef8d3fa (319 bytes)
+landed 32d37c78c3149bd8d28df9217baf1dc7491155001273a5406fa2c9601c677b42 (319 bytes)
+landed 6be16284dfb105eafb38078bd7566b37238294dd1924ab66bd43f24687428f6e (319 bytes)
+landed 728b6ecd49df6e54dfef0b7fe2afd73d0885023cd7477497effd31364a0e9a2e (319 bytes)
+round 35144800 draws accounts [0, 2]
+at a moment: each program's own word, then no word, then each word said by the other program
+simulated: null
+simulated: {"InstructionError":[0,"MissingRequiredSignature"]}
+simulated: {"InstructionError":[2,"MissingRequiredSignature"]}
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 14.32s
+
+exit 0 end 2026-12-25T22:29:26Z

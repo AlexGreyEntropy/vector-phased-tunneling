@@ -1,0 +1,29 @@
+2026-12-28T00:30:37Z phase two starts
+2026-12-28T00:30:37Z payer 2 holds 45549593760 lamports before: two processes (start 45549593760, spent so far 0 of the approved 14541121600)
+2026-12-28T00:30:51Z two-person1 exit 0 (is not encrypted; is not encrypted; is not encrypted; is not encrypted; is not encrypted; is not encrypted; is not encrypted; is not encrypted; is not encrypted; is not encrypted; round 35204825 opens for person 2; is not encrypted; step 2 of 3 landed in slot 1984026, 0 slots after its window opened; step 3 of 3 landed in slot 1984037, 1 slots after its window opened; from the first round to finalized: 10.4 seconds)
+2026-12-28T00:30:51Z two-person2 exit 0 (is not encrypted; is not encrypted; is not encrypted; is not encrypted; is not encrypted; is not encrypted; is not encrypted; is not encrypted; round 35204825 opens for person 2; is not encrypted; step 1 of 3 landed; step 2 of 3 landed; step 3 of 3 landed)
+2026-12-28T00:30:51Z phase two done
+2026-12-28T00:30:51Z phase finish starts
+2026-12-28T00:30:51Z payer 2 holds 45550568760 lamports before: vt tunnel moment 1000000 --people 2 (start 45549593760, spent so far -975000 of the approved 14541121600)
+2026-12-28T00:31:03Z the process of the second step was stopped after it
+2026-12-28T00:31:04Z payer 2 holds 45550548760 lamports before: vt tunnel finish 1000000 --people 2 (start 45549593760, spent so far -955000 of the approved 14541121600)
+2026-12-28T00:31:08Z vt tunnel finish: exit 0
+2026-12-28T00:31:08Z phase finish done
+2026-12-28T00:31:08Z phase manual starts
+2026-12-28T00:31:08Z least cost to show now: person 1 mayo2, person 2 mldsa44 (p1-0 mayo2 lamports 855244800; p1-1 mldsa44 lamports 153788160; p1-2 falcon512 lamports 855244800; p1-3 falcon512 lamports 8797440; p2-0 mldsa44 lamports 855244800; p2-1 mldsa44 lamports 855244800; p2-2 mayo2 lamports 855244800; p2-3 falcon512 lamports 153788160)
+2026-12-28T00:31:09Z payer 2 holds 45551513760 lamports before: vt tunnel manual 1000000 --people 2 --person1 mayo2 --person2 mldsa44 (start 45549593760, spent so far -1920000 of the approved 14541121600)
+2026-12-28T00:31:17Z vt tunnel manual: exit 0
+2026-12-28T00:31:17Z phase manual done
+2026-12-28T00:31:17Z phase recover starts
+2026-12-28T00:31:17Z least cost to show now: person 1 mldsa44, person 2 mldsa44 (p1-0 mldsa44 lamports 855244800; p1-1 mldsa44 lamports 153788160; p1-2 falcon512 lamports 855244800; p1-3 falcon512 lamports 8797440; p2-0 mldsa44 lamports 855244800; p2-1 mldsa44 lamports 855244800; p2-2 mayo2 lamports 855244800; p2-3 falcon512 lamports 153788160)
+2026-12-28T00:31:17Z payer 2 holds 45552468760 lamports before: vt tunnel recover --people 2 --person1 mldsa44 --person2 mldsa44 (start 45549593760, spent so far -2875000 of the approved 14541121600)
+2026-12-28T00:31:23Z vt tunnel recover: exit 0; key 4 is now EQhWHDugtESEn2GWV3Rcq9y8LBcjnUgENSdRhb1HLRue
+2026-12-28T00:31:23Z phase recover done
+2026-12-28T00:31:23Z phase live1 starts
+2026-12-28T00:31:22Z payer 2 holds 45552448760 lamports before: live test live_the_moment_path_refuses_the_other_order_a_signer_that_stays_and_a_closed_window (start 45549593760, spent so far -2855000 of the approved 14541121600)
+2026-12-28T00:32:03Z live test live_the_moment_path_refuses_the_other_order_a_signer_that_stays_and_a_closed_window: exit 0
+2026-12-28T00:32:03Z phase live1 done
+2026-12-28T00:32:03Z phase live2 starts
+2026-12-28T00:32:03Z payer 2 holds 45552428760 lamports before: live test live_without_a_round_the_tunnel_refuses_a_missing_key_a_signer_that_stays_and_a_recovery_that_acts (start 45549593760, spent so far -2835000 of the approved 14541121600)
+2026-12-28T00:32:19Z live test live_without_a_round_the_tunnel_refuses_a_missing_key_a_signer_that_stays_and_a_recovery_that_acts: exit 0
+2026-12-28T00:32:19Z phase live2 done

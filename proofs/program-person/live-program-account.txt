@@ -1,0 +1,29 @@
+== cargo test --release --locked -p vector-tunneling-client --test live_tunnel -- --ignored --test-threads 1 --nocapture live_the_account_of_a_program_cannot_be_moved_to_the_key_of_someone_else 2026-12-25T16:58:55Z
+   Compiling solana-version v4.3.0
+   Compiling solana-rpc-client-types v4.3.0
+   Compiling solana-rpc-client-api v4.3.0
+   Compiling solana-rpc-client v4.3.0
+   Compiling vector-signer v0.2.0-rc.2 (vendor/blueshift/vector/sdk/rust)
+   Compiling vector-mldsa44 v0.1.0-rc.2 (vendor/blueshift/vector-mldsa44/sdk)
+   Compiling vector-falcon512 v0.1.0-rc.2 (vendor/blueshift/vector-falcon512/sdk)
+   Compiling vector-tunneling-sdk v0.1.0 (sdk)
+   Compiling vector-mayo2 v0.1.0-rc.2 (vendor/blueshift/vector-mayo2/sdk)
+   Compiling vector-xmss v0.1.0-rc.2 (vendor/blueshift/vector-xmss/sdk)
+   Compiling vector-tunneling-client v0.1.0 (client)
+   Compiling vector-testing v0.2.0-rc.2 (vendor/blueshift/vector/crates/testing)
+    Finished `release` profile [optimized] target(s) in 2m 32s
+     Running tests/live_tunnel.rs (<target>/release/deps/live_tunnel-92db29d224724f67)
+
+running 1 test
+test live_the_account_of_a_program_cannot_be_moved_to_the_key_of_someone_else ... landed eb3ccebaac5b409dfa96c71bd4e769985bd7fb72ac5f11a5dd987118dce2ecb2 (319 bytes)
+EQxPfUoc54QmtYHzP4qU3ixjB93YtPNbCCcritgXTJ4m and 2JB1Bw3bKAt696gMtnwNfd6FFejFuiKZBy7AR3sJnZAh show their keys, the demo program with the bytes 0 and 1
+simulated: null
+simulated: {"InstructionError":[2,"MissingRequiredSignature"]}
+simulated: {"InstructionError":[2,"MissingRequiredSignature"]}
+simulated: {"InstructionError":[2,"MissingRequiredSignature"]}
+simulated: {"InstructionError":[0,{"Custom":1}]}
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 1.85s
+
+exit 0 end 2026-12-25T17:01:15Z

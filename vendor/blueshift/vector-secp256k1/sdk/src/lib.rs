@@ -1,0 +1,82 @@
+//! The SDK of the plain secp256k1 ECDSA verifier for Vector accounts.
+//!
+//! The identity is the sec1-compressed public key. A signature is the
+//! 64-byte `(r, s)`, with no recovery id, over the SHA-256 of
+//! `"vector:" || digest`.
+#![cfg_attr(not(feature = "client"), no_std)]
+
+use solana_address::declare_id;
+#[cfg(feature = "client")]
+use solana_address::Address;
+
+#[cfg(feature = "idl")]
+codama::codama_program!(name = "vector-secp256k1");
+// A placeholder until the program has its deployment key.
+declare_id!("HtkyeHb94mDqzQqNBaVwfVm5f8eGmfFqg6tpVyy6Vwv1");
+
+/// Length of the identity: the compressed public key.
+pub const IDENTITY_LEN: usize = 33;
+
+/// Length of a signature.
+pub const SIGNATURE_LEN: usize = 64;
+
+/// A compressed public key, for everything in `vector-signer`. Its private
+/// key signs the message, a 32-byte digest, without hashing it again.
+#[cfg(feature = "client")]
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Secp256k1 {
+    public_key: [u8; IDENTITY_LEN],
+}
+
+#[cfg(feature = "client")]
+impl Secp256k1 {
+    /// The key of `public_key`.
+    pub fn new(public_key: [u8; IDENTITY_LEN]) -> Self {
+        Self { public_key }
+    }
+}
+
+#[cfg(feature = "client")]
+impl vector_signer::Key for Secp256k1 {
+    type Update = ();
+
+    fn verifier(&self) -> Address {
+        ID
+    }
+
+    fn identity(&self) -> Vec<u8> {
+        self.public_key.to_vec()
+    }
+
+    fn update(&self, _: &()) -> Result<Vec<u8>, vector_signer::SignError> {
+        Ok(Vec::new())
+    }
+
+    fn signature_len(&self) -> usize {
+        SIGNATURE_LEN
+    }
+
+    fn message(&self, digest: &[u8; 32]) -> Vec<u8> {
+        vector_signer::signed_hash(digest).to_vec()
+    }
+}
+
+/// `Verify`, the program's one instruction, as the IDL has it:
+/// `vector_signer::execute` builds it. Check that the account's key signed
+/// `digest`. Vector's `Advance`, later in the transaction, checks that the
+/// digest is that transaction. The data is the signature alone: the key never
+/// changes, so the account's `state_len` is 0 and it has no state.
+#[allow(dead_code)]
+#[cfg_attr(
+    feature = "idl",
+    derive(codama::CodamaInstruction),
+    codama(account(name = "vector", docs = "The vector account, which stores the key")),
+    codama(account(
+        name = "digest",
+        docs = "The digest, as an address: no account is there"
+    ))
+)]
+struct Verify {
+    signature: [u8; 64],
+}
+const _: () = assert!(size_of::<Verify>() == SIGNATURE_LEN);

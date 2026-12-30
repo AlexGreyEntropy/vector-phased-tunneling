@@ -1,0 +1,67 @@
+2026-12-25T16:40:17Z PHASE setup begins
+2026-12-25T16:40:17Z vt binary sha256 98209b850730a0ffe9afe2167ab639b7ba606852c17dff1e63a604ba2f006330
+2026-12-25T16:40:17Z program key verifier 7xm5Qb6CxSv2svYDA9hxmDvg7y8rW1JszMGkXvUvumQK on Edgenet: last deployed in slot 714738, 10080 bytes
+2026-12-25T16:40:17Z demo program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A on Edgenet: last deployed in slot 831050, 8120 bytes
+2026-12-25T16:40:18Z payer 1 holds 1.97843444 SOL
+2026-12-25T16:40:18Z PHASE setup ends
+2026-12-25T16:40:18Z PHASE fund begins
+2026-12-25T16:40:19Z tunnel A funded with 30000000 lamports; payer 1 holds 1.94842944 SOL
+2026-12-25T16:40:20Z tunnel B funded with 30000000 lamports; payer 1 holds 1.91842444 SOL
+2026-12-25T16:40:20Z PHASE fund ends
+2026-12-25T16:40:20Z PHASE a-run begins
+2026-12-25T16:42:58Z a-moments run 1 landed: draws p1=3(mldsa44) p2=1(program), round to finalized 2.3 s
+2026-12-25T16:44:15Z a-moments run 2 landed: draws p1=1(mayo2) p2=2(program), round to finalized 3.0 s
+2026-12-25T16:44:18Z a-moments run 3 landed: draws p1=0(xmss) p2=3(program), round to finalized 1.9 s
+2026-12-25T16:44:57Z a-moments run 4 landed: draws p1=2(mldsa44) p2=3(program), round to finalized 1.5 s
+2026-12-25T16:45:14Z a-refusals: a moment for 2000001 lamports, over the program's limit: exit 1; the transaction did not land: True; Edgenet refused it at the program's word with the program's answer: True; exit 1: True; the program's account was drawn: True; no round to finalized: True => AS EXPECTED
+2026-12-25T16:45:14Z after the refused moment person 1's side moved its own shown account: True; the program's account was not moved: True
+2026-12-25T16:45:41Z a moment at the limit of 2000000 lamports: exit 0; it landed: True => AS EXPECTED
+2026-12-25T16:45:44Z the manual path with falcon512 for person 1: exit 0; it landed: True; finalized: True => AS EXPECTED
+2026-12-25T16:45:46Z the manual path for 2000001 lamports, over the limit: exit 1; the transaction did not land: True; Edgenet refused it at the program's word with the program's answer: True; exit 1: True => AS EXPECTED
+2026-12-25T16:45:51Z a recovery with the demo program as person 2: exit 1; the transaction did not land: True; Edgenet refused it at the program's word with the program's answer: True; exit 1: True; it did not say key 4 is now: True => AS EXPECTED
+2026-12-25T16:45:55Z a-moments run 1 landed: draws p1=3(mayo2) p2=1(program), round to finalized 2.4 s
+2026-12-25T16:45:55Z tunnel A done; payer 1 holds 1.07346824 SOL
+2026-12-25T16:45:55Z PHASE a-run ends
+2026-12-25T16:45:55Z PHASE b-run begins
+2026-12-25T16:47:11Z b-moments run 1 landed: draws p1=1(program), round to finalized 1.8 s
+2026-12-25T16:48:08Z b-moments run 2 landed: draws p1=1(program), round to finalized 1.8 s
+2026-12-25T16:48:45Z b-moments run 3 landed: draws p1=3(program), round to finalized 2.0 s
+2026-12-25T16:48:47Z b-refusals: a moment for 2000001 lamports, over the program's limit: exit 1; the transaction did not land: True; Edgenet refused it at the program's word with the program's answer: True; exit 1: True; the program's account was drawn: True; no round to finalized: True => AS EXPECTED
+2026-12-25T16:48:51Z the manual path with key 4 and the program alone: exit 0; it landed: True; finalized: True => AS EXPECTED
+2026-12-25T16:48:55Z b-moments run 1 landed: draws p1=3(program), round to finalized 1.7 s
+2026-12-25T16:48:55Z tunnel B done; payer 1 holds 1.07988824 SOL
+2026-12-25T16:48:55Z PHASE b-run ends
+2026-12-25T16:48:55Z PHASE collide begins
+2026-12-25T16:49:00Z collide round 1, both started together: tunnel A exit 1 (error: An account's data contents was invalid); tunnel B exit 0
+2026-12-25T16:49:05Z collide round 2, both started together: tunnel A exit 1 (error: An account's data contents was invalid); tunnel B exit 0
+2026-12-25T16:49:09Z collide round 3, both started together: tunnel A exit 1 (error: An account's data contents was invalid); tunnel B exit 0
+2026-12-25T16:49:10Z collide round 4, both started together: tunnel A exit 1 (error: An account's data contents was invalid); tunnel B exit 0
+2026-12-25T16:49:15Z collide round 5, both started together: tunnel A exit 1 (error: An account's data contents was invalid); tunnel B exit 0
+2026-12-25T16:49:15Z collide: in 0 of 5 rounds both tunnels landed
+2026-12-25T16:49:19Z after the rounds, tunnel A alone: exit 0
+2026-12-25T16:49:20Z after the rounds, tunnel B alone: exit 0
+2026-12-25T16:49:21Z payer 1 holds 1.09005324 SOL
+2026-12-25T16:49:21Z PHASE collide ends
+2026-12-25T20:20:41Z PHASE c-deploy begins
+2026-12-25T20:20:41Z vt binary sha256 98209b850730a0ffe9afe2167ab639b7ba606852c17dff1e63a604ba2f006330
+2026-12-25T20:20:41Z demo program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A on Edgenet: last deployed in slot 831050, 8120 bytes
+2026-12-25T20:20:41Z the same file, sha256 1dc5ca23e44cce44f41405072c3f52a0123e0505b538915085a64398f3f2dc8d, is deployed at a second address 88f2fyRfDP477KKPjvSvog3YAvkqyLAonpkg7gUATLuB; payer 1 holds 1.09191324 SOL
+2026-12-25T20:20:48Z demo program at its second address 88f2fyRfDP477KKPjvSvog3YAvkqyLAonpkg7gUATLuB on Edgenet: last deployed in slot 995861, 8120 bytes, equal byte for byte to the file; payer 1 holds 1.03298752 SOL
+2026-12-25T20:20:48Z PHASE c-deploy ends
+2026-12-25T20:21:05Z PHASE c-create begins
+2026-12-25T20:21:06Z tunnel C created: HiCL7h1AryDUYzeTU5U45nPh14vMNTxJhhusyVwjje7d; person 1 is the program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A and person 2 is the program 88f2fyRfDP477KKPjvSvog3YAvkqyLAonpkg7gUATLuB, kept in tunnel2.program1 and tunnel2.program2: True
+2026-12-25T20:21:07Z tunnel C funded with 30000000 lamports; payer 1 holds 0.99848832 SOL
+2026-12-25T20:21:07Z PHASE c-create ends
+2026-12-25T20:23:48Z PHASE c-run begins
+2026-12-25T20:24:20Z c-moments run 1 landed: draws p1=1(program) p2=1(program), round to finalized 1.5 s
+2026-12-25T20:24:48Z c-moments run 2 landed: draws p1=1(program) p2=3(program), round to finalized 1.8 s
+2026-12-25T20:25:06Z c-moments run 3 landed: draws p1=1(program) p2=1(program), round to finalized 1.8 s
+2026-12-25T20:28:33Z c-moments run 4 landed: draws p1=0(program) p2=3(program), round to finalized 1.9 s
+2026-12-25T20:30:14Z c-refusals: a moment for 2000001 lamports, over the limit of both programs: exit 1; the transaction did not land: True; Edgenet refused it at a program's word with the program's answer: True; exit 1: True; both drawn accounts are a program's: True; no account moved alone: True; no round to finalized: True => AS EXPECTED
+2026-12-25T20:30:16Z a moment at the limit of 2000000 lamports: exit 0; it landed: True => AS EXPECTED
+2026-12-25T20:30:19Z the manual path with key 4 and the first account of each program: exit 0; it landed: True; finalized: True => AS EXPECTED
+2026-12-25T20:30:21Z the manual path for 2000001 lamports, over the limit: exit 1; the transaction did not land: True; Edgenet refused it at a program's word with the program's answer: True; exit 1: True; key 4, whose key was shown, moved alone: True => AS EXPECTED
+2026-12-25T20:30:23Z a recovery with the demo program as both persons: exit 1; the transaction did not land: True; Edgenet refused it at a program's word with the program's answer: True; exit 1: True; it did not say key 4 is now: True => AS EXPECTED
+2026-12-25T20:30:26Z c-moments run 1 landed: draws p1=0(program) p2=0(program), round to finalized 1.0 s
+2026-12-25T20:30:26Z tunnel C done; payer 1 holds 0.69359676 SOL
+2026-12-25T20:30:26Z PHASE c-run ends

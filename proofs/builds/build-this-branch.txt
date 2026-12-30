@@ -1,0 +1,100 @@
+== this branch's two programs built again with cargo-build-sbf from a clean copy, start 2026-12-29T16:31:46Z
+-- the copy: the tracked files of this tree as they stood, copied with tar, into a new folder <copy> outside the repository: 579 files, and no target folder in it: 0 found
+-- run with CARGO_NET_OFFLINE=true, so cargo fetches nothing
+$ cargo-build-sbf --version
+cargo-build-sbf 4.5.0
+Default platform-tools: v1.57
+Default Rust: 1.95.0
+$ cargo-build-sbf --manifest-path verifier/Cargo.toml --arch v3
+[2026-12-29T16:31:50.160116353Z WARN  cargo_build_sbf] Package 'vector-tunneling-verifier' has two crate types defined: cdylib and lib. This setting precludes link-time optimizations (LTO). Use cdylib for programs to be deployed and rlib for packages to be imported by other programs as libraries.
+   Compiling five8_core v1.0.0
+   Compiling solana-define-syscall v5.4.0
+   Compiling solana-program-error v3.0.1
+   Compiling solana-nostd-sha256 v0.2.0
+   Compiling five8_const v1.0.0
+   Compiling five8 v1.0.0
+   Compiling solana-quicknet v0.4.0 (<copy>/quicknet)
+   Compiling solana-address v2.9.1
+   Compiling solana-account-view v3.0.0
+   Compiling solana-instruction-view v3.0.0
+   Compiling pinocchio v0.12.0
+   Compiling vector-interface v0.2.0-rc.2 (<copy>/vendor/blueshift/vector/crates/verifier)
+   Compiling vector-tunneling-sdk v0.1.0 (<copy>/sdk)
+   Compiling vector-tunneling-verifier v0.1.0 (<copy>/verifier)
+    Finished `release` profile [optimized] target(s) in 7.52s
+exit 0
+$ (cd vendor/blueshift/vector-winternitz && cargo-build-sbf --manifest-path program/Cargo.toml --arch v3 --sbf-out-dir target/deploy)
+[2026-12-29T16:31:58.651489773Z WARN  cargo_build_sbf] Package 'vector-winternitz-program' has two crate types defined: cdylib and lib. This setting precludes link-time optimizations (LTO). Use cdylib for programs to be deployed and rlib for packages to be imported by other programs as libraries.
+   Compiling five8_core v1.0.0
+   Compiling solana-define-syscall v5.4.0
+   Compiling solana-program-error v3.0.1
+   Compiling solana-winternitz v0.3.0
+   Compiling solana-nostd-sha256 v0.2.0
+   Compiling five8_const v1.0.0
+   Compiling five8 v1.0.0
+   Compiling solana-address v2.9.1
+   Compiling solana-account-view v3.0.0
+   Compiling solana-instruction-view v3.0.0
+   Compiling pinocchio v0.12.0
+   Compiling vector-winternitz v0.1.0-rc.1 (<copy>/vendor/blueshift/vector-winternitz/sdk)
+   Compiling vector-interface v0.2.0-rc.2 (<copy>/vendor/blueshift/vector/crates/verifier)
+   Compiling vector-winternitz-program v0.1.0-rc.1 (<copy>/vendor/blueshift/vector-winternitz/program)
+    Finished `release` profile [optimized] target(s) in 4.72s
+exit 0
+$ sha256sum target/deploy/vector_tunneling_verifier.so vendor/blueshift/vector-winternitz/target/deploy/vector_winternitz_program.so
+63d6bc800cdcbb3f2a3486032e1ec2af3dd492f808d08629e2e65ec30a97dfdc  target/deploy/vector_tunneling_verifier.so
+c0e49f3ba65698254f622e3bfb5dcf23af2a1f44ff5f8d2d5c887685af9113f7  vendor/blueshift/vector-winternitz/target/deploy/vector_winternitz_program.so
+$ stat -c '%s %n' target/deploy/vector_tunneling_verifier.so vendor/blueshift/vector-winternitz/target/deploy/vector_winternitz_program.so
+78088 target/deploy/vector_tunneling_verifier.so
+13352 vendor/blueshift/vector-winternitz/target/deploy/vector_winternitz_program.so
+== end 2026-12-29T16:32:00Z
+== the Winternitz verifier of the same copy, its target folder moved aside, seen at <repo> through a private bind mount, the repository itself untouched, start 2026-12-29T16:32:00Z
+-- the copy's own build stays aside: c0e49f3ba65698254f622e3bfb5dcf23af2a1f44ff5f8d2d5c887685af9113f7
+$ (cd vendor/blueshift/vector-winternitz && cargo-build-sbf --manifest-path program/Cargo.toml --arch v3 --sbf-out-dir target/deploy)
+[2026-12-29T16:32:01.559528937Z WARN  cargo_build_sbf] Package 'vector-winternitz-program' has two crate types defined: cdylib and lib. This setting precludes link-time optimizations (LTO). Use cdylib for programs to be deployed and rlib for packages to be imported by other programs as libraries.
+   Compiling five8_core v1.0.0
+   Compiling solana-define-syscall v5.4.0
+   Compiling solana-program-error v3.0.1
+   Compiling solana-nostd-sha256 v0.2.0
+   Compiling solana-winternitz v0.3.0
+   Compiling five8 v1.0.0
+   Compiling five8_const v1.0.0
+   Compiling solana-address v2.9.1
+   Compiling solana-account-view v3.0.0
+   Compiling solana-instruction-view v3.0.0
+   Compiling pinocchio v0.12.0
+   Compiling vector-winternitz v0.1.0-rc.1 (<repo>/vendor/blueshift/vector-winternitz/sdk)
+   Compiling vector-interface v0.2.0-rc.2 (<repo>/vendor/blueshift/vector/crates/verifier)
+   Compiling vector-winternitz-program v0.1.0-rc.1 (<repo>/vendor/blueshift/vector-winternitz/program)
+    Finished `release` profile [optimized] target(s) in 4.62s
+exit 0
+$ sha256sum vendor/blueshift/vector-winternitz/target/deploy/vector_winternitz_program.so
+c0e49f3ba65698254f622e3bfb5dcf23af2a1f44ff5f8d2d5c887685af9113f7  vendor/blueshift/vector-winternitz/target/deploy/vector_winternitz_program.so
+$ stat -c '%s %n' vendor/blueshift/vector-winternitz/target/deploy/vector_winternitz_program.so
+13352 vendor/blueshift/vector-winternitz/target/deploy/vector_winternitz_program.so
+== end 2026-12-29T16:32:06Z
+== the Winternitz verifier of the same copy, its target folder moved aside, seen at <another folder> through a private bind mount, the repository itself untouched, start 2026-12-29T16:32:06Z
+$ (cd vendor/blueshift/vector-winternitz && cargo-build-sbf --manifest-path program/Cargo.toml --arch v3 --sbf-out-dir target/deploy)
+[2026-12-29T16:32:07.023002019Z WARN  cargo_build_sbf] Package 'vector-winternitz-program' has two crate types defined: cdylib and lib. This setting precludes link-time optimizations (LTO). Use cdylib for programs to be deployed and rlib for packages to be imported by other programs as libraries.
+   Compiling five8_core v1.0.0
+   Compiling solana-define-syscall v5.4.0
+   Compiling solana-program-error v3.0.1
+   Compiling solana-nostd-sha256 v0.2.0
+   Compiling solana-winternitz v0.3.0
+   Compiling five8_const v1.0.0
+   Compiling five8 v1.0.0
+   Compiling solana-address v2.9.1
+   Compiling solana-account-view v3.0.0
+   Compiling solana-instruction-view v3.0.0
+   Compiling pinocchio v0.12.0
+   Compiling vector-winternitz v0.1.0-rc.1 (<another folder>/vendor/blueshift/vector-winternitz/sdk)
+   Compiling vector-interface v0.2.0-rc.2 (<another folder>/vendor/blueshift/vector/crates/verifier)
+   Compiling vector-winternitz-program v0.1.0-rc.1 (<another folder>/vendor/blueshift/vector-winternitz/program)
+    Finished `release` profile [optimized] target(s) in 4.46s
+exit 0
+$ sha256sum vendor/blueshift/vector-winternitz/target/deploy/vector_winternitz_program.so
+39b3656eaa008b56507193c9778964ce710530967d8d39f0fc830d9e3431fd69  vendor/blueshift/vector-winternitz/target/deploy/vector_winternitz_program.so
+$ stat -c '%s %n' vendor/blueshift/vector-winternitz/target/deploy/vector_winternitz_program.so
+13352 vendor/blueshift/vector-winternitz/target/deploy/vector_winternitz_program.so
+== end 2026-12-29T16:32:11Z
+-- compared with cmp: the tunnel verifier and the Winternitz verifier of the first build and the Winternitz verifier of the second are equal byte for byte to the two files whose deploy logs end with EQUAL byte for byte (deploy-stepped-verifier.txt, deploy-winternitz-verifier.txt), and the Winternitz verifier of the third build differs from its file in 844 bytes

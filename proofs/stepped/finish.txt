@@ -1,0 +1,43 @@
+== vt tunnel moment 1000000 --people 2 2026-12-27T06:20:41Z
+round 35183025 does not open the tunnel
+round 35183026 does not open the tunnel
+round 35183027 does not open the tunnel
+round 35183028 does not open the tunnel
+round 35183029 does not open the tunnel
+round 35183030 does not open the tunnel
+round 35183031 does not open the tunnel
+round 35183032 does not open the tunnel
+round 35183033 does not open the tunnel
+round 35183034 does not open the tunnel
+round 35183035 does not open the tunnel
+round 35183036 does not open the tunnel
+round 35183037 does not open the tunnel
+round 35183038 does not open the tunnel
+round 35183039 does not open the tunnel
+round 35183040 does not open the tunnel
+round 35183041 does not open the tunnel
+round 35183042 does not open the tunnel
+round 35183043 does not open the tunnel
+round 35183044 opens for person 2
+person 2 draws account 3 (mldsa44)
+sent 63136272ea4dcbe7a35b0735ee4ddcffdff705f6209a1714c098ad25510b9e3c (1620 bytes)
+finalized in slot 1640207 fee 5000 compute 1118950
+the signers are shown after 0.8 seconds
+sent 10c6be9aae063d8ebec0a8e337663ebf66405d7fadfb9dd46de1e8f5013274f1 (3387 bytes)
+finalized in slot 1640211 fee 5000 compute 528391
+step 1 of 3 landed
+person 1 draws account 3 (xmss)
+sent 318f326a75ae42828064d25cea7615a1e83542260113187c2898b80dee529e13 (331 bytes)
+finalized in slot 1640215 fee 5000 compute 2168
+sent c6acf2db9a2c8e70e9c12c26024bb1829e4793b927180bcc8e7ef5e8fdc50536 (2001 bytes)
+finalized in slot 1640245 fee 5000 compute 305967
+step 2 of 3 landed in slot 1640245, 0 slots after its window opened
+-- killed by the driver 2026-12-27T06:21:45Z
+exit -9 2026-12-27T06:21:45Z
+== vt tunnel finish 1000000 --people 2 2026-12-27T06:21:45Z
+sent c30a9071e9f3739234be2c03f16f532598d44987422e39682e26a0aeea5e7f4b (1620 bytes)
+finalized in slot 1640250 fee 5000 compute 1115391
+the signers are shown after 0.8 seconds
+sent cb7ca87257709c3ba1efa7972774f5dc09d09752a6a04b47a87505479bb43c52 (2997 bytes)
+finalized in slot 1640255 fee 5000 compute 269729
+exit 0 2026-12-27T06:21:47Z

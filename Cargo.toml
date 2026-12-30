@@ -1,0 +1,38 @@
+[workspace]
+resolver = "2"
+members = ["quicknet", "sdk", "verifier", "client", "reader", "program-key", "demo-limit"]
+exclude = ["vendor"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+solana-nostd-sha256 = { version = "0.2.0", features = ["static-syscalls"] }
+
+# what `solana-verify` builds with.
+[workspace.metadata.cli]
+solana = "4.3.0"
+
+[profile.release]
+overflow-checks = true
+lto = "fat"
+codegen-units = 1
+
+# the key derivation runs with its real settings in tests too, so it is built fast there.
+[profile.dev.package.scrypt]
+opt-level = 3
+
+[profile.dev.package.salsa20]
+opt-level = 3
+
+[profile.dev.package.pbkdf2]
+opt-level = 3
+
+# The client's Winternitz and XMSS key files are written by this copy, which encrypts them.
+[patch.crates-io]
+solana-winternitz = { path = "vendor/blueshift/solana-winternitz" }
+
+[workspace.lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }

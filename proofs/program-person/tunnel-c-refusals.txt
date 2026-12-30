@@ -1,0 +1,94 @@
+== vt tunnel moment 2000001 --people 2 2026-12-25T20:28:33Z
++1.145 | round 35142383 does not open the tunnel
++4.147 | round 35142384 does not open the tunnel
++7.126 | round 35142385 does not open the tunnel
++10.116 | round 35142386 does not open the tunnel
++13.117 | round 35142387 does not open the tunnel
++16.119 | round 35142388 does not open the tunnel
++19.127 | round 35142389 does not open the tunnel
++22.141 | round 35142390 does not open the tunnel
++25.158 | round 35142391 does not open the tunnel
++28.185 | round 35142392 does not open the tunnel
++31.200 | round 35142393 does not open the tunnel
++34.210 | round 35142394 does not open the tunnel
++37.202 | round 35142395 does not open the tunnel
++40.182 | round 35142396 does not open the tunnel
++43.178 | round 35142397 does not open the tunnel
++46.180 | round 35142398 does not open the tunnel
++49.186 | round 35142399 does not open the tunnel
++52.197 | round 35142400 does not open the tunnel
++55.213 | round 35142401 does not open the tunnel
++58.229 | round 35142402 does not open the tunnel
++61.250 | round 35142403 does not open the tunnel
++64.263 | round 35142404 does not open the tunnel
++67.275 | round 35142405 does not open the tunnel
++70.264 | round 35142406 does not open the tunnel
++73.253 | round 35142407 does not open the tunnel
++76.268 | round 35142408 does not open the tunnel
++79.274 | round 35142409 does not open the tunnel
++82.284 | round 35142410 does not open the tunnel
++85.297 | round 35142411 does not open the tunnel
++88.319 | round 35142412 does not open the tunnel
++91.346 | round 35142413 does not open the tunnel
++94.366 | round 35142414 does not open the tunnel
++97.400 | round 35142415 does not open the tunnel
++100.391 | round 35142416 opens the tunnel
++100.581 | person 1 draws account 3 (program)
++100.632 | person 2 draws account 1 (program)
++100.734 | sent 0797a79daee57f0bceeaf4fdf88ffd0ddc0cec8f14ccaf9118956531a33fef5c (319 bytes)
++100.836 | finalized in slot 998848 fee 5000 compute 2158
++100.837 | the signers are shown after 0.2 seconds
++101.146 | the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 log messages:
++101.146 |   Program 88f2fyRfDP477KKPjvSvog3YAvkqyLAonpkg7gUATLuB invoke [1]
++101.146 |   Program 88f2fyRfDP477KKPjvSvog3YAvkqyLAonpkg7gUATLuB consumed 1128 of 1400000 compute units
++101.146 |   Program 88f2fyRfDP477KKPjvSvog3YAvkqyLAonpkg7gUATLuB failed: custom program error: 0x1
++101.146 | 
++101.146 | error: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 log messages:
++101.147 |   Program 88f2fyRfDP477KKPjvSvog3YAvkqyLAonpkg7gUATLuB invoke [1]
++101.147 |   Program 88f2fyRfDP477KKPjvSvog3YAvkqyLAonpkg7gUATLuB consumed 1128 of 1400000 compute units
++101.147 |   Program 88f2fyRfDP477KKPjvSvog3YAvkqyLAonpkg7gUATLuB failed: custom program error: 0x1
++101.147 | 
+exit 1
+== vt tunnel manual 2000001 --people 2 2026-12-25T20:30:19Z
++0.698 | sent 9539bbd4198941246de779ab4c108474f0aeb35d94e48fe6069713ccbe144c96 (319 bytes)
++0.725 | sent 9f39c50affdffda18162f2848695faebf820f656f38efdb36e28a62836d02984 (319 bytes)
++0.740 | sent ebdc5b4830d37f34bf59578896f7b4727e7e791b5b0d380ce445e9df002577ee (331 bytes)
++0.828 | finalized in slot 998878 fee 5000 compute 2168
++1.332 | finalized in slot 998878 fee 5000 compute 2158
++1.378 | finalized in slot 998878 fee 5000 compute 2158
++1.378 | the signers are shown after 0.8 seconds
++1.692 | the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 log messages:
++1.693 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A invoke [1]
++1.693 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A consumed 1311 of 1400000 compute units
++1.693 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A failed: custom program error: 0x1
++1.693 | 
++2.058 | sent 21e3db36a303049d44b15dab3b3e7a06ffbda6fcd4d8eb8ae4da89bb741b5257 (1494 bytes)
++2.161 | finalized in slot 998885 fee 5000 compute 40980
++2.162 | ATYMZFdKNhRqjR8AbArGw184oGefc2kANPkwVjZQvLCn moved to a new key, the key that was shown signs for nothing more
++2.162 | error: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 log messages:
++2.162 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A invoke [1]
++2.163 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A consumed 1311 of 1400000 compute units
++2.163 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A failed: custom program error: 0x1
++2.163 | 
+exit 1
+== vt tunnel recover --people 2 2026-12-25T20:30:21Z
++0.218 | the new key 4 is FiSVdDv9VXeL7g38msMwGmQnmaB9qy2igoHpKFshPe4B
++0.219 | type its first 8 characters to go on:
+-- typed by the driver: FiSVdDv9
++0.554 | sent 0a9e803b828c8bd3804c78f19e40029f098b3611dbdeba54eaab6c0a51328bc5 (1620 bytes)
++1.201 | finalized in slot 998889 fee 5000 compute 1124884
++1.202 | the signers are shown after 0.8 seconds
++1.595 | the transaction did not land: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 log messages:
++1.596 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A invoke [1]
++1.596 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A consumed 653 of 1400000 compute units
++1.596 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A failed: custom program error: 0x1
++1.596 | 
++1.847 | sent 592d3e5433b82042a225feeb19479a76a4d4d07f6e75b064092288dd34f068de (2868 bytes)
++2.495 | finalized in slot 998896 fee 5000 compute 263191
++2.495 | 7btJVbcPZaqbBYdvGmAJsFergfbtWx8CKPbr6egccgVe moved to a new key, the key that was shown signs for nothing more
++2.496 | error: RPC response error -32002: Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1; 3 log messages:
++2.496 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A invoke [1]
++2.496 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A consumed 653 of 1400000 compute units
++2.496 |   Program HVMUEVvZLqu1qrSvFLdjsaBuSUoJH4B7CwgnL99iSw3A failed: custom program error: 0x1
++2.496 | 
+exit 1

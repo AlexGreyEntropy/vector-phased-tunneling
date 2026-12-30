@@ -1,0 +1,22 @@
+== vt tunnel moment 1000000 --people 2 --as 2 --to <payer 2> 2026-12-28T00:30:37Z
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+round 35204824 does not open the tunnel
+round 35204825 opens for person 2
+<keys>/stepped-2026-12-26/person2/<file> is not encrypted
+person 2 draws account 3 (mldsa44)
+sent 15eccff6ef519df627584e1207f1e4045dddcb486f9c48c56d5bb7e0b3069d94 (1620 bytes)
+finalized in slot 1983987 fee 5000 compute 1115456
+the signers are shown after 0.8 seconds
+sent 67fa123d2160fe05875e9afe7714ba6b1b410f510d6633afd0b4bba8bc19df31 (3419 bytes)
+finalized in slot 1983992 fee 5000 compute 526900
+step 1 of 3 landed
+step 2 of 3 landed
+step 3 of 3 landed
+exit 0 2026-12-28T00:30:51Z

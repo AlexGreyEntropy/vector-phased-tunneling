@@ -1,0 +1,10 @@
+== vt tunnel manual 9000000 --people 2 --person1 mldsa44 --person2 mldsa44 2026-12-27T03:59:41Z
+sent d925b075bed6a7412c48fc45cf2ee94ff12148eefec0177b445c5e80be8a08e1 (2868 bytes)
+finalized in slot 1595402 fee 5000 compute 263325
+8xUxaWC5VU3865tK59PAqthhbSPLbqLACb1giKZ2HJU6 moved to a new key, the key that was shown signs for nothing more
+sent 56d532ea7dd8c99d99a4289f5597ee8eca18ae8f606deefbe48d4b3d5d58d254 (2868 bytes)
+finalized in slot 1595410 fee 5000 compute 263461
+EMU2tGDVjvQ5ch7iHtuHgLtvJ74fDDkgPZhdxJgRC5TS moved to a new key, the key that was shown signs for nothing more
+an account could not be moved: the signed transaction can no longer land, since the tunnel or the account has moved on. This Winternitz key is spent and signs nothing more.
+error: person 1 has no mldsa44 account now, its accounts are: mayo2 xmss xmss xmss
+exit 1 2026-12-27T03:59:46Z

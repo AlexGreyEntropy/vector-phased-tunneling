@@ -1,0 +1,62 @@
+== vt tunnel manual 1000000 --people 2 --person1 mldsa44 --person2 mayo2 2026-12-25T20:19:33Z
+sent 759e6580bfa4bed074945a0fd8c91b42f39c3cacd55a00c33c753e8350906bcf (3225 bytes)
+sent 30813f8dad7e964ef8e1b981f95e1dd5ef8042aa1843e48e7d8d4784ae5ff57e (1620 bytes)
+sent 4d696d73b1868b38b315e6622bddde498871f2584ab2338f4d727d13e1fb782f (331 bytes)
+finalized in slot 995489 fee 5000 compute 965315
+finalized in slot 995489 fee 5000 compute 2168
+finalized in slot 995489 fee 5000 compute 1115409
+sent 7bb4edc3619988a5443e1051ba9114fdec1d05ec9acacf6e882a11d5855f25fc (297 bytes)
+sent f7a8926cc9a669e0456522ee8d1b25d6206565193b14f09a3305dd956fdcb880 (297 bytes)
+sent 9450023b0ffd5a012013c71a5b6912315b475dd7262ca1f7d3a8fbe562af2cdb (297 bytes)
+sent 082aa74bdee6e11983fea261f4f49ecd6bd4a814ed0221cf3ddfc72f810f1b1a (297 bytes)
+sent 6e4b9a37baedf1db3e2a75df8af5e25dfeb8eff5855d8289da8fa63910153196 (297 bytes)
+finalized in slot 995493 fee 5000 compute 1201253
+finalized in slot 995493 fee 5000 compute 1213362
+finalized in slot 995493 fee 5000 compute 1206464
+finalized in slot 995493 fee 5000 compute 1176938
+finalized in slot 995493 fee 5000 compute 1086091
+the signers are shown after 1.6 seconds
+sent 40d82e69cec6ca73a248172841deb4271cd960dc31c052863c87097727966f95 (4451 bytes)
+finalized in slot 995498 fee 5000 compute 733133
+exit 0
+== vt tunnel manual 1000000 --people 2 --person1 mayo2 --person2 mayo2 2026-12-25T20:19:39Z
+sent aae3e2c1676fe176f7df88958c5107e440c7439c900368f120cefc47fc679cda (3225 bytes)
+sent 2cdbf657c856f8dd374b2f005db29b8f089732cc97345b6ce890426e5a60968f (3225 bytes)
+sent 3be1a613bd318c8bf181f297e435353f95accf69275077932042f5bba424713c (3225 bytes)
+finalized in slot 995523 fee 5000 compute 965315
+finalized in slot 995523 fee 5000 compute 965315
+finalized in slot 995523 fee 5000 compute 965315
+sent 992b8e8e13d407d339583d26d66a0c28f7279d8b60a8823c250d78dd0c53cd8f (297 bytes)
+sent 6422df7487d9ac02f8caf22b683fb9f29d87a13b5d799e086f077ada51b7653f (297 bytes)
+sent 5132f4975f8626720a9a348b531cda071aad0189c9ba4cd880bc52f0fa21986c (297 bytes)
+sent 39a9259cf03b7a007ca32d1249026799a1025fd09230b5231c06a6f54c7fc31a (297 bytes)
+sent 313b4ee1818f547eb8f33e829e9f7d4d478d714312b6ddd8439f1f7c92d8f080 (297 bytes)
+sent ddc4068e8403fb1fb9c8ef42d637be87d00cf43d730c04caab0f72a02b2d8c82 (297 bytes)
+sent c61cc86eeb4d7c0726b6edd623751b29dcbd1bde0ceca2332da0a7b93edc960c (297 bytes)
+sent e67a34d40d97ebcdbfca7bb15638f5f1d14ae2ee5ca19a9df0e9f507752352d5 (297 bytes)
+sent bf4f4a68a88124d9b4e311174d523a4481b089be6d5531273dab35f814d9fe6c (297 bytes)
+sent 2810e4bc944584689ef559c70064ca9416722dc1a4673af15b39f0accc143d83 (297 bytes)
+sent 539bd975ea63628ea395503de18cd8d0a864a9adfe4b405f69c814b5db296522 (297 bytes)
+sent 70e8a579e98c7adff15eca15bad0fec3e578ef98e40846e9a85c79fa995afbbd (297 bytes)
+sent 045c160ba6fac01a48b6f933d618a09d59df46412089e8b770f2d0f0d3e3c519 (297 bytes)
+sent 170dbe972dd556f58625a134b8013fe7772ecb781cca14bb6ca422926b0cc03b (297 bytes)
+sent f9837a5fb19da83d375feb1869c03649798a9534d432d6aaa49b7a80ecbc05bc (297 bytes)
+finalized in slot 995527 fee 5000 compute 1201253
+finalized in slot 995527 fee 5000 compute 1206464
+finalized in slot 995527 fee 5000 compute 1213362
+finalized in slot 995527 fee 5000 compute 1176938
+finalized in slot 995527 fee 5000 compute 1201253
+finalized in slot 995527 fee 5000 compute 1206464
+finalized in slot 995527 fee 5000 compute 1213362
+finalized in slot 995527 fee 5000 compute 1086091
+finalized in slot 995527 fee 5000 compute 1213362
+finalized in slot 995527 fee 5000 compute 1206464
+finalized in slot 995527 fee 5000 compute 1176938
+finalized in slot 995527 fee 5000 compute 1086091
+finalized in slot 995527 fee 5000 compute 1176938
+finalized in slot 995527 fee 5000 compute 1086091
+finalized in slot 995527 fee 5000 compute 1201253
+the signers are shown after 1.9 seconds
+sent 4eb0f34ecace4862015c8fc8458f1f6225ab2efc80bd60cf3a9f2cec32fc8e1b (1431 bytes)
+finalized in slot 995534 fee 5000 compute 1297325
+exit 0
